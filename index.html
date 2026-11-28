@@ -21,6 +21,10 @@
   <link rel="shortcut icon" href="favicon.png?v=4">
   <link rel="apple-touch-icon" href="favicon.png?v=4">
   
+  <!-- Three.js 3D Engine & OrbitControls for Virtual 3D Santuario -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+
   <!-- CSS Stylesheet -->
   <link rel="stylesheet" href="styles.css?v=20261018_v4">
 </head>
@@ -50,6 +54,7 @@
         <li><a href="#youtube" onclick="navigateRoute('#youtube')">YouTube</a></li>
         <li><a href="#empresas" onclick="navigateRoute('#empresas')">Empresas</a></li>
         <li><a href="#cursos" onclick="navigateRoute('#cursos')">Cursos</a></li>
+        <li><a href="#santuario-3d" onclick="navigateRoute('#santuario-3d')" style="color: #f59e0b; font-weight: 600;"><i class="fa-solid fa-cube" style="color: #ec4899; margin-right: 4px;"></i> Santuario 3D</a></li>
       </ul>
 
       <div class="nav-actions-group">
@@ -673,6 +678,13 @@
               <span>Pipeline de Contenido (Alina)</span>
             </span>
             <span class="admin-wp-badge" style="background: rgba(245, 158, 11, 0.2); color: #f59e0b; font-weight: 800;">Piloto Pro</span>
+          </button>
+          <button id="btn-team-tab-santuario-3d" class="admin-wp-nav-item" onclick="switchTeamTab('santuario-3d')">
+            <span class="admin-wp-item-main">
+              <i class="fa-solid fa-cube" style="color: #ec4899;"></i>
+              <span>Gemelo 3D: Santuario</span>
+            </span>
+            <span class="admin-wp-badge" style="background: rgba(236, 72, 153, 0.2); color: #ec4899; font-weight: 800;">Unity 3D</span>
           </button>
           <button id="btn-team-tab-youtube-studio" class="admin-wp-nav-item" onclick="switchTeamTab('youtube-studio')">
             <span class="admin-wp-item-main">
@@ -1676,6 +1688,7 @@ Agenda consulta gratuita hoy."</div>
           <button class="archive-filter-btn" onclick="filtrarManualAdmin('youtube', this)"><i class="fa-brands fa-youtube"></i> 4. Operación YouTube</button>
           <button class="archive-filter-btn" onclick="filtrarManualAdmin('seguridad', this)"><i class="fa-solid fa-shield-halved"></i> 5. Seguridad Digital</button>
           <button class="archive-filter-btn" onclick="filtrarManualAdmin('rutina', this)"><i class="fa-solid fa-clock"></i> 6. Checklist Diario (20m)</button>
+          <button class="archive-filter-btn" onclick="filtrarManualAdmin('manual-motor', this)" style="border-color: rgba(212, 175, 55, 0.55); color: #f59e0b;"><i class="fa-solid fa-cubes"></i> 7. Manual del Motor 3D &amp; Bóveda de Objetos</button>
         </div>
 
         <!-- CONTENIDO ESTRUCTURADO EN 6 BLOQUES MODULARES -->
@@ -1877,6 +1890,167 @@ Agenda consulta gratuita hoy."</div>
             </div>
           </div>
 
+          <!-- MÓDULO 7 (MANUAL-MOTOR): ARQUITECTURA DEL MOTOR 3D, BÓVEDA DE 32 OBJETOS, DOBLE REGISTRO, FRUSTUM AUTO-TAGGING & MASTER STILL LOCK -->
+          <div class="manual-card-block" data-module="manual-motor" id="manual-motor" style="background: rgba(15, 18, 30, 0.92); border: 1px solid rgba(212, 175, 55, 0.45); border-radius: var(--radius-lg); padding: 2rem; box-shadow: 0 12px 35px rgba(0,0,0,0.45);">
+            <div style="display: flex; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.5rem; border-bottom: 1px solid rgba(212, 175, 55, 0.25); padding-bottom: 1.25rem;">
+              <div style="display: flex; align-items: center; gap: 0.85rem;">
+                <div style="width: 48px; height: 48px; border-radius: 12px; background: rgba(212, 175, 55, 0.18); border: 1px solid #d4af37; color: #f59e0b; display: flex; align-items: center; justify-content: center; font-size: 1.4rem;">
+                  <i class="fa-solid fa-cubes"></i>
+                </div>
+                <div>
+                  <span style="font-size: 0.72rem; font-weight: 800; color: #f59e0b; text-transform: uppercase; letter-spacing: 0.06em;">ALINA STUDIO OS v3.3 • DEP. 04 PROPERTY MASTER + DEP. 02 COSTUME + DEP. 07 AI VFX CONTINUITY</span>
+                  <h3 style="color: #fff; font-size: 1.45rem; font-family: var(--font-heading); margin: 0.15rem 0 0 0;">Módulo 7 (Manual-Motor): Gestión de Objetos 3D, Visuales WebGL2 &amp; Raccord 100%</h3>
+                  <span style="font-size: 0.82rem; color: #94a3b8;">Cómo funcionan la Bóveda de 32 Activos, la Ley de Doble Registro, el Importador Web 2D➔3D, el Frustum Auto-Tagging y el Master Still Lock</span>
+                </div>
+              </div>
+              <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                <span style="background: rgba(16, 185, 129, 0.15); border: 1px solid #10b981; color: #10b981; font-size: 0.75rem; font-weight: 800; padding: 0.35rem 0.75rem; border-radius: 6px;">
+                  <i class="fa-solid fa-check-double"></i> 32 Objetos + 64 Renders WebGL2 Activos
+                </span>
+                <a href="#santuario-3d" class="btn btn-secondary btn-sm" style="font-size: 0.76rem; border-color: rgba(212, 175, 55, 0.5); color: #f59e0b;">
+                  <i class="fa-solid fa-vr-cardboard"></i> Abrir Bóveda en Santuario 3D
+                </a>
+              </div>
+            </div>
+
+            <!-- LAS 2 RUTAS OPERATIVAS DE OBJETOS (RUTA A: 3 PASOS · RUTA B: 4 PASOS) -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 1.25rem; margin-bottom: 1.5rem;">
+              <div style="background: rgba(6, 78, 59, 0.22); border: 1px solid rgba(16, 185, 129, 0.45); border-radius: var(--radius-md); padding: 1.25rem;">
+                <div style="font-size: 0.75rem; font-weight: 800; color: #10b981; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.4rem;">
+                  <i class="fa-solid fa-cube"></i> VERSIÓN 1 (RUTA A · 3 PASOS): OBJETO NATIVO DEL MODELO 3D
+                </div>
+                <p style="font-size: 0.8rem; color: #cbd5e1; margin: 0 0 0.75rem 0; line-height: 1.5;">
+                  Para los 32 objetos arquitectónicos, plantas, esculturas, librerías y percheros que ya viven dentro del edificio Three.js:
+                </p>
+                <ol style="font-size: 0.8rem; color: #e2e8f0; padding-left: 1.2rem; margin: 0; line-height: 1.65;">
+                  <li><strong>Paso 1 · Objeto existe en el Modelo 3D:</strong> El activo está posicionado en coordenadas métricas <code>worldPos (x, y, z)</code> y la Bóveda genera su packshot aislado <code>1080×1080</code> (<strong>PNG RGBA transparente + Fondo Blanco #FFFFFF + Depth 16-bit</strong>).</li>
+                  <li><strong>Paso 2 · Objeto es creado de manera realista:</strong> Se pasa su Depth 16-bit + <code>object_token_lock</code> por <strong>Flux.1 Dev / ComfyUI</strong> (ControlNet Depth <code>0.68 @ 0.58</code>) y el render hiperrealista aprobado se sube y bloquea como <code>🔒 Master Still</code>.</li>
+                  <li><strong>Paso 3 · Objeto se inserta en el video:</strong> Se exporta su ficha en <strong>Fondo Blanco (#FFFFFF)</strong> hacia <strong>Higgsfield Elements / Flux Redux (0.75)</strong> o se anima como plano B-Roll <code>100mm Macro (≤ 3.5s, motion 2.0–2.2)</code> en montaje 1:2.</li>
+                </ol>
+              </div>
+
+              <div style="background: rgba(131, 24, 67, 0.22); border: 1px solid rgba(236, 72, 153, 0.45); border-radius: var(--radius-md); padding: 1.25rem;">
+                <div style="font-size: 0.75rem; font-weight: 800; color: #f472b6; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.4rem;">
+                  <i class="fa-solid fa-globe"></i> VERSIÓN 2 (RUTA B · 4 PASOS): OBJETO O ROPA TRAÍDO DE INTERNET
+                </div>
+                <p style="font-size: 0.8rem; color: #cbd5e1; margin: 0 0 0.75rem 0; line-height: 1.5;">
+                  Para cualquier prenda, accesorio, cuadro, planta o mueble que encuentres en internet y quieras incorporar al universo de Alina:
+                </p>
+                <ol style="font-size: 0.8rem; color: #e2e8f0; padding-left: 1.2rem; margin: 0; line-height: 1.65;">
+                  <li><strong>Paso 1 · Objeto existe en Internet:</strong> Copias la imagen o URL desde cualquier tienda, catálogo o web.</li>
+                  <li><strong>Paso 2 · Se pega en la web usando Antigravity y recortándolo con LLM:</strong> Lo pegas en el importador (o se lo pasas a Antigravity en el chat); el sistema <strong>recorta el fondo automáticamente</strong> (dejándolo en <strong>PNG transparente RGBA</strong> y en <strong>Ficha Fondo Blanco #FFFFFF</strong>) y el LLM traduce sus materiales a la Tríada de Alina + Latón Cepillado (<code>#d4af37</code>).</li>
+                  <li><strong>Paso 3 · Objeto se inserta en el Modelo 3D:</strong> Si es ropa, se cuelga físicamente en el <strong>Perchero Couture 3D</strong> del piso; si es cuadro/planta/escultura, se instancia en la sala respetando los 12 Conos Ópticos.</li>
+                  <li><strong>Paso 4 · Objeto se inserta en el video de Higgsfield:</strong> Su ficha limpia en <strong>Fondo Blanco (#FFFFFF)</strong> y su <code>@handle</code> quedan disponibles para arrastrar directo a <strong>Higgsfield Cinema Studio 4.0 / Virtual Try-On</strong>.</li>
+                </ol>
+              </div>
+            </div>
+
+            <!-- 1. LEY DE DOBLE REGISTRO & 2. PIPELINE WEB -> 3D -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.25rem; margin-bottom: 1.5rem;">
+              <div style="background: rgba(0,0,0,0.4); padding: 1.25rem; border-radius: var(--radius-md); border-left: 3px solid #d4af37;">
+                <h4 style="color: #fff; font-size: 1rem; margin: 0 0 0.55rem 0;"><i class="fa-solid fa-link" style="color: #d4af37; margin-right: 0.4rem;"></i> 1. Ley de Doble Registro (Motor 3D ↔ Imagen Maestra)</h4>
+                <p style="font-size: 0.83rem; color: #cbd5e1; line-height: 1.55; margin: 0 0 0.6rem 0;">
+                  Ningún objeto del Santuario existe solo como malla 3D o solo como texto. Cada activo (plantas PolyHaven, esculturas, librerías, muebles, percheros y prendas) está sincronizado en dos capas:
+                </p>
+                <ul style="font-size: 0.8rem; color: #94a3b8; padding-left: 1.15rem; margin: 0; line-height: 1.6;">
+                  <li><strong>Geometría Física 1:1 (<code>buildingBuilder.js</code>):</strong> Malla GLTF 1K real (con recorte alfa RGBA <code>_diff_cutout.png</code> para follaje botánico y filtrado de sub-especímenes para centrado exacto en macetero) ubicada en coordenadas métricas <code>worldPos (x, y, z)</code> fuera de los <strong>12 Conos Ópticos Sagrados</strong>.</li>
+                  <li><strong>Imagen Maestra Congelada (<code>vault_renders/</code>):</strong> Par de renders <code>1080×1080</code> generados directamente desde Chrome WebGL2 en pase <strong>Beauty PBR</strong> (<code>*_beauty.png</code>) y pase <strong>Depth 16-bit</strong> (<code>*_depth.png</code>), más auto-reparación en vivo si una miniatura cae.</li>
+                </ul>
+              </div>
+
+              <div style="background: rgba(0,0,0,0.4); padding: 1.25rem; border-radius: var(--radius-md); border-left: 3px solid var(--cyan);">
+                <h4 style="color: #fff; font-size: 1rem; margin: 0 0 0.55rem 0;"><i class="fa-solid fa-cloud-arrow-up" style="color: var(--cyan); margin-right: 0.4rem;"></i> 2. Pipeline de Extracción Web (2D Web ➔ 3D + Bóveda)</h4>
+                <p style="font-size: 0.83rem; color: #cbd5e1; line-height: 1.55; margin: 0 0 0.6rem 0;">
+                  El importador integrado en <strong>👗 Armario Cápsula</strong> y <strong>🏺 Bóveda de Objetos</strong> procesa cualquier foto o URL de internet en 3 pasos automáticos:
+                </p>
+                <ul style="font-size: 0.8rem; color: #94a3b8; padding-left: 1.15rem; margin: 0; line-height: 1.6;">
+                  <li><strong>a) Filtro Estético de la Tríada Cromática:</strong> Extrae la paleta Hex de la foto y la armoniza a la Tríada de Alina: <strong>Negro Obsidiana (<code>#111216</code>)</strong>, <strong>Carbón Seda (<code>#1f232b</code>)</strong>, <strong>Verde Bosque/Esmeralda (<code>#0B2B20</code>)</strong>, <strong>Marfil Crudo (<code>#ebe4d5</code>)</strong> y <strong>Cuero Tabaco (<code>#5c3a24</code>)</strong>. Herrajes SIEMPRE en <strong>Latón Cepillado (<code>#d4af37</code>)</strong> o Cobre Martillado (<code>#c86446</code>) — <em>0% cromo frío</em> y <em>0% micro-rejillas que causen moiré</em>.</li>
+                  <li><strong>b) Continuidad Perchero ➔ Cuerpo:</strong> Si es ropa, la registra en <code>ALINA_WARDROBE_CATALOG</code> con su <code>@look_*</code> y <strong>la cuelga físicamente en el Perchero Couture 3D</strong> del piso asignado antes y después de que Alina la vista.</li>
+                  <li><strong>c) Obras, Plantas y Esculturas:</strong> Si es un cuadro, lo enmarca en <code>fancy_picture_frame_01</code>; si es planta o escultura, instancia el pedestal/macetero en el piso 3D y captura su render WebGL2.</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- 3. OBJECT TOKEN LOCK, 4. FRUSTUM AUTO-TAGGING & 5. MASTER STILL LOCK -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.25rem; margin-bottom: 1.5rem;">
+              <div style="background: rgba(0,0,0,0.4); padding: 1.2rem; border-radius: var(--radius-md); border-left: 3px solid var(--purple);">
+                <h4 style="color: #fff; font-size: 0.96rem; margin: 0 0 0.5rem 0;"><i class="fa-solid fa-dna" style="color: var(--purple); margin-right: 0.35rem;"></i> 3. ADN Material Inmutable (<code>object_token_lock</code>)</h4>
+                <p style="font-size: 0.8rem; color: #94a3b8; line-height: 1.55; margin: 0 0 0.5rem 0;">
+                  Prohibido usar términos genéricos (<em>"a potted plant"</em>, <em>"a statue"</em>) que hacen que Flux cambie el objeto en cada capítulo. Todo <code>@handle</code> obedece la fórmula de 4 bloques:
+                </p>
+                <div style="background: rgba(139, 92, 246, 0.12); border: 1px solid rgba(139, 92, 246, 0.35); padding: 0.55rem 0.7rem; border-radius: 6px; font-family: monospace; font-size: 0.72rem; color: #e2e8f0; line-height: 1.45;">
+                  [Especie/Modelo GLTF Exacto] + [Material Primario + Textura/Acabado] + [Contenedor/Plinto en Basalto/Nogal + Herraje Latón #d4af37] + [Respuesta a la Luz Kelvin del Piso]
+                </div>
+              </div>
+
+              <div style="background: rgba(0,0,0,0.4); padding: 1.2rem; border-radius: var(--radius-md); border-left: 3px solid #10b981;">
+                <h4 style="color: #fff; font-size: 0.96rem; margin: 0 0 0.5rem 0;"><i class="fa-solid fa-eye" style="color: #10b981; margin-right: 0.35rem;"></i> 4. Mejora 1: Frustum Auto-Tagging (Cono 9:16)</h4>
+                <p style="font-size: 0.8rem; color: #94a3b8; line-height: 1.55; margin: 0;">
+                  Cada uno de los 32 objetos tiene coordenadas 3D exactas <code>worldPos (x, y, z)</code>. Al capturar cualquier plano A-Roll o B-Roll, <code>detectObjectsInCameraFrustum()</code> proyecta las coordenadas al <strong>Frustum 9:16</strong> de la cámara activa, detecta los hasta 4 objetos más cercanos dentro del encuadre e <strong>inyecta automáticamente sus <code>object_token_lock</code> en el prompt de Flux</strong> sin tener que etiquetarlos a mano.
+                </p>
+              </div>
+
+              <div style="background: rgba(0,0,0,0.4); padding: 1.2rem; border-radius: var(--radius-md); border-left: 3px solid #ec4899;">
+                <h4 style="color: #fff; font-size: 0.96rem; margin: 0 0 0.5rem 0;"><i class="fa-solid fa-lock" style="color: #ec4899; margin-right: 0.35rem;"></i> 5. Mejora 2: Master Still Lock (Regla 1:2 Zero-Waste)</h4>
+                <p style="font-size: 0.8rem; color: #94a3b8; line-height: 1.55; margin: 0;">
+                  Cada objeto soporta dos estados visuales: <strong>Estado 1 (<code>previzRender</code> + <code>previzDepthRender</code>)</strong> generado desde Three.js WebGL2, y <strong>Estado 2 (<code>masterApprovedStill</code>)</strong> con su <code>masterSeed</code> tras el primer render fotorrealista aprobado en ComfyUI. Una vez bloqueado, todos los capítulos futuros lo reutilizan con <strong>Flux Redux / IP-Adapter (0.74–0.77) + ControlNet Depth (0.68 @ end 0.58)</strong> y macro <code>100mm ≤ 3.5s (motion 2.0–2.2)</code>.
+                </p>
+              </div>
+            </div>
+
+            <!-- GALERÍA VISUAL DE REFERENCIA DE LA BÓVEDA (MUESTRA REPRESENTATIVA DE LOS 32 ACTIVOS) -->
+            <div style="background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.08); border-radius: var(--radius-md); padding: 1.25rem;">
+              <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+                <div>
+                  <h4 style="color: #fff; font-size: 1rem; margin: 0;"><i class="fa-solid fa-images" style="color: #d4af37; margin-right: 0.4rem;"></i> Atlas Visual de Referencia: Botánica, Esculturas, Librerías &amp; Percheros Couture (WebGL2 1080×1080)</h4>
+                  <span style="font-size: 0.76rem; color: #94a3b8;">Muestra directa de los renders maestros almacenados en <code>vault_renders/</code> (haz clic en el Cockpit de Alina ➔ 🏺 Bóveda 3D para explorar e importar sobre los 32 activos).</span>
+                </div>
+              </div>
+              <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(185px, 1fr)); gap: 0.85rem;">
+                <div style="background: rgba(15,23,42,0.85); border: 1px solid rgba(212,175,55,0.3); border-radius: 8px; padding: 0.6rem;">
+                  <img src="vault_renders/obj-pachira-basalto_beauty.png" alt="@pachira_basalto" style="width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:6px; margin-bottom:0.4rem;" />
+                  <div style="font-family:monospace; font-size:0.7rem; color:#f59e0b; font-weight:700;">@pachira_basalto</div>
+                  <div style="font-size:0.74rem; color:#fff;">Pachira Aquatica en Basalto &amp; Latón (P3)</div>
+                </div>
+                <div style="background: rgba(15,23,42,0.85); border: 1px solid rgba(212,175,55,0.3); border-radius: 8px; padding: 0.6rem;">
+                  <img src="vault_renders/obj-anthurium-marfil-vanity_beauty.png" alt="@anthurium_marfil" style="width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:6px; margin-bottom:0.4rem;" />
+                  <div style="font-family:monospace; font-size:0.7rem; color:#f59e0b; font-weight:700;">@anthurium_marfil</div>
+                  <div style="font-size:0.74rem; color:#fff;">Anthurium en Macetero Marfil &amp; Latón (P2)</div>
+                </div>
+                <div style="background: rgba(15,23,42,0.85); border: 1px solid rgba(212,175,55,0.3); border-radius: 8px; padding: 0.6rem;">
+                  <img src="vault_renders/obj-calathea-terracota-spa_beauty.png" alt="@calathea_orbifolia" style="width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:6px; margin-bottom:0.4rem;" />
+                  <div style="font-family:monospace; font-size:0.7rem; color:#f59e0b; font-weight:700;">@calathea_orbifolia</div>
+                  <div style="font-size:0.74rem; color:#fff;">Calathea Orbifolia en Cobre &amp; Latón (P2 Spa)</div>
+                </div>
+                <div style="background: rgba(15,23,42,0.85); border: 1px solid rgba(212,175,55,0.3); border-radius: 8px; padding: 0.6rem;">
+                  <img src="vault_renders/obj-busto-marmol_beauty.png" alt="@busto_marmol" style="width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:6px; margin-bottom:0.4rem;" />
+                  <div style="font-family:monospace; font-size:0.7rem; color:#f59e0b; font-weight:700;">@busto_marmol</div>
+                  <div style="font-size:0.74rem; color:#fff;">Busto Clásico Carrara &amp; Plinto Nogal (P3)</div>
+                </div>
+                <div style="background: rgba(15,23,42,0.85); border: 1px solid rgba(212,175,55,0.3); border-radius: 8px; padding: 0.6rem;">
+                  <img src="vault_renders/obj-cabeza-ecuestre-nogal_beauty.png" alt="@cabeza_ecuestre" style="width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:6px; margin-bottom:0.4rem;" />
+                  <div style="font-family:monospace; font-size:0.7rem; color:#f59e0b; font-weight:700;">@cabeza_ecuestre</div>
+                  <div style="font-size:0.74rem; color:#fff;">Cabeza Ecuestre sobre Plinto Nogal (P3)</div>
+                </div>
+                <div style="background: rgba(15,23,42,0.85); border: 1px solid rgba(212,175,55,0.3); border-radius: 8px; padding: 0.6rem;">
+                  <img src="vault_renders/obj-escultura-gotica-rooftop_beauty.png" alt="@escultura_gotica_pool" style="width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:6px; margin-bottom:0.4rem;" />
+                  <div style="font-family:monospace; font-size:0.7rem; color:#f59e0b; font-weight:700;">@escultura_gotica_pool</div>
+                  <div style="font-size:0.74rem; color:#fff;">Escultura Gótica &amp; Cabana Rack (P4 Pool)</div>
+                </div>
+                <div style="background: rgba(15,23,42,0.85); border: 1px solid rgba(212,175,55,0.3); border-radius: 8px; padding: 0.6rem;">
+                  <img src="vault_renders/obj-libreria-nogal-clinica_beauty.png" alt="@libreria_nogal_clinica" style="width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:6px; margin-bottom:0.4rem;" />
+                  <div style="font-family:monospace; font-size:0.7rem; color:#f59e0b; font-weight:700;">@libreria_nogal_clinica</div>
+                  <div style="font-size:0.74rem; color:#fff;">Librería Alta de Nogal &amp; Enciclopedias (P3)</div>
+                </div>
+                <div style="background: rgba(15,23,42,0.85); border: 1px solid rgba(212,175,55,0.3); border-radius: 8px; padding: 0.6rem;">
+                  <img src="vault_renders/obj-perchero-atelier-vanity_beauty.png" alt="@perchero_atelier_vanity" style="width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:6px; margin-bottom:0.4rem;" />
+                  <div style="font-family:monospace; font-size:0.7rem; color:#f59e0b; font-weight:700;">@perchero_atelier_vanity</div>
+                  <div style="font-size:0.74rem; color:#fff;">Perchero Couture Latón #d4af37 (P2 Vanity)</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
         </div>
       </section>
     </div>
@@ -1980,6 +2154,13 @@ Agenda consulta gratuita hoy."</div>
     <div id="team-pane-content-pipeline" class="team-pane">
       <div id="master-content-pipeline-container">
         <!-- Injected dynamically by renderMasterContentPipeline() in app.js -->
+      </div>
+    </div>
+
+    <!-- PÁGINA 10: SANTUARIO 3D INTERACTIVO (GEMELO DIGITAL DE ALINA) -->
+    <div id="team-pane-santuario-3d" class="team-pane">
+      <div id="santuario-3d-embedded-container">
+        <!-- Injected dynamically by renderSantuario3DEmbedded() in app.js -->
       </div>
     </div>
 

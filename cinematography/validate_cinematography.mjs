@@ -33,8 +33,8 @@ const anims = new Set(blueprint.character.animations);
 
 // 1. Conteos y paridad 12/12
 assert(catalog.directorStyles.length === 8, 'se esperaban 8 directores');
-assert(catalog.shotTypes.length === 11, 'se esperaban 11 tipos de toma');
-assert(catalog.cameraMoves.length === 8, 'se esperaban 8 movimientos');
+assert(catalog.shotTypes.length === 30, `se esperaban 30 tipos de toma (hay ${catalog.shotTypes.length})`);
+assert(catalog.cameraMoves.length === 15, `se esperaban 15 movimientos (hay ${catalog.cameraMoves.length})`);
 assert(catalog.lightingSchemes.length === 8, 'se esperaban 8 esquemas de luz');
 assert(spots.size === 12, `blueprint con ${spots.size} spots (esperados 12)`);
 assert(Object.keys(catalog.spotCinematographyMap).length === 12, 'mapa de spots != 12');
@@ -139,8 +139,8 @@ for (const [id, spot] of spots) {
 }
 
 // Salida
-console.log('=== VALIDACIÓN MÓDULO DIRECTOR v2.0 ===');
-console.log(`directores ${catalog.directorStyles.length}/8 · tomas ${catalog.shotTypes.length}/11 · movimientos ${catalog.cameraMoves.length}/8 · luces ${catalog.lightingSchemes.length}/8 · spots ${spots.size}/12`);
+console.log('=== VALIDACIÓN MÓDULO DIRECTOR v2.2 ===');
+console.log(`directores ${catalog.directorStyles.length}/8 · tomas ${catalog.shotTypes.length}/30 · movimientos ${catalog.cameraMoves.length}/15 · luces ${catalog.lightingSchemes.length}/8 · spots ${spots.size}/12`);
 for (const { scene, aud, sample } of rows) {
   const s = sample;
   console.log(`${aud.ok ? '[PASS]' : '[FAIL]'} ${scene.sceneId} | ${scene.shots.length} planos (${aud.aRoll}A:${aud.bRoll}B, ${aud.totalSec}s) | ${s.shotId}: vFOV=${s.camera.verticalFovDeg}° start=(${s.camera.startPos.x},${s.camera.startPos.y},${s.camera.startPos.z}) foco=${s.dof.startFocusDistM}→${s.dof.endFocusDistM}m`);

@@ -996,50 +996,1190 @@ const influencersData = {
     },
     accessories: [
       {
-        id: "cuero",
-        category: "Cuero & Fetish Elegante",
-        icon: "fa-solid fa-mask",
-        badge: "0% Deformación Facial",
-        name: "Gargantilla y Antifaz de Cuero Negro",
-        concept: "Textura táctil de cuero satinado, herrajes dorados y antifaz de terciopelo sobre sábanas de satén negro. Ideal para crear anticipación y misterio sensorial.",
-        promptImg: "Cinematic macro shot of a handcrafted sleek black leather choker with polished gold brass ring and soft black velvet blindfold resting on wrinkled dark silk bedsheets, warm flickering candle light, chiaroscuro shadows, 85mm macro lens, 8k photographic master, no people --ar 16:9",
-        promptMotion: "Subtle flickering candle flame reflections on polished leather surface, delicate micro-vibration of light in dim room, slow atmospheric macro pan --motion 2",
-        usage: "Insertar entre miradas de Alina como plano de transición para sugerir fetiche sin mostrar desnudez ni arriesgar censura."
+            "id": "obj-cuero-choker",
+            "handle": "@cuero_choker",
+            "category": "Cuero & Fetish",
+            "icon": "fa-solid fa-mask",
+            "badge": "Piso 3 · BOUDOIR",
+            "floor": 3,
+            "floorLabel": "P3 · The Mind Sanctuary & Boudoir",
+            "spotId": "boudoir",
+            "modelId": "gothic_statue",
+            "worldPos": {
+                  "x": 9.25,
+                  "y": 15.85,
+                  "z": -7.55
+            },
+            "camPos": {
+                  "x": 6.9,
+                  "y": 16.08,
+                  "z": -5.2
+            },
+            "camTarget": {
+                  "x": 9.2,
+                  "y": 15.92,
+                  "z": -8.2
+            },
+            "kelvinRecipe": "2200K Key / 4600K Rim (8:1 Tenebrismo Kubrick)",
+            "reduxWeight": 0.75,
+            "cnDepthStrength": 0.68,
+            "cnDepthEnd": 0.58,
+            "image": "vault_renders/obj-cuero-choker_beauty.png",
+            "depthImage": "vault_renders/obj-cuero-choker_depth.png",
+            "name": "Gargantilla O-Ring Latón & Perchero Couture SSC",
+            "concept": "Hero Prop de continuidad Vestuario ↔ Set en Boudoir Piso 3 (Cap. 3).",
+            "promptImg": "bespoke satin-finish black full-grain leather collar choker and architectural corset with emerald velvet robes hung on sculpted dark-walnut hangers along a warm brushed-brass couture garment rack (#d4af37) with center O-ring hardware beside a weathered gothic stone statue on basalt plinth, catching flickering 2200K candlelit chiaroscuro highlights",
+            "promptMotion": "Locked 100mm macro shot of 2200K candle flame reflections glinting steadily across brushed brass O-ring hardware, satin-black leather grain and deep emerald velvet nap on couture rack, duration 3.2s, no humans, motion strength 2.1",
+            "usage": "Hero Prop de continuidad Vestuario ↔ Set en Boudoir Piso 3 (Cap. 3)."
       },
       {
-        id: "cafe",
-        category: "Café & Intimidad Matutina",
-        icon: "fa-solid fa-mug-hot",
-        badge: "Animación de Vapor 1 Toma",
-        name: "Espresso Doble & Notas de Sexología en Tulum",
-        concept: "La mañana reflexiva de Alina en la selva o Barcelona. Transmite cotidianidad, calidez y estilo de vida sofisticado sin consumir créditos de labios.",
-        promptImg: "Top-down aesthetic flatlay of a dark ceramic cup of black espresso with thick crema on a weathered teakwood balcony table, an open leatherbound diary with handwritten notes in Spanish about desire and consent, tortoiseshell reading glasses, soft tropical morning sunbeams filtering through palm leaves --ar 16:9",
-        promptMotion: "Gentle wisps of white steam rising slowly from the hot espresso cup, dappled jungle sunlight gently shifting on the wooden surface, cinematic slow motion --motion 2",
-        usage: "Plano de inicio o cierre para reels reflexivos y audios de buenos días en Telegram VIP."
+            "id": "obj-espresso-diario",
+            "handle": "@espresso_diario",
+            "category": "Café & Lifestyle",
+            "icon": "fa-solid fa-mug-hot",
+            "badge": "Piso 1 · CAFE",
+            "floor": 1,
+            "floorLabel": "P1 · Le Velvet Café",
+            "spotId": "cafe",
+            "modelId": "tea_set_01",
+            "worldPos": {
+                  "x": -2,
+                  "y": 5.680000000000001,
+                  "z": -3.5
+            },
+            "camPos": {
+                  "x": -1.35,
+                  "y": 6.0200000000000005,
+                  "z": -2.65
+            },
+            "camTarget": {
+                  "x": -2,
+                  "y": 5.720000000000001,
+                  "z": -3.5
+            },
+            "kelvinRecipe": "4600K Key / 3100K Rim (2.8:1 Editorial Luminoso)",
+            "reduxWeight": 0.74,
+            "cnDepthStrength": 0.68,
+            "cnDepthEnd": 0.58,
+            "image": "vault_renders/obj-espresso-diario_beauty.png",
+            "depthImage": "vault_renders/obj-espresso-diario_depth.png",
+            "name": "Servicio Espresso en Porcelana & Cuaderno Clínico",
+            "concept": "Apertura o cierre reflexivo para capítulos matutinos en Le Velvet Café Piso 1 (Cap. 1 y Cap. 2).",
+            "promptImg": "artisan glazed ivory porcelain espresso tea service set (tea_set_01) with rich golden crema and leatherbound clinical sexology binder notebook resting on a veined white Carrara marble bistro table with warm brushed-brass candleholder (#d4af37), illuminated by 4600K Mediterranean morning sunlight and 3100K copper La Marzocco bar bokeh",
+            "promptMotion": "Delicate wisps of white steam rising slowly from the porcelain espresso cup on Carrara marble bistro table while warm 3100K chandelier bokeh glows softly behind, locked 100mm macro tripod, duration 3.2s, motion strength 2.0",
+            "usage": "Apertura o cierre reflexivo para capítulos matutinos en Le Velvet Café Piso 1 (Cap. 1 y Cap. 2)."
       },
       {
-        id: "libros",
-        category: "Libros & Intelecto Clínico",
-        icon: "fa-solid fa-book-open",
-        badge: "Autoridad & Mente",
-        name: "Biblioteca Privada & Manuales de Psicoanálisis",
-        concept: "Consolida a Alina como sexóloga clínica y mentora intelectual. Libros de Bataille, Foucault y psicología erótica con copa de licor ámbar.",
-        promptImg: "Moody cinematic still life of vintage hardcover books on psychoanalysis and clinical sexology stacked on a dark mahogany study desk, an amber whiskey tumbler catching warm desk lamp reflections, heavy shadows, leather armchair in background, 50mm f/1.4 lens, dark academia atmosphere --ar 16:9",
-        promptMotion: "Slow rack focus from the vintage book spines to the amber liquid reflections in the crystal glass, subtle dust particles floating in the warm lamp beam --motion 2",
-        usage: "Fondo visual para fragmentos de podcast o reflexiones sobre psicología del control y dinámicas de poder."
+            "id": "obj-libros-whisky",
+            "handle": "@libros_whisky",
+            "category": "Intelecto & Estudio",
+            "icon": "fa-solid fa-book-open",
+            "badge": "Piso 3 · PODCAST",
+            "floor": 3,
+            "floorLabel": "P3 · The Mind Sanctuary & Boudoir",
+            "spotId": "podcast",
+            "modelId": "book_encyclopedia_set_01",
+            "worldPos": {
+                  "x": -5.3,
+                  "y": 15.639999999999999,
+                  "z": -13.55
+            },
+            "camPos": {
+                  "x": -4.2,
+                  "y": 16.02,
+                  "z": -11.6
+            },
+            "camTarget": {
+                  "x": -5.2,
+                  "y": 15.68,
+                  "z": -13.55
+            },
+            "kelvinRecipe": "3200K Key / 5600K Rim (6:1 Clínico Chiaroscuro)",
+            "reduxWeight": 0.74,
+            "cnDepthStrength": 0.68,
+            "cnDepthEnd": 0.58,
+            "image": "vault_renders/obj-libros-whisky_beauty.png",
+            "depthImage": "vault_renders/obj-libros-whisky_depth.png",
+            "name": "Enciclopedias Clínicas, Vaso Ámbar & Aparador",
+            "concept": "Refuerza autoridad intelectual en «The Mind Sanctuary» durante monólogos de podcast (Cap. 1).",
+            "promptImg": "curated row of clothbound psychoanalysis and clinical sexology encyclopedia volumes (book_encyclopedia_set_01) with gold-foil embossed spines resting on a dark walnut credenza beside ornate brushed-brass candleholders (#d4af37) against an exposed dark brick wall, bathed in warm 3200K Edison sconce tungsten light",
+            "promptMotion": "Slow 100mm macro rack focus across gilded vintage psychoanalysis book spines to warm brass candleholder reflections under 3200K tungsten brick-wall sconce, duration 3.4s, no humans, motion strength 2.1",
+            "usage": "Refuerza autoridad intelectual en «The Mind Sanctuary» durante monólogos de podcast (Cap. 1)."
       },
       {
-        id: "juguetes",
-        category: "Juguetes & Erotismo Sensorial",
-        icon: "fa-solid fa-feather",
-        badge: "Atmósfera Sensorial 4K",
-        name: "Cuerdas Shibari de Seda & Aceites Botánicos",
-        concept: "Elementos de estimulación táctil: cuerdas suaves de seda lila y obsidiana, plumas y frasco cuentagotas de cristal ámbar para masajes.",
-        promptImg: "Sensory macro photograph of coiled soft lilac and black silk shibari ropes resting on neutral linen cloth next to an amber glass dropper bottle of essential massage oil and a soft feather, warm spa backlighting, shallow depth of field, elegant and luxurious adult styling --ar 16:9",
-        promptMotion: "Extremely slow cinematic dolly across the braided silky texture of the rope, soft light glinting across the glass dropper bottle --motion 2",
-        usage: "Acompañamiento visual perfecto para audios binaurales 3D de relajación y obediencia sensorial."
+            "id": "obj-shibari-aceite",
+            "handle": "@shibari_aceite",
+            "category": "Sensorial & Spa",
+            "icon": "fa-solid fa-spa",
+            "badge": "Piso 2 · BATH",
+            "floor": 2,
+            "floorLabel": "P2 · Residencia, Vanity & Spa",
+            "spotId": "bath",
+            "modelId": "ceramic_vase_01",
+            "worldPos": {
+                  "x": -10.8,
+                  "y": 10.280000000000001,
+                  "z": -10.4
+            },
+            "camPos": {
+                  "x": -9.6,
+                  "y": 10.680000000000001,
+                  "z": -8.9
+            },
+            "camTarget": {
+                  "x": -11.1,
+                  "y": 10.280000000000001,
+                  "z": -10.7
+            },
+            "kelvinRecipe": "2600K Key / 5200K Rim (6:1 Monolítico Suave)",
+            "reduxWeight": 0.75,
+            "cnDepthStrength": 0.68,
+            "cnDepthEnd": 0.58,
+            "image": "vault_renders/obj-shibari-aceite_beauty.png",
+            "depthImage": "vault_renders/obj-shibari-aceite_depth.png",
+            "name": "Jarrón de Gres Mate, Lino Belga & Farol de Teca Spa",
+            "concept": "B-Roll táctil ideal para acompañar audios binaurales 3D de respiración y entrega sensorial en Piso 2 Spa (Cap. 2).",
+            "promptImg": "handcrafted matte charcoal-stoneware ceramic vase (ceramic_vase_01) and rolled raw ivory Belgian linen spa towels (#ebe4d5) arranged on a slatted aged-teak bench beside a glowing warm-lit wooden lantern (wooden_lantern_01) and monolithic dark basalt bathtub, catching 2600K candlelit water reflections and 5200K frosted-glass rim light",
+            "promptMotion": "Soft 2600K candle reflections and delicate wisps of spa steam drifting past matte stoneware ceramic vase and rolled Belgian linen towels on teak bench, locked 100mm macro, duration 3.3s, motion strength 2.0",
+            "usage": "B-Roll táctil ideal para acompañar audios binaurales 3D de respiración y entrega sensorial en Piso 2 Spa (Cap. 2)."
+      },
+      {
+            "id": "obj-shure-sm7b",
+            "handle": "@mic_sm7b",
+            "category": "Audio & Set",
+            "icon": "fa-solid fa-microphone-lines",
+            "badge": "Piso 3 · PODCAST",
+            "floor": 3,
+            "floorLabel": "P3 · The Mind Sanctuary & Boudoir",
+            "spotId": "podcast",
+            "modelId": "desk_lamp_arm_01",
+            "worldPos": {
+                  "x": -4.5,
+                  "y": 15.95,
+                  "z": -10.2
+            },
+            "camPos": {
+                  "x": -3.85,
+                  "y": 16.18,
+                  "z": -8.95
+            },
+            "camTarget": {
+                  "x": -4.65,
+                  "y": 15.879999999999999,
+                  "z": -10.35
+            },
+            "kelvinRecipe": "3200K Key / 5600K Rim (6:1 Clínico Chiaroscuro)",
+            "reduxWeight": 0.76,
+            "cnDepthStrength": 0.68,
+            "cnDepthEnd": 0.58,
+            "image": "vault_renders/obj-shure-sm7b_beauty.png",
+            "depthImage": "vault_renders/obj-shure-sm7b_depth.png",
+            "name": "Micrófono Shure SM7B & Escritorio Clínico de Nogal",
+            "concept": "Objeto de encuadre en primer término (Foreground Bokeh) para confesionarios y capítulos de voz en Piso 3.",
+            "promptImg": "professional matte-obsidian Shure SM7B dynamic broadcast microphone (#111216) on articulated studio boom arm with warm brushed-brass thumbscrews (#d4af37) over a solid dark walnut clinical desk with articulated study lamp (desk_lamp_arm_01) and porcelain espresso cup, rim-lit by 3200K tungsten key and 5600K cool hair backlight",
+            "promptMotion": "Locked 100mm macro shallow depth-of-field focus pull across the matte-black Shure SM7B microphone capsule toward warm 3200K studio background bokeh, duration 3.2s, no humans, motion strength 2.0",
+            "usage": "Objeto de encuadre en primer término (Foreground Bokeh) para confesionarios y capítulos de voz en Piso 3."
+      },
+      {
+            "id": "obj-busto-marmol",
+            "handle": "@busto_marmol",
+            "category": "Botánica & Esculturas",
+            "icon": "fa-solid fa-seedling",
+            "badge": "Piso 3 · PODCAST",
+            "floor": 3,
+            "floorLabel": "P3 · The Mind Sanctuary & Boudoir",
+            "spotId": "podcast",
+            "modelId": "marble_bust_01",
+            "worldPos": {
+                  "x": -8.6,
+                  "y": 16.02,
+                  "z": -13.35
+            },
+            "camPos": {
+                  "x": -7.65,
+                  "y": 16.22,
+                  "z": -11.45
+            },
+            "camTarget": {
+                  "x": -8.6,
+                  "y": 16.08,
+                  "z": -13.35
+            },
+            "kelvinRecipe": "3200K Key / 5600K Rim (6:1 Clínico Chiaroscuro)",
+            "reduxWeight": 0.76,
+            "cnDepthStrength": 0.68,
+            "cnDepthEnd": 0.58,
+            "image": "vault_renders/obj-busto-marmol_beauty.png",
+            "depthImage": "vault_renders/obj-busto-marmol_depth.png",
+            "name": "Busto Clásico de Mármol & Pedestal de Nogal/Latón",
+            "concept": "Hero Prop 3D esculpido para B-Roll de autoridad intelectual en «The Mind Sanctuary» (Piso 3).",
+            "promptImg": "neoclassical sculpted Carrara white marble bust (marble_bust_01) with fine chiseled drapery resting on a dark walnut museum plinth crowned with a warm brushed-brass collar molding (#d4af37) in front of an exposed dark brick wall and tall mahogany bookcase, grazed by 3200K industrial wall sconce chiaroscuro light",
+            "promptMotion": "Slow 100mm macro rack focus from sculpted white marble bust profile to gilded psychoanalysis book spines under warm 3200K Edison wall glow, duration 3.4s, no humans, motion strength 2.0",
+            "usage": "Hero Prop 3D esculpido para B-Roll de autoridad intelectual en «The Mind Sanctuary» (Piso 3)."
+      },
+      {
+            "id": "obj-camara-reloj",
+            "handle": "@camara_reloj",
+            "category": "Intelecto & Estudio",
+            "icon": "fa-solid fa-book-open",
+            "badge": "Piso 3 · PODCAST",
+            "floor": 3,
+            "floorLabel": "P3 · The Mind Sanctuary & Boudoir",
+            "spotId": "podcast",
+            "modelId": "mantel_clock_01",
+            "worldPos": {
+                  "x": -5.3,
+                  "y": 15.58,
+                  "z": -10.5
+            },
+            "camPos": {
+                  "x": -3.6,
+                  "y": 15.94,
+                  "z": -8.9
+            },
+            "camTarget": {
+                  "x": -5.3,
+                  "y": 15.639999999999999,
+                  "z": -10.5
+            },
+            "kelvinRecipe": "3200K Key / 5600K Rim (6:1 Clínico Chiaroscuro)",
+            "reduxWeight": 0.75,
+            "cnDepthStrength": 0.68,
+            "cnDepthEnd": 0.58,
+            "image": "vault_renders/obj-camara-reloj_beauty.png",
+            "depthImage": "vault_renders/obj-camara-reloj_depth.png",
+            "name": "Reloj de Chimenea, Cámara Analógica & Taza Espresso",
+            "concept": "B-Roll 1:2 sobre el escritorio clínico de nogal en Piso 3.",
+            "promptImg": "antique mahogany mantel clock (mantel_clock_01) with warm brushed-brass bezel (#d4af37) and vintage rangefinder camera (Camera_01) in black pebble-grain leather and brass beside a porcelain espresso cup on a dark walnut clinical desk, catching warm 3200K Edison study lamp reflections",
+            "promptMotion": "Warm 3200K Edison lamp reflections gliding subtly across vintage camera lens glass, brushed-brass mantel clock bezel and dark walnut grain with wisps of espresso steam, 100mm macro, duration 3.3s, motion strength 2.1",
+            "usage": "B-Roll 1:2 sobre el escritorio clínico de nogal en Piso 3."
+      },
+      {
+            "id": "obj-copas-laton-bar",
+            "handle": "@copas_laton",
+            "category": "Café & Lifestyle",
+            "icon": "fa-solid fa-mug-hot",
+            "badge": "Piso 4 · BAR",
+            "floor": 4,
+            "floorLabel": "P4 · Penthouse Rooftop & Pool",
+            "spotId": "bar",
+            "modelId": "brass_goblets",
+            "worldPos": {
+                  "x": 5.5,
+                  "y": 20.73,
+                  "z": -9.8
+            },
+            "camPos": {
+                  "x": 4.8,
+                  "y": 21.020000000000003,
+                  "z": -8.35
+            },
+            "camTarget": {
+                  "x": 5.5,
+                  "y": 20.76,
+                  "z": -9.8
+            },
+            "kelvinRecipe": "2900K Key / 5400K Rim (5:1 Nocturno)",
+            "reduxWeight": 0.75,
+            "cnDepthStrength": 0.68,
+            "cnDepthEnd": 0.58,
+            "image": "vault_renders/obj-copas-laton-bar_beauty.png",
+            "depthImage": "vault_renders/obj-copas-laton-bar_depth.png",
+            "name": "Copas Rituales de Latón & Botellería en Barra de Cobre",
+            "concept": "B-Roll nocturno de lujo para Barra Botánica (Piso 4), Boudoir (Piso 3) y VIP Cabaret (PB).",
+            "promptImg": "hand-turned ornate brushed-brass cocktail goblets (brass_goblets, #d4af37) beside flickering brass candleholders and amber glass liquor bottles (wine_bottles_01) resting on a dark Nero Marquina marble bar counter with hammered copper facade (#c86446), glowing under 2900K warm bar backlighting and 5400K nocturnal sky rim",
+            "promptMotion": "Slow 100mm macro slider across gleaming brushed-brass goblets and backlit amber liquor bottles on hammered copper rooftop bar, warm bokeh lights twinkling softly, duration 3.3s, no humans, motion strength 2.2",
+            "usage": "B-Roll nocturno de lujo para Barra Botánica (Piso 4), Boudoir (Piso 3) y VIP Cabaret (PB)."
+      },
+      {
+            "id": "obj-pachira-basalto",
+            "handle": "@pachira_basalto",
+            "category": "Botánica & Esculturas",
+            "icon": "fa-solid fa-seedling",
+            "badge": "Piso 3 · PODCAST",
+            "floor": 3,
+            "floorLabel": "P3 · The Mind Sanctuary & Boudoir",
+            "spotId": "podcast",
+            "modelId": "pachira_aquatica_01",
+            "worldPos": {
+                  "x": -11.55,
+                  "y": 15.6,
+                  "z": -0.65
+            },
+            "camPos": {
+                  "x": -9.85,
+                  "y": 15.95,
+                  "z": 0.65
+            },
+            "camTarget": {
+                  "x": -11.55,
+                  "y": 15.75,
+                  "z": -0.65
+            },
+            "kelvinRecipe": "3200K Key / 5600K Rim (6:1 Clínico Chiaroscuro)",
+            "reduxWeight": 0.74,
+            "cnDepthStrength": 0.68,
+            "cnDepthEnd": 0.58,
+            "image": "vault_renders/obj-pachira-basalto_beauty.png",
+            "depthImage": "vault_renders/obj-pachira-basalto_depth.png",
+            "name": "Pachira Aquatica Trenzada en Macetero de Basalto & Latón",
+            "concept": "Ancla botánica perimetral de la Tríada Cromática en Piso 3, Piso 2, Piso 1, PB y Rooftop Piso 4.",
+            "promptImg": "tall braided Pachira aquatica indoor tree (pachira_aquatica_01) with glossy palmate dark-emerald leaves (#0B2B20) rooted in a cylindrical matte charcoal basalt cachepot (#1f232b) crowned with a warm brushed-brass collar rim (#d4af37), catching warm 3200K tungsten interior key light and 5600K balcony edge highlights",
+            "promptMotion": "Locked 100mm macro shot of glossy dark-emerald Pachira aquatica leaves swaying almost imperceptibly in warm indoor air above brushed-brass basalt planter rim, duration 3.2s, no humans, motion strength 2.0",
+            "usage": "Ancla botánica perimetral de la Tríada Cromática en Piso 3, Piso 2, Piso 1, PB y Rooftop Piso 4."
+      },
+      {
+            "id": "obj-vitrina-gotica-boudoir",
+            "handle": "@vitrina_gotica_boudoir",
+            "category": "Cuero & Fetish",
+            "icon": "fa-solid fa-mask",
+            "badge": "Piso 3 · BOUDOIR",
+            "floor": 3,
+            "floorLabel": "P3 · The Mind Sanctuary & Boudoir",
+            "spotId": "boudoir",
+            "modelId": "GothicCabinet_01",
+            "worldPos": {
+                  "x": 8.2,
+                  "y": 15.75,
+                  "z": -9.8
+            },
+            "camPos": {
+                  "x": 6.4,
+                  "y": 15.979999999999999,
+                  "z": -7.6
+            },
+            "camTarget": {
+                  "x": 8.2,
+                  "y": 15.75,
+                  "z": -9.8
+            },
+            "kelvinRecipe": "2200K Key / 4600K Rim (8:1 Tenebrismo Kubrick)",
+            "reduxWeight": 0.76,
+            "cnDepthStrength": 0.68,
+            "cnDepthEnd": 0.58,
+            "image": "vault_renders/obj-vitrina-gotica-boudoir_beauty.png",
+            "depthImage": "vault_renders/obj-vitrina-gotica-boudoir_depth.png",
+            "name": "Vitrina Gótica Tallada, Candelabros & Cuerdas Shibari",
+            "concept": "B-Roll insignia SET-04 Boudoir para capítulos de dominación consciente SSC (Cap. 3).",
+            "promptImg": "carved dark walnut gothic apothecary cabinet (GothicCabinet_01) with arched leaded-glass doors and antiqued brass hardware (#d4af37) flanked by flickering brass candleholders, brass goblets and a wall rack of coiled obsidian and muted-plum silk shibari ropes, bathed in 2200K candlelit chiaroscuro shadows",
+            "promptMotion": "Flickering 2200K candle flames casting slow dancing warm shadows across carved dark wood gothic cabinet and polished brass goblets in chiaroscuro boudoir, locked 100mm macro, duration 3.4s, motion strength 2.2",
+            "usage": "B-Roll insignia SET-04 Boudoir para capítulos de dominación consciente SSC (Cap. 3)."
+      },
+      {
+            "id": "obj-consola-vanity-barroca",
+            "handle": "@consola_vanity",
+            "category": "Sensorial & Spa",
+            "icon": "fa-solid fa-spa",
+            "badge": "Piso 2 · VANITY",
+            "floor": 2,
+            "floorLabel": "P2 · Residencia, Vanity & Spa",
+            "spotId": "vanity",
+            "modelId": "ClassicConsole_01",
+            "worldPos": {
+                  "x": -0.35,
+                  "y": 10.680000000000001,
+                  "z": -13.12
+            },
+            "camPos": {
+                  "x": 0.42,
+                  "y": 10.96,
+                  "z": -11.65
+            },
+            "camTarget": {
+                  "x": -0.35,
+                  "y": 10.680000000000001,
+                  "z": -13.12
+            },
+            "kelvinRecipe": "3400K Key / 4800K Rim (3.5:1 Beauty Envolvente)",
+            "reduxWeight": 0.76,
+            "cnDepthStrength": 0.68,
+            "cnDepthEnd": 0.58,
+            "image": "vault_renders/obj-consola-vanity-barroca_beauty.png",
+            "depthImage": "vault_renders/obj-consola-vanity-barroca_depth.png",
+            "name": "Consola Barroca de Tocador, Frascos Ámbar & Jarrón Latón",
+            "concept": "B-Roll 1:2 para escenas de confesionario frente al espejo planar del Piso 2 (Spot Vanity).",
+            "promptImg": "carved dark walnut and antique-gilt baroque console table (ClassicConsole_01) displaying faceted amber glass perfume flacons with brushed-brass atomizers (#d4af37), crimson matte lipstick in a brass tube and an ornate fluted brass vase (brass_vase_01) below a 12-bulb glowing vanity mirror, illuminated by 3400K warm beauty bulbs",
+            "promptMotion": "Ultra-slow 100mm macro glide across amber glass perfume flacons and fluted brass vase on carved baroque vanity console catching warm 3400K mirror bulb reflections, duration 3.2s, no humans, motion strength 2.0",
+            "usage": "B-Roll 1:2 para escenas de confesionario frente al espejo planar del Piso 2 (Spot Vanity)."
+      },
+      {
+            "id": "obj-perchero-atelier-vanity",
+            "handle": "@perchero_atelier_vanity",
+            "category": "Vestuario & Joyas",
+            "icon": "fa-solid fa-shirt",
+            "badge": "Piso 2 · VANITY",
+            "floor": 2,
+            "floorLabel": "P2 · Residencia, Vanity & Spa",
+            "spotId": "vanity",
+            "modelId": "fancy_picture_frame_01",
+            "worldPos": {
+                  "x": -3.45,
+                  "y": 10.98,
+                  "z": -13.15
+            },
+            "camPos": {
+                  "x": -1.65,
+                  "y": 11.120000000000001,
+                  "z": -10.85
+            },
+            "camTarget": {
+                  "x": -3.45,
+                  "y": 10.98,
+                  "z": -13.15
+            },
+            "kelvinRecipe": "3400K Key / 4800K Rim (3.5:1 Beauty Envolvente)",
+            "reduxWeight": 0.75,
+            "cnDepthStrength": 0.68,
+            "cnDepthEnd": 0.58,
+            "image": "vault_renders/obj-perchero-atelier-vanity_beauty.png",
+            "depthImage": "vault_renders/obj-perchero-atelier-vanity_depth.png",
+            "name": "Perchero Couture Atelier en Latón Cepillado & Óleo Holandés",
+            "concept": "Continuidad Perchero → Cuerpo en el vestidor privado de Alina (Piso 2 Vanity).",
+            "promptImg": "bespoke brushed-brass couture wardrobe rack (#d4af37) on bevelled dark walnut plinth holding draped deep-emerald velvet evening gown (#0B2B20), dark charcoal silk charmeuse slip (#1f232b), satin-black leather bodice (#111216) and cognac leather hatbox (#5c3a24) beneath an ornate gilded Dutch still-life oil painting (fancy_picture_frame_01), bathed in 3400K dressing-room light",
+            "promptMotion": "Soft 3400K vanity bulb light caressing draped charcoal silk charmeuse, emerald velvet folds and warm brushed-brass hangers in quiet dressing room, locked 100mm macro, duration 3.3s, motion strength 2.0",
+            "usage": "Continuidad Perchero → Cuerpo en el vestidor privado de Alina (Piso 2 Vanity)."
+      },
+      {
+            "id": "obj-porcelana-isla-marquina",
+            "handle": "@porcelana_marquina",
+            "category": "Café & Lifestyle",
+            "icon": "fa-solid fa-mug-hot",
+            "badge": "Piso 2 · KITCHEN",
+            "floor": 2,
+            "floorLabel": "P2 · Residencia, Vanity & Spa",
+            "spotId": "kitchen",
+            "modelId": "tea_set_01",
+            "worldPos": {
+                  "x": 7.25,
+                  "y": 10.82,
+                  "z": -8.05
+            },
+            "camPos": {
+                  "x": 5.75,
+                  "y": 11.06,
+                  "z": -6.85
+            },
+            "camTarget": {
+                  "x": 7.25,
+                  "y": 10.82,
+                  "z": -8.05
+            },
+            "kelvinRecipe": "3800K Key / 5500K Rim (3:1 Matinal Natural)",
+            "reduxWeight": 0.74,
+            "cnDepthStrength": 0.68,
+            "cnDepthEnd": 0.58,
+            "image": "vault_renders/obj-porcelana-isla-marquina_beauty.png",
+            "depthImage": "vault_renders/obj-porcelana-isla-marquina_depth.png",
+            "name": "Servicio de Porcelana & Latón sobre Isla Nero Marquina",
+            "concept": "B-Roll matutino de lifestyle residencial en la Cocina de Autor del Piso 2.",
+            "promptImg": "fine glazed ivory porcelain tea and espresso service set (tea_set_01) with brushed-brass goblets and vintage wine bottles resting on a honed black Nero Marquina marble kitchen island (#111216) with warm copper-vein highlights under modern warm pendant lamps, illuminated by 3800K morning key light",
+            "promptMotion": "Smooth lateral 100mm macro slider across ivory porcelain cup with rising morning steam on veined black Nero Marquina marble counter, duration 3.2s, no humans, motion strength 2.1",
+            "usage": "B-Roll matutino de lifestyle residencial en la Cocina de Autor del Piso 2."
+      },
+      {
+            "id": "obj-butaca-lectura-suite",
+            "handle": "@butaca_lectura_suite",
+            "category": "Arte & Mobiliario",
+            "icon": "fa-solid fa-couch",
+            "badge": "Piso 2 · SUITE",
+            "floor": 2,
+            "floorLabel": "P2 · Residencia, Vanity & Spa",
+            "spotId": "suite",
+            "modelId": "mid_century_lounge_chair",
+            "worldPos": {
+                  "x": -3.35,
+                  "y": 10.350000000000001,
+                  "z": -1.65
+            },
+            "camPos": {
+                  "x": -1.4,
+                  "y": 10.98,
+                  "z": -0.2
+            },
+            "camTarget": {
+                  "x": -3.2,
+                  "y": 10.450000000000001,
+                  "z": -1.6
+            },
+            "kelvinRecipe": "2800K Key / 4600K Rim (4:1 Íntimo Nocturno)",
+            "reduxWeight": 0.74,
+            "cnDepthStrength": 0.68,
+            "cnDepthEnd": 0.58,
+            "image": "vault_renders/obj-butaca-lectura-suite_beauty.png",
+            "depthImage": "vault_renders/obj-butaca-lectura-suite_depth.png",
+            "name": "Butaca Mid-Century de Nogal, Lino Crudo & Reloj de Mesilla",
+            "concept": "Rincón de lectura en la Suite Principal Piso 2.",
+            "promptImg": "sculpted mid-century dark walnut lounge chair (mid_century_lounge_chair) upholstered in raw ivory Belgian linen (#ebe4d5) beside a tall walnut side table (side_table_tall_01) topped with a brass-trimmed mantel clock on a crimson-obsidian Persian rug, bathed in 2800K bedside lamp glow and 4600K Eixample balcony twilight",
+            "promptMotion": "Gentle 2800K golden balcony and bedside light shifting across woven linen cushions and sculpted dark walnut lounge chair grain, locked 100mm still-life, duration 3.3s, motion strength 2.0",
+            "usage": "Rincón de lectura en la Suite Principal Piso 2."
+      },
+      {
+            "id": "obj-faroles-teca-pool",
+            "handle": "@faroles_teca_pool",
+            "category": "Sensorial & Spa",
+            "icon": "fa-solid fa-spa",
+            "badge": "Piso 4 · POOL",
+            "floor": 4,
+            "floorLabel": "P4 · Penthouse Rooftop & Pool",
+            "spotId": "pool",
+            "modelId": "wooden_lantern_01",
+            "worldPos": {
+                  "x": -8.6,
+                  "y": 19.98,
+                  "z": -6.9
+            },
+            "camPos": {
+                  "x": -6.9,
+                  "y": 20.450000000000003,
+                  "z": -5.4
+            },
+            "camTarget": {
+                  "x": -8.6,
+                  "y": 19.98,
+                  "z": -6.9
+            },
+            "kelvinRecipe": "4300K Key / 2800K Rim (3:1 Orgánico)",
+            "reduxWeight": 0.75,
+            "cnDepthStrength": 0.68,
+            "cnDepthEnd": 0.58,
+            "image": "vault_renders/obj-faroles-teca-pool_beauty.png",
+            "depthImage": "vault_renders/obj-faroles-teca-pool_depth.png",
+            "name": "Faroles de Teca, Tumbonas en Lino & Copas Junto al Agua",
+            "concept": "B-Roll 1:2 para escenas de retiro sensorial junto a la Plunge Pool del Piso 4.",
+            "promptImg": "handcrafted aged-teak rooftop floor lantern (wooden_lantern_01) with warm brass latch (#d4af37) and glowing 2800K filament candle beside raw ivory linen sun-lounger cushions (#ebe4d5) and ornate brass goblets on a slatted teak deck bordering a turquoise basalt plunge pool, reflecting 4300K sunset caustics",
+            "promptMotion": "Gentle 4300K sunset water caustics shimmering across aged teak deck planks, raw linen lounger cushions and warm 2800K lantern glass, locked 100mm macro, duration 3.3s, motion strength 2.2",
+            "usage": "B-Roll 1:2 para escenas de retiro sensorial junto a la Plunge Pool del Piso 4."
+      },
+      {
+            "id": "obj-escultura-gotica-rooftop",
+            "handle": "@escultura_gotica_pool",
+            "category": "Botánica & Esculturas",
+            "icon": "fa-solid fa-seedling",
+            "badge": "Piso 4 · POOL",
+            "floor": 4,
+            "floorLabel": "P4 · Penthouse Rooftop & Pool",
+            "spotId": "pool",
+            "modelId": "gothic_statue",
+            "worldPos": {
+                  "x": -10.2,
+                  "y": 20.950000000000003,
+                  "z": -12.2
+            },
+            "camPos": {
+                  "x": -8.2,
+                  "y": 21.150000000000002,
+                  "z": -9.8
+            },
+            "camTarget": {
+                  "x": -10.2,
+                  "y": 20.950000000000003,
+                  "z": -12.2
+            },
+            "kelvinRecipe": "4300K Key / 2800K Rim (3:1 Orgánico)",
+            "reduxWeight": 0.75,
+            "cnDepthStrength": 0.68,
+            "cnDepthEnd": 0.58,
+            "image": "vault_renders/obj-escultura-gotica-rooftop_beauty.png",
+            "depthImage": "vault_renders/obj-escultura-gotica-rooftop_depth.png",
+            "name": "Escultura Gótica en Piedra & Perchero Cabana Resort",
+            "concept": "Foco arquitectónico y continuidad de vestuario resort en el Penthouse Piso 4.",
+            "promptImg": "weathered classical gothic carved limestone statue (gothic_statue) mounted on a matte charcoal basalt plinth with brushed-brass trim (#d4af37) beside a brushed-brass poolside cabana rack holding draped washed-linen resort garments and Mediterranean foliage planters, bathed in 4300K golden sunset rim light",
+            "promptMotion": "Golden 4300K sunset breeze rustling tropical foliage beside carved gothic stone sculpture and draped linen resort robes on rooftop deck, locked 100mm macro, duration 3.3s, motion strength 2.0",
+            "usage": "Foco arquitectónico y continuidad de vestuario resort en el Penthouse Piso 4."
+      },
+      {
+            "id": "obj-libreria-busto-cafe",
+            "handle": "@libreria_busto_cafe",
+            "category": "Arte & Mobiliario",
+            "icon": "fa-solid fa-couch",
+            "badge": "Piso 1 · CAFE",
+            "floor": 1,
+            "floorLabel": "P1 · Le Velvet Café",
+            "spotId": "cafe",
+            "modelId": "steel_frame_shelves_03",
+            "worldPos": {
+                  "x": -11.9,
+                  "y": 6.15,
+                  "z": -9.8
+            },
+            "camPos": {
+                  "x": -9.4,
+                  "y": 6.260000000000001,
+                  "z": -8.2
+            },
+            "camTarget": {
+                  "x": -11.9,
+                  "y": 6.15,
+                  "z": -9.8
+            },
+            "kelvinRecipe": "4600K Key / 3100K Rim (2.8:1 Editorial Luminoso)",
+            "reduxWeight": 0.74,
+            "cnDepthStrength": 0.68,
+            "cnDepthEnd": 0.58,
+            "image": "vault_renders/obj-libreria-busto-cafe_beauty.png",
+            "depthImage": "vault_renders/obj-libreria-busto-cafe_depth.png",
+            "name": "Librería Modernista, Busto Clásico & Perchero Bistró",
+            "concept": "Fondo vestido 3D y B-Roll cultural para Le Velvet Café (Piso 1).",
+            "promptImg": "modernist matte-obsidian steel and dark-walnut literary bookcase (steel_frame_shelves_03) stocked with art monographs, antique ceramic vases and bronze horse sculptures beside a neoclassical white marble bust on a Carrara plinth with brushed-brass trim (#d4af37), illuminated by 4600K Eixample daylight and 3100K chandelier warmth",
+            "promptMotion": "Warm 4600K morning sunlight gliding across leatherbound art book spines, sculpted white marble bust and gilded Dutch oil frames in literary cafe corner, locked 100mm macro, duration 3.3s, motion strength 2.0",
+            "usage": "Fondo vestido 3D y B-Roll cultural para Le Velvet Café (Piso 1)."
+      },
+      {
+            "id": "obj-salon-lectura-walk-cafe",
+            "handle": "@salon_lectura_cafe",
+            "category": "Arte & Mobiliario",
+            "icon": "fa-solid fa-couch",
+            "badge": "Piso 1 · WALK_CAFE",
+            "floor": 1,
+            "floorLabel": "P1 · Le Velvet Café",
+            "spotId": "walk_cafe",
+            "modelId": "ArmChair_01",
+            "worldPos": {
+                  "x": 6.4,
+                  "y": 5.58,
+                  "z": -4.2
+            },
+            "camPos": {
+                  "x": 4.8,
+                  "y": 6.050000000000001,
+                  "z": -2.6
+            },
+            "camTarget": {
+                  "x": 6.4,
+                  "y": 5.58,
+                  "z": -4.2
+            },
+            "kelvinRecipe": "5000K Key / 3400K Rim (3:1 Contraluz Lubezki)",
+            "reduxWeight": 0.74,
+            "cnDepthStrength": 0.68,
+            "cnDepthEnd": 0.58,
+            "image": "vault_renders/obj-salon-lectura-walk-cafe_beauty.png",
+            "depthImage": "vault_renders/obj-salon-lectura-walk-cafe_depth.png",
+            "name": "Butaca Tufted de Salón, Mesa Redonda & Balcón Eixample",
+            "concept": "B-Roll de transición para secuencias walking SET-02 en Piso 1.",
+            "promptImg": "classic tufted armchair (ArmChair_01) with raw ivory linen throw pillows beside a round dark-walnut coffee table (coffee_table_round_01) holding a stoneware ceramic vase and art monographs on an ivory woven rug over Carrara marble floor, bathed in 5000K Eixample balcony sunbeams",
+            "promptMotion": "Warm 5000K afternoon sunbeams shifting gently across tufted armchair upholstery, art monograph stack and Carrara marble floor, locked 100mm macro still, duration 3.0s, motion strength 2.0",
+            "usage": "B-Roll de transición para secuencias walking SET-02 en Piso 1."
+      },
+      {
+            "id": "obj-reservado-vip-cabaret",
+            "handle": "@reservado_vip_cabaret",
+            "category": "Café & Lifestyle",
+            "icon": "fa-solid fa-mug-hot",
+            "badge": "Piso 0 · CABARET",
+            "floor": 0,
+            "floorLabel": "PB · Cabaret & Parking",
+            "spotId": "cabaret",
+            "modelId": "brass_goblets",
+            "worldPos": {
+                  "x": 8.1,
+                  "y": 0.72,
+                  "z": -2.5
+            },
+            "camPos": {
+                  "x": 6.6,
+                  "y": 1.18,
+                  "z": -1.4
+            },
+            "camTarget": {
+                  "x": 8.1,
+                  "y": 0.72,
+                  "z": -2.5
+            },
+            "kelvinRecipe": "2800K Key / 6000K Rim (7:1 Neon-Noir Escénico)",
+            "reduxWeight": 0.75,
+            "cnDepthStrength": 0.68,
+            "cnDepthEnd": 0.58,
+            "image": "vault_renders/obj-reservado-vip-cabaret_beauty.png",
+            "depthImage": "vault_renders/obj-reservado-vip-cabaret_depth.png",
+            "name": "Mesa VIP Speakeasy con Copas de Latón & Candelabros",
+            "concept": "B-Roll 1:2 de atmósfera nocturna para el Speakeasy Cabaret en Planta Baja.",
+            "promptImg": "round dark-walnut speakeasy VIP table (coffee_table_round_01) set with ornate polished brushed-brass goblets (brass_goblets, #d4af37) and flickering three-arm brass candelabra beside a tufted velvet armchair on a crimson Persian rug, catching 2800K candlelight and subtle 6000K neon-noir cabaret rim reflections",
+            "promptMotion": "Warm 2800K candlelight and subtle neon-noir cabaret reflections glinting across polished brass goblets and dark walnut VIP table, locked 100mm macro, duration 3.2s, no humans, motion strength 2.2",
+            "usage": "B-Roll 1:2 de atmósfera nocturna para el Speakeasy Cabaret en Planta Baja."
+      },
+      {
+            "id": "obj-catenarias-farola-parking",
+            "handle": "@catenarias_vip_parking",
+            "category": "Arte & Mobiliario",
+            "icon": "fa-solid fa-couch",
+            "badge": "Piso 0 · PARKING",
+            "floor": 0,
+            "floorLabel": "PB · Cabaret & Parking",
+            "spotId": "parking",
+            "modelId": "street_lamp_01",
+            "worldPos": {
+                  "x": -1.25,
+                  "y": 0.95,
+                  "z": 3.3
+            },
+            "camPos": {
+                  "x": -2.6,
+                  "y": 1.35,
+                  "z": 5.6
+            },
+            "camTarget": {
+                  "x": -1.1,
+                  "y": 0.95,
+                  "z": 3.3
+            },
+            "kelvinRecipe": "3000K Key / 5800K Rim (5:1 Cinematográfico Nocturno)",
+            "reduxWeight": 0.75,
+            "cnDepthStrength": 0.68,
+            "cnDepthEnd": 0.58,
+            "image": "vault_renders/obj-catenarias-farola-parking_beauty.png",
+            "depthImage": "vault_renders/obj-catenarias-farola-parking_depth.png",
+            "name": "Catenarias VIP en Latón, Terciopelo & Farola Clásica",
+            "concept": "B-Roll exterior de llegada VIP bajo la marquesina NOCTURNE en Planta Baja.",
+            "promptImg": "heavy turned brushed-brass VIP stanchion posts (#d4af37) strung with plush crimson velvet barrier ropes flanking a red carpet runner on wet brushed-concrete sidewalk beside a classical cast-iron boulevard streetlamp (street_lamp_01), reflecting 3000K lantern halation and glowing NOCTURNE marquee light",
+            "promptMotion": "Warm 3000K streetlamp and neon marquee reflections shimmering subtly on turned brushed-brass VIP stanchion post and crimson velvet rope at night, locked 100mm macro shallow depth of field, duration 3.2s, motion strength 2.1",
+            "usage": "B-Roll exterior de llegada VIP bajo la marquesina NOCTURNE en Planta Baja."
+      },
+      {
+            "id": "obj-look-charcoal-silk-slip",
+            "handle": "@look_charcoal_silk_slip",
+            "category": "Vestuario & Joyas",
+            "icon": "fa-solid fa-shirt",
+            "badge": "Piso 2 · VANITY",
+            "floor": 2,
+            "floorLabel": "P2 · Residencia, Vanity & Spa",
+            "spotId": "vanity",
+            "modelId": "CoutureRack_Atelier",
+            "worldPos": {
+                  "x": -3.45,
+                  "y": 11.020000000000001,
+                  "z": -13.22
+            },
+            "camPos": {
+                  "x": -2.15,
+                  "y": 11.15,
+                  "z": -11.35
+            },
+            "camTarget": {
+                  "x": -3.45,
+                  "y": 10.98,
+                  "z": -13.22
+            },
+            "kelvinRecipe": "3400K Key / 4800K Rim (3.5:1 Beauty Envolvente)",
+            "reduxWeight": 0.76,
+            "cnDepthStrength": 0.68,
+            "cnDepthEnd": 0.58,
+            "image": "vault_renders/obj-look-charcoal-silk-slip_beauty.png",
+            "depthImage": "vault_renders/obj-look-charcoal-silk-slip_depth.png",
+            "name": "Look 01 · Vestido Lencero Seda Charmeuse Carbón (En Perchero)",
+            "concept": "Referencia Virtual Try-On / IP-Adapter y continuidad Perchero → Cuerpo en Piso 2 (Vanity, Suite, Kitchen).",
+            "promptImg": "bias-cut dark charcoal silk charmeuse slip robe (#1f232b) with liquid matte-satin drape and minimalist warm brushed-brass collarbone chain (#d4af37) suspended on a sculpted dark-walnut hanger from a brushed-brass atelier garment rack, catching soft 3400K vanity bulb highlights with zero moiré",
+            "promptMotion": "Fluid dark charcoal silk charmeuse slip robe hanging on brushed-brass atelier rack responds with imperceptible air breath and soft 3400K specular sheen, locked 100mm macro, duration 3.2s, motion strength 2.0",
+            "usage": "Referencia Virtual Try-On / IP-Adapter y continuidad Perchero → Cuerpo en Piso 2 (Vanity, Suite, Kitchen)."
+      },
+      {
+            "id": "obj-look-clinical-blazer-corset",
+            "handle": "@look_clinical_blazer_corset",
+            "category": "Vestuario & Joyas",
+            "icon": "fa-solid fa-shirt",
+            "badge": "Piso 3 · PODCAST",
+            "floor": 3,
+            "floorLabel": "P3 · The Mind Sanctuary & Boudoir",
+            "spotId": "podcast",
+            "modelId": "BoutiqueStand_Podcast",
+            "worldPos": {
+                  "x": -1.15,
+                  "y": 15.95,
+                  "z": -5.85
+            },
+            "camPos": {
+                  "x": -2.55,
+                  "y": 16.08,
+                  "z": -4.45
+            },
+            "camTarget": {
+                  "x": -1.15,
+                  "y": 15.92,
+                  "z": -5.85
+            },
+            "kelvinRecipe": "3200K Key / 5600K Rim (6:1 Clínico Chiaroscuro)",
+            "reduxWeight": 0.76,
+            "cnDepthStrength": 0.68,
+            "cnDepthEnd": 0.58,
+            "image": "vault_renders/obj-look-clinical-blazer-corset_beauty.png",
+            "depthImage": "vault_renders/obj-look-clinical-blazer-corset_depth.png",
+            "name": "Look 02 · Blazer Sastre Negro & Corsé Esmeralda (En Perchero)",
+            "concept": "Uniforme insignia de «The Mind Sanctuary» (Piso 3 Podcast y Piso 1 Café).",
+            "promptImg": "tailored unstructured matte obsidian wool-crepe blazer (#111216) over a structured deep forest-emerald bodice (#0B2B20) with warm vintage brushed-brass hardware (#d4af37) draped on a turned dark-walnut and basalt boutique valet coat stand with brass S-hooks, illuminated by 3200K studio tungsten key light",
+            "promptMotion": "Locked 100mm macro shot of crisp matte black wool-crepe lapel and warm brushed-brass crown hooks on walnut valet stand in chiaroscuro podcast loft, duration 3.2s, motion strength 2.0",
+            "usage": "Uniforme insignia de «The Mind Sanctuary» (Piso 3 Podcast y Piso 1 Café)."
+      },
+      {
+            "id": "obj-look-boudoir-leather-choker",
+            "handle": "@look_boudoir_leather_choker",
+            "category": "Vestuario & Joyas",
+            "icon": "fa-solid fa-shirt",
+            "badge": "Piso 3 · BOUDOIR",
+            "floor": 3,
+            "floorLabel": "P3 · The Mind Sanctuary & Boudoir",
+            "spotId": "boudoir",
+            "modelId": "CoutureRack_Boudoir",
+            "worldPos": {
+                  "x": 9.25,
+                  "y": 15.92,
+                  "z": -7.55
+            },
+            "camPos": {
+                  "x": 7.45,
+                  "y": 16.06,
+                  "z": -6.35
+            },
+            "camTarget": {
+                  "x": 9.25,
+                  "y": 15.92,
+                  "z": -7.55
+            },
+            "kelvinRecipe": "2200K Key / 4600K Rim (8:1 Tenebrismo Kubrick)",
+            "reduxWeight": 0.77,
+            "cnDepthStrength": 0.68,
+            "cnDepthEnd": 0.58,
+            "image": "vault_renders/obj-look-boudoir-leather-choker_beauty.png",
+            "depthImage": "vault_renders/obj-look-boudoir-leather-choker_depth.png",
+            "name": "Look 03 · Corsé Sastre en Cuero Satinado & Choker O-Ring (En Perchero)",
+            "concept": "Referencia maestra Wardrobe #007AFF y continuidad Perchero → Cuerpo en Boudoir Piso 3.",
+            "promptImg": "bespoke architectural satin-finish black full-grain leather corset (#111216) paired with a handcrafted leather collar choker featuring a warm brushed-brass center O-ring (#d4af37) hanging on a dark-walnut and brushed-brass couture rack in a candlelit boudoir, catching 2200K flame catchlights",
+            "promptMotion": "Supple satin-black leather corset and brushed-brass O-ring choker hanging on couture rack glint softly under flickering 2200K candlelight, locked 100mm macro, duration 3.2s, motion strength 2.0",
+            "usage": "Referencia maestra Wardrobe #007AFF y continuidad Perchero → Cuerpo en Boudoir Piso 3."
+      },
+      {
+            "id": "obj-look-emerald-velvet-evening",
+            "handle": "@look_emerald_velvet_evening",
+            "category": "Vestuario & Joyas",
+            "icon": "fa-solid fa-shirt",
+            "badge": "Piso 0 · CABARET",
+            "floor": 0,
+            "floorLabel": "PB · Cabaret & Parking",
+            "spotId": "cabaret",
+            "modelId": "CoutureRack_Cabaret",
+            "worldPos": {
+                  "x": 11.55,
+                  "y": 1.22,
+                  "z": -1.65
+            },
+            "camPos": {
+                  "x": 9.65,
+                  "y": 1.36,
+                  "z": -1.15
+            },
+            "camTarget": {
+                  "x": 11.55,
+                  "y": 1.18,
+                  "z": -1.65
+            },
+            "kelvinRecipe": "2800K Key / 6000K Rim (7:1 Neon-Noir Escénico)",
+            "reduxWeight": 0.76,
+            "cnDepthStrength": 0.68,
+            "cnDepthEnd": 0.58,
+            "image": "vault_renders/obj-look-emerald-velvet-evening_beauty.png",
+            "depthImage": "vault_renders/obj-look-emerald-velvet-evening_depth.png",
+            "name": "Look 04 · Vestido Nocturne en Terciopelo Verde Esmeralda (En Perchero)",
+            "concept": "Vestuario de gala para Planta Baja (Cabaret/Parking) y Piso 4 (Barra Nocturna).",
+            "promptImg": "floor-length deep forest-emerald silk-velvet evening gown (#0B2B20) with sculpted off-shoulder fold and antique brushed-brass cuff accent (#d4af37) draped on a dark walnut and brushed-brass cloakroom couture rack in a speakeasy lounge, absorbing shadow with directional 2800K velvet nap sheen",
+            "promptMotion": "Plush deep-emerald velvet evening gown on brushed-brass cloakroom rack catches warm 2800K speakeasy candlelight along its directional nap, locked 100mm macro, duration 3.2s, motion strength 2.0",
+            "usage": "Vestuario de gala para Planta Baja (Cabaret/Parking) y Piso 4 (Barra Nocturna)."
+      },
+      {
+            "id": "obj-look-tulum-black-linen-wrap",
+            "handle": "@look_tulum_black_linen_wrap",
+            "category": "Vestuario & Joyas",
+            "icon": "fa-solid fa-shirt",
+            "badge": "Piso 4 · POOL",
+            "floor": 4,
+            "floorLabel": "P4 · Penthouse Rooftop & Pool",
+            "spotId": "pool",
+            "modelId": "CoutureRack_Resort",
+            "worldPos": {
+                  "x": -11.55,
+                  "y": 20.82,
+                  "z": -6.9
+            },
+            "camPos": {
+                  "x": -9.55,
+                  "y": 20.98,
+                  "z": -6.15
+            },
+            "camTarget": {
+                  "x": -11.55,
+                  "y": 20.78,
+                  "z": -6.9
+            },
+            "kelvinRecipe": "4300K Key / 2800K Rim (3:1 Orgánico)",
+            "reduxWeight": 0.75,
+            "cnDepthStrength": 0.68,
+            "cnDepthEnd": 0.58,
+            "image": "vault_renders/obj-look-tulum-black-linen-wrap_beauty.png",
+            "depthImage": "vault_renders/obj-look-tulum-black-linen-wrap_depth.png",
+            "name": "Look 05 · Resort Wrap de Lino Lavado Negro & Pareo (En Cabana Rack)",
+            "concept": "Continuidad Perchero → Cuerpo en el Penthouse Rooftop Piso 4 (Pool & Bar).",
+            "promptImg": "minimalist washed charcoal-black Belgian linen resort wrap and sarong (#1f232b) paired with raw ivory linen separates (#ebe4d5) and fine brushed-brass body-chain hardware (#d4af37) suspended on an aged-teak and brushed-brass poolside cabana garment rack, glowing with 4300K sunset water caustics",
+            "promptMotion": "Lightweight washed black and raw ivory linen resort garments on teak-and-brass poolside cabana rack sway gently in warm 4300K rooftop sunset breeze, locked 100mm macro, duration 3.3s, motion strength 2.1",
+            "usage": "Continuidad Perchero → Cuerpo en el Penthouse Rooftop Piso 4 (Pool & Bar)."
+      },
+      {
+            "id": "obj-look-eixample-cream-trench",
+            "handle": "@look_eixample_cream_trench",
+            "category": "Vestuario & Joyas",
+            "icon": "fa-solid fa-shirt",
+            "badge": "Piso 1 · CAFE",
+            "floor": 1,
+            "floorLabel": "P1 · Le Velvet Café",
+            "spotId": "cafe",
+            "modelId": "BoutiqueStand_Cafe",
+            "worldPos": {
+                  "x": -9.15,
+                  "y": 6.15,
+                  "z": -13.15
+            },
+            "camPos": {
+                  "x": -7.75,
+                  "y": 6.28,
+                  "z": -11.55
+            },
+            "camTarget": {
+                  "x": -9.15,
+                  "y": 6.12,
+                  "z": -13.15
+            },
+            "kelvinRecipe": "4600K Key / 3100K Rim (2.8:1 Editorial Luminoso)",
+            "reduxWeight": 0.75,
+            "cnDepthStrength": 0.68,
+            "cnDepthEnd": 0.58,
+            "image": "vault_renders/obj-look-eixample-cream-trench_beauty.png",
+            "depthImage": "vault_renders/obj-look-eixample-cream-trench_depth.png",
+            "name": "Look 06 · Camisa Seda Marfil Crudo & Palazzo Tabaco (En Perchero Bistró)",
+            "concept": "Continuidad Perchero → Cuerpo para escenas diurnas en Piso 1 (Le Velvet Café) y Piso 2 (Cocina).",
+            "promptImg": "tailored raw-ivory silk shirt (#ebe4d5) and high-waisted tobacco-brown leather-trimmed palazzo drape (#5c3a24) with an obsidian felt wide-brim hat resting on a turned dark-walnut and basalt Parisian bistro coat stand with brushed-brass S-hooks (#d4af37), lit by 4600K Mediterranean morning daylight",
+            "promptMotion": "Soft 4600K Eixample morning daylight caressing raw ivory silk shirt and tobacco leather stole on walnut-and-brass bistro coat stand, locked 100mm macro, duration 3.2s, motion strength 2.0",
+            "usage": "Continuidad Perchero → Cuerpo para escenas diurnas en Piso 1 (Le Velvet Café) y Piso 2 (Cocina)."
+      },
+      {
+            "id": "obj-look-spa-minimal-towel-silk",
+            "handle": "@look_spa_minimal_towel_silk",
+            "category": "Vestuario & Joyas",
+            "icon": "fa-solid fa-shirt",
+            "badge": "Piso 2 · BATH",
+            "floor": 2,
+            "floorLabel": "P2 · Residencia, Vanity & Spa",
+            "spotId": "bath",
+            "modelId": "BoutiqueStand_Spa",
+            "worldPos": {
+                  "x": -5.85,
+                  "y": 11.05,
+                  "z": -13.15
+            },
+            "camPos": {
+                  "x": -7.15,
+                  "y": 11.18,
+                  "z": -11.55
+            },
+            "camTarget": {
+                  "x": -5.85,
+                  "y": 11.020000000000001,
+                  "z": -13.15
+            },
+            "kelvinRecipe": "2600K Key / 5200K Rim (6:1 Monolítico Suave)",
+            "reduxWeight": 0.75,
+            "cnDepthStrength": 0.68,
+            "cnDepthEnd": 0.58,
+            "image": "vault_renders/obj-look-spa-minimal-towel-silk_beauty.png",
+            "depthImage": "vault_renders/obj-look-spa-minimal-towel-silk_depth.png",
+            "name": "Look 07 · Envoltura de Lino Belga Crudo & Ritual Spa (En Perchero Spa)",
+            "concept": "Continuidad Perchero → Cuerpo en el Santuario Hidrotermal Piso 2 (Spot Bath).",
+            "promptImg": "plush raw oatmeal-ivory Belgian linen spa sheet wrap (#ebe4d5) and cognac leather trim stole (#5c3a24) draped over a turned dark-walnut valet stand with warm brushed-brass hooks (#d4af37) on a basalt pedestal beside the hydrothermal spa partition, glowing under 2600K candlelight and 5200K diffused rim",
+            "promptMotion": "Delicate spa steam and 2600K candle glow drifting past raw ivory Belgian linen wrap on brushed-brass and walnut valet stand, locked 100mm macro, duration 3.2s, motion strength 2.0",
+            "usage": "Continuidad Perchero → Cuerpo en el Santuario Hidrotermal Piso 2 (Spot Bath)."
+      },
+      {
+            "id": "obj-anthurium-marfil-vanity",
+            "handle": "@anthurium_marfil",
+            "category": "Botánica & Esculturas",
+            "icon": "fa-solid fa-seedling",
+            "badge": "Piso 2 · VANITY",
+            "floor": 2,
+            "floorLabel": "P2 · Residencia, Vanity & Spa",
+            "spotId": "vanity",
+            "modelId": "anthurium_botany_01",
+            "worldPos": {
+                  "x": 1.65,
+                  "y": 10.280000000000001,
+                  "z": -13.35
+            },
+            "camPos": {
+                  "x": 1.05,
+                  "y": 10.65,
+                  "z": -11.95
+            },
+            "camTarget": {
+                  "x": 1.65,
+                  "y": 10.25,
+                  "z": -13.35
+            },
+            "kelvinRecipe": "3400K Key / 4800K Rim (3.5:1 Beauty Envolvente)",
+            "reduxWeight": 0.75,
+            "cnDepthStrength": 0.68,
+            "cnDepthEnd": 0.58,
+            "image": "vault_renders/obj-anthurium-marfil-vanity_beauty.png",
+            "depthImage": "vault_renders/obj-anthurium-marfil-vanity_depth.png",
+            "name": "Anthurium Botany en Macetero Marfil Crudo & Aro de Latón",
+            "concept": "Acento botánico de primer y tercer término en Piso 2 Vanity y jardineras del Santuario.",
+            "promptImg": "sculpted tropical Anthurium andraeanum botanical specimen (anthurium_botany_01) with glossy heart-shaped deep forest-emerald leaves (#0B2B20) rooted in a cylindrical matte raw-ivory ceramic cachepot (#ebe4d5) crowned with a warm brushed-brass collar rim (#d4af37), catching 3400K dressing-room bulb warmth",
+            "promptMotion": "Locked 100mm macro shot of glossy heart-shaped Anthurium leaves in raw-ivory and brushed-brass cachepot breathing subtly in warm 3400K dressing room air, duration 3.2s, no humans, motion strength 2.0",
+            "usage": "Acento botánico de primer y tercer término en Piso 2 Vanity y jardineras del Santuario."
+      },
+      {
+            "id": "obj-calathea-terracota-spa",
+            "handle": "@calathea_orbifolia",
+            "category": "Botánica & Esculturas",
+            "icon": "fa-solid fa-seedling",
+            "badge": "Piso 2 · BATH",
+            "floor": 2,
+            "floorLabel": "P2 · Residencia, Vanity & Spa",
+            "spotId": "bath",
+            "modelId": "calathea_orbifolia_01",
+            "worldPos": {
+                  "x": -6.05,
+                  "y": 10.25,
+                  "z": -6.25
+            },
+            "camPos": {
+                  "x": -6.95,
+                  "y": 10.64,
+                  "z": -4.95
+            },
+            "camTarget": {
+                  "x": -6.05,
+                  "y": 10.22,
+                  "z": -6.25
+            },
+            "kelvinRecipe": "2600K Key / 5200K Rim (6:1 Monolítico Suave)",
+            "reduxWeight": 0.75,
+            "cnDepthStrength": 0.68,
+            "cnDepthEnd": 0.58,
+            "image": "vault_renders/obj-calathea-terracota-spa_beauty.png",
+            "depthImage": "vault_renders/obj-calathea-terracota-spa_depth.png",
+            "name": "Calathea Orbifolia en Macetero Terracota/Cobre & Latón",
+            "concept": "Botánica húmeda para B-Roll sensorial en Piso 2 Spa y barra de Le Velvet Café.",
+            "promptImg": "lush tropical Calathea orbifolia plant (calathea_orbifolia_01) with wide ribbed emerald-and-sage foliage (#0B2B20) planted in an artisan warm terracotta-copper cachepot (#c86446) finished with a brushed-brass collar ring (#d4af37), dewy under 2600K spa candlelight and 5200K diffused steam",
+            "promptMotion": "Delicate hydrothermal spa mist drifting past broad ribbed Calathea orbifolia leaves and brushed-brass terracotta rim under 2600K candle glow, locked 100mm macro, duration 3.2s, motion strength 2.0",
+            "usage": "Botánica húmeda para B-Roll sensorial en Piso 2 Spa y barra de Le Velvet Café."
+      },
+      {
+            "id": "obj-cabeza-ecuestre-nogal",
+            "handle": "@cabeza_ecuestre",
+            "category": "Botánica & Esculturas",
+            "icon": "fa-solid fa-seedling",
+            "badge": "Piso 3 · PODCAST",
+            "floor": 3,
+            "floorLabel": "P3 · The Mind Sanctuary & Boudoir",
+            "spotId": "podcast",
+            "modelId": "horse_head",
+            "worldPos": {
+                  "x": -11.65,
+                  "y": 16.02,
+                  "z": -11.65
+            },
+            "camPos": {
+                  "x": -10.15,
+                  "y": 16.18,
+                  "z": -10.35
+            },
+            "camTarget": {
+                  "x": -11.65,
+                  "y": 16.02,
+                  "z": -11.65
+            },
+            "kelvinRecipe": "3200K Key / 5600K Rim (6:1 Clínico Chiaroscuro)",
+            "reduxWeight": 0.76,
+            "cnDepthStrength": 0.68,
+            "cnDepthEnd": 0.58,
+            "image": "vault_renders/obj-cabeza-ecuestre-nogal_beauty.png",
+            "depthImage": "vault_renders/obj-cabeza-ecuestre-nogal_depth.png",
+            "name": "Escultura Cabeza Ecuestre Clásica sobre Pedestal de Nogal & Latón",
+            "concept": "Escultura monumental en Piso 3 Podcast, Piso 2 Suite, Piso 4 Rooftop y PB Cabaret.",
+            "promptImg": "classical carved dark-patina stone equestrian horse head sculpture (horse_head) mounted on a dark walnut museum plinth with a warm brushed-brass capital trim (#d4af37) beside floor-to-ceiling psychoanalysis bookshelves, sculpted by 3200K tungsten chiaroscuro key light",
+            "promptMotion": "Locked 100mm macro focus pull across the chiseled equestrian horse head profile and brushed-brass plinth collar in warm 3200K library light, duration 3.3s, no humans, motion strength 2.0",
+            "usage": "Escultura monumental en Piso 3 Podcast, Piso 2 Suite, Piso 4 Rooftop y PB Cabaret."
+      },
+      {
+            "id": "obj-escultura-bronce-ray",
+            "handle": "@escultura_bronce_ray",
+            "category": "Botánica & Esculturas",
+            "icon": "fa-solid fa-seedling",
+            "badge": "Piso 3 · PODCAST",
+            "floor": 3,
+            "floorLabel": "P3 · The Mind Sanctuary & Boudoir",
+            "spotId": "podcast",
+            "modelId": "bronze_ray_statue",
+            "worldPos": {
+                  "x": -1.25,
+                  "y": 15.95,
+                  "z": -12.65
+            },
+            "camPos": {
+                  "x": -2.45,
+                  "y": 16.119999999999997,
+                  "z": -11.15
+            },
+            "camTarget": {
+                  "x": -1.25,
+                  "y": 15.94,
+                  "z": -12.65
+            },
+            "kelvinRecipe": "3200K Key / 5600K Rim (6:1 Clínico Chiaroscuro)",
+            "reduxWeight": 0.75,
+            "cnDepthStrength": 0.68,
+            "cnDepthEnd": 0.58,
+            "image": "vault_renders/obj-escultura-bronce-ray_beauty.png",
+            "depthImage": "vault_renders/obj-escultura-bronce-ray_depth.png",
+            "name": "Escultura de Bronce Patinado sobre Plinto de Basalto & Latón",
+            "concept": "Escultura de galería presente en Piso 3, Piso 2 Cocina, Piso 1 Café y Piso 4 Rooftop.",
+            "promptImg": "patinated antique bronze figurative gallery sculpture (bronze_ray_statue) with warm golden-brown specular highlights resting on a matte charcoal basalt pedestal (#1f232b) with brushed-brass collar molding (#d4af37), illuminated by 3200K Edison wall sconce light",
+            "promptMotion": "Warm 3200K tungsten highlights gliding slowly across patinated bronze sculpture contours and brushed-brass basalt plinth rim, locked 100mm macro, duration 3.2s, no humans, motion strength 2.0",
+            "usage": "Escultura de galería presente en Piso 3, Piso 2 Cocina, Piso 1 Café y Piso 4 Rooftop."
+      },
+      {
+            "id": "obj-libreria-nogal-clinica",
+            "handle": "@libreria_nogal_clinica",
+            "category": "Intelecto & Estudio",
+            "icon": "fa-solid fa-book-open",
+            "badge": "Piso 3 · PODCAST",
+            "floor": 3,
+            "floorLabel": "P3 · The Mind Sanctuary & Boudoir",
+            "spotId": "podcast",
+            "modelId": "Shelf_01",
+            "worldPos": {
+                  "x": -10.65,
+                  "y": 15.85,
+                  "z": -13.68
+            },
+            "camPos": {
+                  "x": -10.35,
+                  "y": 16.08,
+                  "z": -11.45
+            },
+            "camTarget": {
+                  "x": -10.65,
+                  "y": 15.85,
+                  "z": -13.68
+            },
+            "kelvinRecipe": "3200K Key / 5600K Rim (6:1 Clínico Chiaroscuro)",
+            "reduxWeight": 0.75,
+            "cnDepthStrength": 0.68,
+            "cnDepthEnd": 0.58,
+            "image": "vault_renders/obj-libreria-nogal-clinica_beauty.png",
+            "depthImage": "vault_renders/obj-libreria-nogal-clinica_depth.png",
+            "name": "Librería Alta de Nogal con Enciclopedias, Jarrón & Escultura Ecuestre",
+            "concept": "Librería de archivo clínico en Piso 3 Podcast, Boudoir, Suite Piso 2 y Café Piso 1.",
+            "promptImg": "tall dark-walnut architectural bookcase (Shelf_01) curated with clothbound psychoanalysis encyclopedia sets (book_encyclopedia_set_01), antique ceramic vessels (antique_ceramic_vase_01), bronze rearing horse statuette (horse_statue_01) and brass-framed archival portraits against an exposed dark brick wall under 3200K sconce glow",
+            "promptMotion": "Slow vertical 100mm macro tilt across dark walnut bookshelf tiers, gilded psychoanalysis book spines and antique ceramic vase in warm 3200K study light, duration 3.4s, no humans, motion strength 2.0",
+            "usage": "Librería de archivo clínico en Piso 3 Podcast, Boudoir, Suite Piso 2 y Café Piso 1."
       }
-    ],
+],
     monetizationFunnel: [
       { step: "Nivel 1 (Atracción SFW en X e Instagram)", detail: "Reflexiones sobre fetiches sin culpa, consentimiento, fotos de estilo bikini/boudoir sugerente y micro-clips de voz relajante." },
       { step: "Nivel 2 (Canal Telegram Gratuito)", detail: "Micro-audios binaurales de muestra, encuestas sobre fantasías y anticipos de sesiones temáticas." },
@@ -3110,6 +4250,15 @@ function handleRoute() {
       openAuthModal('content-pipeline');
       showPublicView();
     }
+  } else if (hash === '#santuario-3d' || hash === '#santuario' || hash === '#gemelo-3d') {
+    renderSantuario3DPage('podcast');
+    showDynamicView();
+  } else if (hash === '#unity-dance' || hash === '#dance' || hash === '#dance-tiktok') {
+    window.contentPipelineState.format = 'dance_tiktok';
+    window.activeMultipassPass = 'openpose';
+    window.santuarioMode = 'dance';
+    renderSantuario3DPage('dance');
+    showDynamicView();
   } else if (hash === '#asesorias') {
     renderAdvisoriesPage();
     showDynamicView();
@@ -3236,6 +4385,7 @@ function switchTeamTab(tab) {
   const btnManual = document.getElementById('btn-team-tab-manual');
   const btnMicroCinemaOps = document.getElementById('btn-team-tab-microcinema-ops');
   const btnContentPipeline = document.getElementById('btn-team-tab-content-pipeline');
+  const btnSantuario3d = document.getElementById('btn-team-tab-santuario-3d');
 
   const paneGantt = document.getElementById('team-pane-gantt');
   const panePipeline = document.getElementById('team-pane-pipeline');
@@ -3246,9 +4396,10 @@ function switchTeamTab(tab) {
   const paneManual = document.getElementById('team-pane-manual');
   const paneMicroCinemaOps = document.getElementById('team-pane-microcinema-ops');
   const paneContentPipeline = document.getElementById('team-pane-content-pipeline');
+  const paneSantuario3d = document.getElementById('team-pane-santuario-3d');
 
-  [btnGantt, btnPipeline, btnCopys, btnMembers, btnInfluencerOps, btnYoutubeStudio, btnManual, btnMicroCinemaOps, btnContentPipeline].forEach(b => { if (b) b.classList.remove('active'); });
-  [paneGantt, panePipeline, paneCopys, paneMembers, paneInfluencerOps, paneYoutubeStudio, paneManual, paneMicroCinemaOps, paneContentPipeline].forEach(p => { if (p) p.classList.remove('active-pane'); });
+  [btnGantt, btnPipeline, btnCopys, btnMembers, btnInfluencerOps, btnYoutubeStudio, btnManual, btnMicroCinemaOps, btnContentPipeline, btnSantuario3d].forEach(b => { if (b) b.classList.remove('active'); });
+  [paneGantt, panePipeline, paneCopys, paneMembers, paneInfluencerOps, paneYoutubeStudio, paneManual, paneMicroCinemaOps, paneContentPipeline, paneSantuario3d].forEach(p => { if (p) p.classList.remove('active-pane'); });
 
   if (tab === 'gantt') {
     if (btnGantt) btnGantt.classList.add('active');
@@ -3286,6 +4437,11 @@ function switchTeamTab(tab) {
     if (paneContentPipeline) paneContentPipeline.classList.add('active-pane');
     if (window.location.hash !== '#content-pipeline') window.location.hash = '#content-pipeline';
     renderMasterContentPipeline();
+  } else if (tab === 'santuario-3d' || tab === 'santuario') {
+    if (btnSantuario3d) btnSantuario3d.classList.add('active');
+    if (paneSantuario3d) paneSantuario3d.classList.add('active-pane');
+    if (window.location.hash !== '#santuario-3d') window.location.hash = '#santuario-3d';
+    renderSantuario3DEmbedded();
   } else {
     // Default tab: 'members' (Posición 1: Equipo Fundador & Roles)
     if (btnMembers) btnMembers.classList.add('active');
@@ -4983,8 +6139,8 @@ function renderInfluencerCockpit(id) {
           </button>
           ${data.accessories ? `
             <button id="tab-btn-accessories" class="tab-btn cockpit-tab-btn" onclick="switchTab(this, 'tab-accessories')" style="position: relative;">
-              <i class="fa-solid fa-gem" style="color: #f59e0b; margin-right: 0.35rem;"></i> Accesorios B-Roll (0 Créditos Cara)
-              <span style="background: linear-gradient(135deg, #f59e0b, #ec4899); color: #000; font-size: 0.62rem; font-weight: 800; padding: 0.15rem 0.45rem; border-radius: 999px; margin-left: 0.35rem;">ZERO-FACE</span>
+              <i class="fa-solid fa-cubes" style="color: #f59e0b; margin-right: 0.35rem;"></i> 🏺 Bóveda 3D & Objetos (${data.accessories.length})
+              <span style="background: linear-gradient(135deg, #f59e0b, #ec4899); color: #000; font-size: 0.62rem; font-weight: 800; padding: 0.15rem 0.45rem; border-radius: 999px; margin-left: 0.35rem;">DOBLE REGISTRO</span>
             </button>
           ` : ''}
           <button id="tab-btn-calib" class="tab-btn cockpit-tab-btn" onclick="switchTab(this, 'tab-calibration')">
@@ -5438,99 +6594,249 @@ function renderInfluencerCockpit(id) {
         </div>
       </div>
 
-      <!-- Tab Especial: Accesorios & Bodegones B-Roll (Zero-Face) -->
+      <!-- Tab Especial: Bóveda de Objetos 3D & Bodegones B-Roll (Doble Registro 3D ↔ Bóveda) -->
       ${data.accessories ? `
       <div id="tab-accessories" class="tab-pane">
         <div class="glass-card" style="padding: 1.5rem; margin-bottom: 1.5rem; border: 1px solid rgba(245, 158, 11, 0.35); background: radial-gradient(circle at top right, rgba(245, 158, 11, 0.08) 0%, rgba(10, 12, 22, 0.95) 100%);">
           <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.25rem;">
             <div>
               <span style="display: inline-block; background: rgba(245, 158, 11, 0.15); border: 1px solid #f59e0b; color: #f59e0b; font-size: 0.72rem; font-weight: 800; padding: 0.25rem 0.65rem; border-radius: 6px; text-transform: uppercase; margin-bottom: 0.4rem;">
-                <i class="fa-solid fa-gem"></i> Metodología Zero-Face • Ahorro Radical de Créditos
+                <i class="fa-solid fa-cubes"></i> Ley de Doble Registro (Motor 3D ↔ Bóveda) • Frustum Auto-Tagging • Master Still Lock
               </span>
               <h3 style="color: #fff; font-size: 1.35rem; margin-bottom: 0.35rem; display: flex; align-items: center; gap: 0.5rem; font-family: var(--font-heading);">
-                Accesorios & Bodegones Sensoriales de ${data.name}
+                🏺 Bóveda de ${data.accessories.length} Objetos 3D, Botánica, Esculturas & Percheros Couture de ${data.name}
               </h3>
-              <p style="color: var(--text-muted); font-size: 0.88rem; max-width: 780px; margin: 0; line-height: 1.55;">
-                Genera planos de inserción (B-Roll) de alta fidelidad estética (cuero, café, libros, juguetes) sin gastar créditos en el rostro de Alina. 
-                Los bodegones estáticos y micro-movimientos de vapor/luz en Higgsfield tienen <strong>100% de tasa de éxito a la primera toma</strong>, eliminando por completo los descartes por deformación facial.
+              <p style="color: var(--text-muted); font-size: 0.86rem; max-width: 840px; margin: 0; line-height: 1.55;">
+                Cada objeto del edificio de 5 niveles existe simultáneamente como <strong>malla GLTF 1K en Three.js</strong> y como <strong>Imagen Maestra 1080×1080</strong> (Beauty PBR + Depth 16-bit) con su <code>@handle</code> y ADN Material Inmutable (<code>object_token_lock</code>), garantizando <strong>100% de raccord visual capítulo a capítulo</strong> en ComfyUI (Flux Redux + ControlNet Depth) y Higgsfield Cinema Studio 4.0.
               </p>
             </div>
             <div style="display: flex; gap: 0.6rem; align-items: center; flex-wrap: wrap;">
-              <span class="platform-pill highlight" style="background: rgba(16, 185, 129, 0.15); border: 1px solid #10b981; color: #10b981; font-weight: 700; font-size: 0.82rem; padding: 0.4rem 0.85rem;">
-                <i class="fa-solid fa-shield-halved"></i> 0% Deformación Facial
+              <span class="platform-pill highlight" style="background: rgba(16, 185, 129, 0.15); border: 1px solid #10b981; color: #10b981; font-weight: 700; font-size: 0.8rem; padding: 0.35rem 0.75rem;">
+                <i class="fa-solid fa-check-double"></i> ${data.accessories.length} Activos 3D Renderizados
               </span>
-              <span class="platform-pill" style="background: rgba(245, 158, 11, 0.15); border: 1px solid #f59e0b; color: #f59e0b; font-weight: 700; font-size: 0.82rem; padding: 0.4rem 0.85rem;">
-                <i class="fa-solid fa-calculator"></i> 4x Multiplicador de Metraje
-              </span>
+              <button class="btn btn-secondary btn-sm" style="font-size: 0.78rem; border-color: rgba(56, 189, 248, 0.45); color: #38bdf8;" onclick="openManualMotorSection()">
+                <i class="fa-solid fa-book-open"></i> Ver Manual del Motor & Gestión de Objetos
+              </button>
             </div>
           </div>
 
-          <!-- Formula Box -->
-          <div style="background: rgba(0,0,0,0.45); border: 1px dashed rgba(245, 158, 11, 0.45); border-radius: 8px; padding: 1rem 1.25rem; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;">
-            <div style="font-size: 1.75rem; color: #f59e0b;"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
-            <div style="flex: 1; font-size: 0.88rem; color: #cbd5e1; line-height: 1.55;">
-              <strong style="color: #fff;">Fórmula de Montaje Cinematográfico LMNJDRS:</strong>
-              1 toma de rostro de Alina (5s) + 2 tomas de Accesorios (10s) + Audio binaural en ElevenLabs = <strong>1 Reel / TikTok de 15 segundos</strong> de altísima retención y estética de lujo por sólo ~25 créditos de Higgsfield, en vez de arriesgar 80+ créditos en repetir planos faciales.
+          <!-- PANEL DE LAS 2 RUTAS OPERATIVAS DE OBJETOS (RUTA A: 3 PASOS · RUTA B: 4 PASOS) -->
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 1rem; margin-bottom: 1.25rem;">
+            <!-- RUTA A: 3 PASOS -->
+            <div style="background: rgba(6, 78, 59, 0.16); border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 10px; padding: 1rem;">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.65rem;">
+                <span style="font-size: 0.72rem; font-weight: 800; color: #10b981; text-transform: uppercase; letter-spacing: 0.04em;">
+                  <i class="fa-solid fa-cube"></i> RUTA A (3 Pasos) · Objeto Nativo del Modelo 3D
+                </span>
+                <span style="font-size: 0.68rem; color: #cbd5e1; font-family: monospace;">32 Activos Canónicos</span>
+              </div>
+              <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.55rem;">
+                <div style="background: rgba(0,0,0,0.45); padding: 0.65rem; border-radius: 8px; border-top: 2px solid #10b981;">
+                  <div style="font-size: 0.72rem; font-weight: 800; color: #10b981; margin-bottom: 0.25rem;">1. Existe en 3D</div>
+                  <div style="font-size: 0.71rem; color: #cbd5e1; line-height: 1.38;">Malla GLTF en el piso + <strong>PNG RGBA aislado + Depth 16-bit</strong> en la Bóveda.</div>
+                </div>
+                <div style="background: rgba(0,0,0,0.45); padding: 0.65rem; border-radius: 8px; border-top: 2px solid #f59e0b;">
+                  <div style="font-size: 0.72rem; font-weight: 800; color: #f59e0b; margin-bottom: 0.25rem;">2. Crear Realista</div>
+                  <div style="font-size: 0.71rem; color: #cbd5e1; line-height: 1.38;">Render fotorrealista en <strong>Flux + ControlNet Depth</strong> y bloqueo como <code>🔒 Master Still</code>.</div>
+                </div>
+                <div style="background: rgba(0,0,0,0.45); padding: 0.65rem; border-radius: 8px; border-top: 2px solid #38bdf8;">
+                  <div style="font-size: 0.72rem; font-weight: 800; color: #38bdf8; margin-bottom: 0.25rem;">3. Insertar en Video</div>
+                  <div style="font-size: 0.71rem; color: #cbd5e1; line-height: 1.38;">Ficha <strong>Fondo Blanco (#FFFFFF)</strong> o <strong>B-Roll 100mm Macro (≤3.5s)</strong> en Higgsfield.</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- RUTA B: 4 PASOS -->
+            <div style="background: rgba(131, 24, 67, 0.16); border: 1px solid rgba(236, 72, 153, 0.38); border-radius: 10px; padding: 1rem;">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.65rem;">
+                <span style="font-size: 0.72rem; font-weight: 800; color: #f472b6; text-transform: uppercase; letter-spacing: 0.04em;">
+                  <i class="fa-solid fa-globe"></i> RUTA B (4 Pasos) · Objeto o Ropa Traído de Internet
+                </span>
+                <button type="button" class="btn btn-secondary btn-sm" style="font-size: 0.66rem; padding: 0.15rem 0.45rem; border-color: rgba(245,158,11,0.5); color: #fbbf24;" onclick="copyIncelAntigravityRouteBBrief()">
+                  🤖 Copiar Comando Antigravity LLM
+                </button>
+              </div>
+              <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.45rem;">
+                <div style="background: rgba(0,0,0,0.45); padding: 0.55rem; border-radius: 8px; border-top: 2px solid #f472b6;">
+                  <div style="font-size: 0.69rem; font-weight: 800; color: #f472b6; margin-bottom: 0.2rem;">1. Internet</div>
+                  <div style="font-size: 0.68rem; color: #cbd5e1; line-height: 1.32;">Foto o URL de ropa, planta, cuadro o prop de la web.</div>
+                </div>
+                <div style="background: rgba(0,0,0,0.45); padding: 0.55rem; border-radius: 8px; border-top: 2px solid #fbbf24;">
+                  <div style="font-size: 0.69rem; font-weight: 800; color: #fbbf24; margin-bottom: 0.2rem;">2. Pegar + LLM</div>
+                  <div style="font-size: 0.68rem; color: #cbd5e1; line-height: 1.32;">Pegas aquí / Antigravity: <strong>recorte PNG / Blanco</strong> + ADN Tríada.</div>
+                </div>
+                <div style="background: rgba(0,0,0,0.45); padding: 0.55rem; border-radius: 8px; border-top: 2px solid #10b981;">
+                  <div style="font-size: 0.69rem; font-weight: 800; color: #10b981; margin-bottom: 0.2rem;">3. Modelo 3D</div>
+                  <div style="font-size: 0.68rem; color: #cbd5e1; line-height: 1.32;">Se cuelga en el <strong>Perchero 3D</strong> o se ubica en la sala.</div>
+                </div>
+                <div style="background: rgba(0,0,0,0.45); padding: 0.55rem; border-radius: 8px; border-top: 2px solid #38bdf8;">
+                  <div style="font-size: 0.69rem; font-weight: 800; color: #38bdf8; margin-bottom: 0.2rem;">4. Higgsfield</div>
+                  <div style="font-size: 0.68rem; color: #cbd5e1; line-height: 1.32;">Entra directo en <strong>Fondo Blanco</strong> + <code>@handle</code> al video.</div>
+                </div>
+              </div>
             </div>
           </div>
 
-          <!-- Grid of Accessories -->
-          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 1.25rem;">
-            ${data.accessories.map(acc => `
-              <div class="glass-card" style="padding: 1.25rem; background: rgba(15, 23, 42, 0.7); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 8px; display: flex; flex-direction: column; justify-content: space-between;">
+          <!-- Importador Directo 2D Web -> 3D + Bóveda (Ruta B Ejecutable) -->
+          <div style="background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(212, 175, 55, 0.4); border-radius: 10px; padding: 1rem 1.25rem; margin-bottom: 1.25rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 0.65rem;">
+              <div style="font-size: 0.86rem; font-weight: 700; color: #f8fafc; display: flex; align-items: center; gap: 0.5rem;">
+                <i class="fa-solid fa-cloud-arrow-up" style="color: #d4af37;"></i>
+                <span>🌐 Ejecutor Ruta B (4 Pasos): 1. Foto Internet ➔ 2. Recorte PNG/Blanco + LLM ➔ 3. Insertar en 3D ➔ 4. Video Higgsfield</span>
+              </div>
+              <span style="font-size: 0.72rem; color: #10b981; font-family: monospace;">Soporta Pegar (Ctrl+V / Cmd+V) • 0% Cromo Frío</span>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 0.6rem; align-items: center;">
+              <input type="text" id="incel-vault-import-name" class="platform-field-select" placeholder="Nombre (ej. Vestido Seda / Cuadro)" style="padding: 0.45rem 0.65rem; font-size: 0.78rem;" />
+              <select id="incel-vault-import-cat" class="platform-field-select" style="padding: 0.45rem 0.65rem; font-size: 0.78rem;">
+                <option value="Vestuario & Joyas">👗 Prenda en Perchero Couture</option>
+                <option value="Botánica & Esculturas">🌿 Planta / Escultura 3D</option>
+                <option value="Arte & Mobiliario">🖼️ Cuadro / Marco / Mobiliario</option>
+                <option value="Cuero & Fetish">🖤 Cuero & Fetish SSC</option>
+                <option value="Café & Lifestyle">☕ Café & Lifestyle</option>
+              </select>
+              <select id="incel-vault-import-floor" class="platform-field-select" style="padding: 0.45rem 0.65rem; font-size: 0.78rem;">
+                <option value="3">P3 · Mind Sanctuary & Boudoir</option>
+                <option value="2">P2 · Residencia, Vanity & Spa</option>
+                <option value="1">P1 · Le Velvet Café</option>
+                <option value="4">P4 · Penthouse Rooftop</option>
+                <option value="0">PB · Cabaret & Parking</option>
+              </select>
+              <select id="incel-vault-import-bgmode" class="platform-field-select" style="padding: 0.45rem 0.65rem; font-size: 0.78rem; border-color: rgba(16,185,129,0.5); color: #10b981;">
+                <option value="white_sheet">⬜ Ficha Fondo Blanco (#FFFFFF Higgsfield)</option>
+                <option value="auto_cutout">✂️ Recorte PNG Transparente (RGBA)</option>
+                <option value="original">🖼 Conservar Foto Original</option>
+              </select>
+              <input type="text" id="incel-vault-import-url" class="platform-field-select" placeholder="Pegar URL imagen o subir archivo..." style="padding: 0.45rem 0.65rem; font-size: 0.78rem;" />
+              <div style="display: flex; gap: 0.4rem;">
+                <label class="btn btn-secondary btn-sm" style="cursor: pointer; font-size: 0.74rem; white-space: nowrap; margin: 0;">
+                  <i class="fa-solid fa-upload"></i> Subir Foto
+                  <input type="file" accept="image/*" style="display: none;" onchange="handleIncelVaultPhotoUpload(this)" />
+                </label>
+                <button class="btn btn-primary btn-sm" style="font-size: 0.74rem; white-space: nowrap; background: linear-gradient(135deg, #d4af37, #b45309); border: none; color: #000; font-weight: 800;" onclick="importIncelWebAssetToVault()">
+                  <i class="fa-solid fa-wand-magic-sparkles"></i> Extraer ADN + Integrar
+                </button>
+              </div>
+            </div>
+            <div id="incel-vault-import-status" style="font-size: 0.74rem; color: #94a3b8; margin-top: 0.45rem;"></div>
+          </div>
+
+          <!-- Filtros de Categoría y Conmutador Beauty / Depth -->
+          <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 1.25rem;">
+            <div style="display: flex; gap: 0.4rem; flex-wrap: wrap;" id="cockpit-vault-cat-bar">
+              ${['Todos', 'Botánica & Esculturas', 'Vestuario & Joyas', 'Arte & Mobiliario', 'Cuero & Fetish', 'Café & Lifestyle', 'Intelecto & Estudio', 'Sensorial & Spa', 'Audio & Set'].map((cat, idx) => {
+                const count = cat === 'Todos' ? data.accessories.length : data.accessories.filter(a => a.category === cat).length;
+                return `<button class="archive-filter-btn ${idx === 0 ? 'active' : ''}" style="font-size: 0.74rem; padding: 0.35rem 0.7rem;" onclick="filterCockpitVaultObjects('${cat}', this)">${cat} <span style="opacity:0.75;">(${count})</span></button>`;
+              }).join('')}
+            </div>
+            <div style="display: flex; gap: 0.4rem; flex-wrap: wrap;">
+              <button class="btn btn-secondary btn-sm" style="font-size: 0.72rem;" onclick="toggleAllVaultDepthPreviews('rgba')">
+                <i class="fa-solid fa-wand-magic-sparkles" style="color: #10b981;"></i> PNG Transparente (RGBA)
+              </button>
+              <button class="btn btn-secondary btn-sm" style="font-size: 0.72rem;" onclick="toggleAllVaultDepthPreviews('white')">
+                <i class="fa-solid fa-square" style="color: #ffffff;"></i> Fondo Blanco (#FFFFFF Higgsfield)
+              </button>
+              <button class="btn btn-secondary btn-sm" style="font-size: 0.72rem;" onclick="toggleAllVaultDepthPreviews('depth')">
+                <i class="fa-solid fa-layer-group" style="color: #38bdf8;"></i> Pase Depth 16-bit
+              </button>
+            </div>
+          </div>
+
+          <!-- Grid de los 32 Objetos 3D con Imagen Maestra Aislada (PNG RGBA + White Sheet + Depth) -->
+          <div id="cockpit-vault-objects-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 1.25rem;">
+            ${data.accessories.map(acc => {
+              const beautySrc = acc.image || 'vault_renders/obj-pachira-basalto_beauty.png';
+              const whiteSrc = acc.whiteImage || String(beautySrc).replace(/_beauty\.png$/i, '_white.png');
+              const depthSrc = acc.depthImage || String(beautySrc).replace(/_beauty\.png$/i, '_depth.png');
+              return `
+              <div class="glass-card vault-obj-card" data-vault-cat="${acc.category}" style="padding: 1.15rem; background: rgba(15, 23, 42, 0.78); border: 1px solid rgba(255, 255, 255, 0.09); border-radius: 10px; display: flex; flex-direction: column; justify-content: space-between;">
                 <div>
-                  <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 0.5rem; margin-bottom: 0.6rem;">
+                  <!-- Render WebGL2 1080x1080 Thumbnail (PNG RGBA + White Sheet + Depth Toggle) -->
+                  <div class="vault-img-stage" style="position: relative; width: 100%; aspect-ratio: 1 / 1; border-radius: 8px; overflow: hidden; background: radial-gradient(circle at 50% 42%, #232834 0%, #10131a 72%, #090b10 100%); border: 1px solid rgba(212, 175, 55, 0.28); margin-bottom: 0.85rem;">
+                    <img
+                      src="${beautySrc}"
+                      data-beauty-src="${beautySrc}"
+                      data-white-src="${whiteSrc}"
+                      data-depth-src="${depthSrc}"
+                      alt="${acc.name}"
+                      class="vault-obj-preview-img"
+                      style="width: 100%; height: 100%; object-fit: contain; padding: 0.55rem; display: block; filter: drop-shadow(0 12px 20px rgba(0,0,0,0.62)); transition: transform 0.25s ease;"
+                      onerror="this.onerror=null; this.src='vault_renders/obj-pachira-basalto_beauty.png';"
+                    />
+                    <div style="position: absolute; top: 8px; left: 8px; display: flex; gap: 0.35rem; flex-wrap: wrap;">
+                      <span style="background: rgba(9, 11, 18, 0.88); border: 1px solid #d4af37; color: #f8fafc; font-family: monospace; font-size: 0.7rem; font-weight: 700; padding: 0.15rem 0.45rem; border-radius: 4px;">
+                        ${acc.handle || ('@' + acc.id)}
+                      </span>
+                      <span style="background: rgba(16, 185, 129, 0.9); color: #000; font-size: 0.65rem; font-weight: 800; padding: 0.15rem 0.45rem; border-radius: 4px;">
+                        PNG RGBA 1080
+                      </span>
+                    </div>
+                    <div style="position: absolute; bottom: 8px; left: 8px; right: 8px; display: flex; justify-content: space-between; align-items: center; gap: 0.25rem;">
+                      <span style="background: rgba(9, 11, 18, 0.84); color: #cbd5e1; font-size: 0.64rem; font-family: monospace; padding: 0.14rem 0.4rem; border-radius: 4px; border: 1px solid rgba(255,255,255,0.12);">
+                        ${acc.worldPos ? `XYZ (${acc.worldPos.x.toFixed(1)}, ${acc.worldPos.y.toFixed(1)}, ${acc.worldPos.z.toFixed(1)})` : '3D Metric'}
+                      </span>
+                      <div style="display: flex; gap: 0.25rem;">
+                        <button type="button" class="btn btn-secondary btn-sm" style="font-size: 0.63rem; padding: 0.12rem 0.38rem; background: rgba(9,11,18,0.88);" onclick="switchSingleCardPreview(this, 'rgba')">PNG</button>
+                        <button type="button" class="btn btn-secondary btn-sm" style="font-size: 0.63rem; padding: 0.12rem 0.38rem; background: rgba(255,255,255,0.92); color: #000; font-weight: 700;" onclick="switchSingleCardPreview(this, 'white')">⬜ Blanco</button>
+                        <button type="button" class="btn btn-secondary btn-sm" style="font-size: 0.63rem; padding: 0.12rem 0.38rem; background: rgba(9,11,18,0.88); color: #38bdf8;" onclick="switchSingleCardPreview(this, 'depth')">Depth</button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 0.5rem; margin-bottom: 0.5rem;">
                     <div>
-                      <span style="font-size: 0.7rem; font-weight: 800; color: #f59e0b; text-transform: uppercase; letter-spacing: 0.5px;">
+                      <span style="font-size: 0.68rem; font-weight: 800; color: #f59e0b; text-transform: uppercase; letter-spacing: 0.5px;">
                         <i class="${acc.icon || 'fa-solid fa-gem'}"></i> ${acc.category}
                       </span>
-                      <h4 style="color: #fff; font-size: 1.05rem; margin-top: 0.2rem; font-family: var(--font-heading);">${acc.name}</h4>
+                      <h4 style="color: #fff; font-size: 1rem; margin-top: 0.15rem; font-family: var(--font-heading); line-height: 1.3;">${acc.name}</h4>
                     </div>
-                    <span style="font-size: 0.68rem; font-weight: 700; background: rgba(245, 158, 11, 0.15); color: #f59e0b; border: 1px solid rgba(245, 158, 11, 0.3); padding: 0.2rem 0.5rem; border-radius: 4px; white-space: nowrap;">
+                    <span style="font-size: 0.66rem; font-weight: 700; background: rgba(245, 158, 11, 0.15); color: #f59e0b; border: 1px solid rgba(245, 158, 11, 0.3); padding: 0.18rem 0.45rem; border-radius: 4px; white-space: nowrap;">
                       ${acc.badge}
                     </span>
                   </div>
 
-                  <p style="font-size: 0.82rem; color: #94a3b8; line-height: 1.45; margin-bottom: 0.85rem;">
-                    ${acc.concept}
-                  </p>
+                  <div style="display: flex; gap: 0.4rem; flex-wrap: wrap; margin-bottom: 0.65rem; font-size: 0.68rem; font-family: monospace; color: #94a3b8;">
+                    <span style="background: rgba(255,255,255,0.04); padding: 0.15rem 0.4rem; border-radius: 4px;">🌡️ ${acc.kelvinRecipe || '3200K Key / 5600K Rim'}</span>
+                    <span style="background: rgba(139,92,246,0.12); color: #c4b5fd; padding: 0.15rem 0.4rem; border-radius: 4px;">Redux ${acc.reduxWeight || 0.75} • CN Depth ${acc.cnDepthStrength || 0.68}@${acc.cnDepthEnd || 0.58}</span>
+                  </div>
 
-                  <!-- Image Prompt -->
-                  <div style="margin-bottom: 0.85rem;">
-                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.3rem;">
-                      <span style="font-size: 0.72rem; font-weight: 700; color: var(--cyan); text-transform: uppercase;">
-                        <i class="fa-solid fa-image"></i> Prompt Imagen Base (Flux.1 / Midjourney)
+                  <!-- Object Token Lock (Flux) -->
+                  <div style="margin-bottom: 0.7rem;">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.25rem;">
+                      <span style="font-size: 0.68rem; font-weight: 700; color: var(--cyan); text-transform: uppercase;">
+                        <i class="fa-solid fa-lock"></i> ADN Material Inmutable (object_token_lock)
                       </span>
-                      <button class="btn btn-secondary btn-sm" style="font-size: 0.7rem; padding: 0.15rem 0.5rem;" onclick="navigator.clipboard.writeText('${acc.promptImg.replace(/'/g, "\\'")}'); alert('¡Prompt de imagen copiado!');">
-                        <i class="fa-solid fa-copy"></i> Copiar
+                      <button class="btn btn-secondary btn-sm" style="font-size: 0.66rem; padding: 0.12rem 0.45rem;" onclick="navigator.clipboard.writeText('${acc.promptImg.replace(/'/g, "\\'")}'); alert('¡object_token_lock copiado!');">
+                        <i class="fa-solid fa-copy"></i> Copiar Token
                       </button>
                     </div>
-                    <div style="background: rgba(0,0,0,0.5); padding: 0.6rem; border-radius: 6px; font-family: monospace; font-size: 0.74rem; color: #cbd5e1; line-height: 1.4; border: 1px solid rgba(255,255,255,0.05); word-break: break-all;">
+                    <div style="background: rgba(0,0,0,0.5); padding: 0.5rem; border-radius: 6px; font-family: monospace; font-size: 0.71rem; color: #cbd5e1; line-height: 1.38; border: 1px solid rgba(255,255,255,0.05); max-height: 76px; overflow-y: auto;">
                       ${acc.promptImg}
                     </div>
                   </div>
 
-                  <!-- Motion Prompt Higgsfield -->
-                  <div style="margin-bottom: 0.85rem;">
-                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.3rem;">
-                      <span style="font-size: 0.72rem; font-weight: 700; color: #ec4899; text-transform: uppercase;">
-                        <i class="fa-solid fa-video"></i> Motion Prompt (Higgsfield I2V / Kling)
+                  <!-- Motion Prompt Higgsfield 100mm Macro -->
+                  <div style="margin-bottom: 0.65rem;">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.25rem;">
+                      <span style="font-size: 0.68rem; font-weight: 700; color: #ec4899; text-transform: uppercase;">
+                        <i class="fa-solid fa-video"></i> Higgsfield B-Roll (100mm Macro ≤3.5s)
                       </span>
-                      <button class="btn btn-secondary btn-sm" style="font-size: 0.7rem; padding: 0.15rem 0.5rem;" onclick="navigator.clipboard.writeText('${acc.promptMotion.replace(/'/g, "\\'")}'); alert('¡Prompt de movimiento copiado!');">
-                        <i class="fa-solid fa-copy"></i> Copiar
+                      <button class="btn btn-secondary btn-sm" style="font-size: 0.66rem; padding: 0.12rem 0.45rem;" onclick="navigator.clipboard.writeText('${acc.promptMotion.replace(/'/g, "\\'")}'); alert('¡Motion prompt copiado!');">
+                        <i class="fa-solid fa-copy"></i> Copiar Motion
                       </button>
                     </div>
-                    <div style="background: rgba(0,0,0,0.5); padding: 0.6rem; border-radius: 6px; font-family: monospace; font-size: 0.74rem; color: #f472b6; line-height: 1.4; border: 1px solid rgba(236,72,153,0.15); word-break: break-all;">
+                    <div style="background: rgba(0,0,0,0.5); padding: 0.5rem; border-radius: 6px; font-family: monospace; font-size: 0.71rem; color: #f472b6; line-height: 1.38; border: 1px solid rgba(236,72,153,0.15);">
                       ${acc.promptMotion}
                     </div>
                   </div>
                 </div>
 
-                <div style="font-size: 0.76rem; color: #94a3b8; background: rgba(255,255,255,0.03); padding: 0.5rem 0.75rem; border-radius: 6px; border-left: 2px solid #f59e0b; margin-top: 0.5rem;">
-                  <strong style="color: #cbd5e1;"><i class="fa-solid fa-lightbulb" style="color: #f59e0b;"></i> Aplicación en montaje:</strong> ${acc.usage}
+                <div style="font-size: 0.74rem; color: #94a3b8; background: rgba(255,255,255,0.03); padding: 0.45rem 0.65rem; border-radius: 6px; border-left: 2px solid #d4af37;">
+                  <strong style="color: #cbd5e1;"><i class="fa-solid fa-crosshairs" style="color: #d4af37;"></i> Raccord & Uso:</strong> ${acc.usage}
                 </div>
               </div>
-            `).join('')}
+            `;
+            }).join('')}
           </div>
         </div>
       </div>
@@ -11889,7 +13195,7 @@ function openAdminInlineCockpit(influencerId) {
           </button>
           ${data.accessories ? `
             <button id="inline-tab-btn-accessories" class="tab-btn cockpit-tab-btn" onclick="switchInlineTab(this, 'inline-tab-accessories')">
-              <i class="fa-solid fa-gem" style="color: #f59e0b; margin-right: 0.35rem;"></i> Accesorios B-Roll
+              <i class="fa-solid fa-cubes" style="color: #f59e0b; margin-right: 0.35rem;"></i> 🏺 Bóveda 3D (${data.accessories.length})
             </button>
           ` : ''}
           <button id="inline-tab-btn-calib" class="tab-btn cockpit-tab-btn" onclick="switchInlineTab(this, 'inline-tab-calibration')">
@@ -11983,47 +13289,51 @@ function openAdminInlineCockpit(influencerId) {
           </div>
         </div>
 
-        <!-- Tab: Accesorios B-Roll Zero-Face -->
+        <!-- Tab: Accesorios B-Roll Zero-Face (Bóveda 32 Objetos 3D) -->
         ${data.accessories ? `
           <div id="inline-tab-accessories" class="tab-pane" style="display: none;">
             <div class="glass-card" style="padding: 1.25rem;">
               <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; flex-wrap: wrap; gap: 0.5rem;">
                 <h4 style="color: #fff; font-size: 1.05rem; margin: 0; display: flex; align-items: center; gap: 0.5rem;">
-                  <i class="fa-solid fa-gem" style="color: #f59e0b;"></i> Accesorios & Bodegones (Zero-Face)
+                  <i class="fa-solid fa-cubes" style="color: #f59e0b;"></i> 🏺 Bóveda de ${data.accessories.length} Objetos 3D & Armario Cápsula
                 </h4>
                 <span style="font-size: 0.7rem; font-weight: 700; color: #10b981; background: rgba(16,185,129,0.15); padding: 0.2rem 0.5rem; border-radius: 4px;">
-                  Cero Deformación Facial
+                  Doble Registro 3D ↔ Bóveda • 100% Raccord
                 </span>
               </div>
               <p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 1rem; line-height: 1.45;">
-                Prompts de bodegones y texturas calibrados para intercalar en el montaje sin gastar créditos en animación facial.
+                Activos 3D reales del Santuario con render WebGL2 (Beauty PBR + Depth 16-bit), <code>@handle</code> y <code>object_token_lock</code>.
               </p>
-              <div style="display: flex; flex-direction: column; gap: 1rem;">
+              <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 0.9rem;">
                 ${data.accessories.map(acc => `
-                  <div style="background: rgba(0,0,0,0.3); padding: 0.85rem; border-radius: 6px; border: 1px solid rgba(255,255,255,0.06); border-left: 3px solid #f59e0b;">
-                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
-                      <strong style="color: #fff; font-size: 0.85rem;"><i class="${acc.icon}" style="color: #f59e0b; margin-right: 4px;"></i> ${acc.name}</strong>
-                      <span style="font-size: 0.68rem; color: #f59e0b; background: rgba(245,158,11,0.15); padding: 0.15rem 0.4rem; border-radius: 4px;">${acc.category}</span>
+                  <div style="background: rgba(0,0,0,0.35); padding: 0.85rem; border-radius: 8px; border: 1px solid rgba(255,255,255,0.07); border-left: 3px solid #d4af37;">
+                    <div style="position: relative; width: 100%; height: 150px; border-radius: 6px; overflow: hidden; margin-bottom: 0.6rem; background: #090b12;">
+                      <img src="${acc.image || 'vault_renders/obj-pachira-basalto_beauty.png'}" alt="${acc.name}" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='vault_renders/obj-pachira-basalto_beauty.png';" />
+                      <span style="position: absolute; top: 6px; left: 6px; background: rgba(9,11,18,0.88); color: #f8fafc; border: 1px solid #d4af37; font-family: monospace; font-size: 0.66rem; padding: 0.1rem 0.4rem; border-radius: 4px;">${acc.handle || acc.id}</span>
+                      <span style="position: absolute; bottom: 6px; right: 6px; background: rgba(9,11,18,0.88); color: #f59e0b; font-size: 0.65rem; padding: 0.1rem 0.4rem; border-radius: 4px;">${acc.badge}</span>
                     </div>
-                    <div style="font-size: 0.75rem; color: #94a3b8; margin-bottom: 0.5rem;">${acc.concept}</div>
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem; gap: 0.4rem;">
+                      <strong style="color: #fff; font-size: 0.83rem;"><i class="${acc.icon}" style="color: #f59e0b; margin-right: 4px;"></i> ${acc.name}</strong>
+                    </div>
+                    <div style="font-size: 0.73rem; color: #94a3b8; margin-bottom: 0.5rem;">${acc.concept}</div>
                     
                     <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.2rem;">
-                      <span style="font-size: 0.68rem; font-weight: 700; color: var(--cyan); text-transform: uppercase;">Flux Prompt:</span>
-                      <button class="btn btn-secondary btn-sm" style="font-size: 0.68rem; padding: 0.15rem 0.4rem;" onclick="navigator.clipboard.writeText('${acc.promptImg.replace(/'/g, "\\'")}'); alert('Prompt de imagen copiado');">
+                      <span style="font-size: 0.66rem; font-weight: 700; color: var(--cyan); text-transform: uppercase;">object_token_lock:</span>
+                      <button class="btn btn-secondary btn-sm" style="font-size: 0.65rem; padding: 0.12rem 0.4rem;" onclick="navigator.clipboard.writeText('${acc.promptImg.replace(/'/g, "\\'")}'); alert('object_token_lock copiado');">
                         <i class="fa-solid fa-copy"></i> Copiar
                       </button>
                     </div>
-                    <div style="font-family: monospace; font-size: 0.72rem; color: #cbd5e1; background: rgba(0,0,0,0.4); padding: 0.45rem; border-radius: 4px; line-height: 1.35; margin-bottom: 0.5rem; word-break: break-all;">
+                    <div style="font-family: monospace; font-size: 0.69rem; color: #cbd5e1; background: rgba(0,0,0,0.45); padding: 0.4rem; border-radius: 4px; line-height: 1.32; margin-bottom: 0.45rem; max-height: 62px; overflow-y: auto;">
                       ${acc.promptImg}
                     </div>
 
                     <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.2rem;">
-                      <span style="font-size: 0.68rem; font-weight: 700; color: #ec4899; text-transform: uppercase;">Higgsfield Motion:</span>
-                      <button class="btn btn-secondary btn-sm" style="font-size: 0.68rem; padding: 0.15rem 0.4rem;" onclick="navigator.clipboard.writeText('${acc.promptMotion.replace(/'/g, "\\'")}'); alert('Motion prompt copiado');">
+                      <span style="font-size: 0.66rem; font-weight: 700; color: #ec4899; text-transform: uppercase;">Higgsfield 100mm Macro:</span>
+                      <button class="btn btn-secondary btn-sm" style="font-size: 0.65rem; padding: 0.12rem 0.4rem;" onclick="navigator.clipboard.writeText('${acc.promptMotion.replace(/'/g, "\\'")}'); alert('Motion prompt copiado');">
                         <i class="fa-solid fa-copy"></i> Copiar
                       </button>
                     </div>
-                    <div style="font-family: monospace; font-size: 0.72rem; color: #f472b6; background: rgba(0,0,0,0.4); padding: 0.45rem; border-radius: 4px; line-height: 1.35; word-break: break-all;">
+                    <div style="font-family: monospace; font-size: 0.69rem; color: #f472b6; background: rgba(0,0,0,0.45); padding: 0.4rem; border-radius: 4px; line-height: 1.32;">
                       ${acc.promptMotion}
                     </div>
                   </div>
@@ -12897,7 +14207,1871 @@ function renderMasterContentPipeline() {
         </div>
       </div>
     </div>
+
+    <!-- 7. FASE 2: GEMELO DIGITAL UNITY 6 & TELEMETRÍA 3D-TO-AI -->
+    <div class="glass-card" style="padding: 1.75rem; margin-bottom: 2rem; border-color: rgba(236, 72, 153, 0.4); background: radial-gradient(circle at top left, rgba(236, 72, 153, 0.08) 0%, rgba(14, 18, 34, 0.98) 100%);">
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.25rem;">
+        <div>
+          <span class="pipeline-badge-pill" style="background: rgba(236, 72, 153, 0.2); color: #ec4899; border: 1px solid rgba(236, 72, 153, 0.4);">
+            <i class="fa-solid fa-cube"></i> Fase 2: Automatización Determinista & Producción Virtual
+          </span>
+          <h3 style="font-family: var(--font-heading); font-size: 1.4rem; color: #fff; margin: 0.35rem 0 0 0;">
+            Gemelo Digital Unity 6: Bridge de Telemetría & Render Multipass
+          </h3>
+          <p style="color: #cbd5e1; font-size: 0.86rem; margin: 0.25rem 0 0 0; max-width: 850px;">
+            Sincronización en tiempo real entre el motor <strong>Unity 6 HDRP</strong> y el pipeline de difusión local (ComfyUI / Flux.1 Dev). 
+            Generación determinista de poses esqueléticas y mapas de profundidad para reducir el descarte de tomas en un 85%.
+          </p>
+        </div>
+        <div style="display: flex; gap: 0.6rem; flex-wrap: wrap;">
+          <a href="#santuario-3d" class="btn btn-primary" style="background: linear-gradient(135deg, #ec4899, #f59e0b); border: none; font-size: 0.85rem;">
+            <i class="fa-solid fa-vr-cardboard"></i> Abrir Santuario 3D Interactivo
+          </a>
+          <button onclick="simulateVirtualShoot()" class="btn btn-secondary" style="font-size: 0.85rem;">
+            <i class="fa-solid fa-clapperboard"></i> Disparar Rodaje Virtual
+          </button>
+        </div>
+      </div>
+
+      <!-- Telemetry Bridge Metrics Grid -->
+      <div class="santuario-telemetry-grid" style="margin-bottom: 1.5rem;">
+        <div class="santuario-telemetry-card">
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <span style="font-size: 0.72rem; color: var(--text-muted); text-transform: uppercase;">Estado Engine 3D:</span>
+            <span class="santuario-telemetry-dot"></span>
+          </div>
+          <div style="font-size: 1rem; font-weight: 800; color: #fff;">Unity 6 HDRP (Bridge Activo)</div>
+          <div style="font-size: 0.72rem; color: #10b981;">WebSocket ws://localhost:8080/unity • 60.0 FPS</div>
+        </div>
+
+        <div class="santuario-telemetry-card">
+          <span style="font-size: 0.72rem; color: var(--text-muted); text-transform: uppercase;">Rigging Facial ARKit:</span>
+          <div style="font-size: 1rem; font-weight: 800; color: #ec4899;">52 Blendshapes (Apple FaceID)</div>
+          <div style="font-size: 0.72rem; color: #cbd5e1;">Smirk: +0.15 mouthSmileLeft • Susurro fijado</div>
+        </div>
+
+        <div class="santuario-telemetry-card">
+          <span style="font-size: 0.72rem; color: var(--text-muted); text-transform: uppercase;">Cámara Cinemachine:</span>
+          <div style="font-size: 1rem; font-weight: 800; color: #38bdf8;">
+            ${state.format === 'podcast' ? 'Cam_Podcast_Master (85mm f/1.4)' : state.format === 'selfie_walking' ? 'Cam_Walking_Selfie (24mm f/2.4)' : state.format === 'dance_tiktok' ? 'Cam_TikTok_Dance (50mm f/1.8)' : 'Cam_B_Roll_Macro (100mm f/2.8)'}
+          </div>
+          <div style="font-size: 0.72rem; color: #94a3b8;">
+            ${state.format === 'podcast' ? 'Tracked Dolly (Push-in 20cm/15s)' : state.format === 'selfie_walking' ? 'Handheld Mild Shake (3.0s máx)' : state.format === 'dance_tiktok' ? 'Trípode Fijo 9:16 + CoM tracking' : 'Rack Focus automático 1.8s'}
+          </div>
+        </div>
+
+        <div class="santuario-telemetry-card">
+          <span style="font-size: 0.72rem; color: var(--text-muted); text-transform: uppercase;">Set Virtual Inmutable:</span>
+          <div style="font-size: 1rem; font-weight: 800; color: #f59e0b;">${currentLocation.code}: ${currentLocation.name.split('(')[0]}</div>
+          <div style="font-size: 0.72rem; color: #cbd5e1;">Temperatura: ${currentLocation.lighting.split('(')[1] ? currentLocation.lighting.split('(')[1].split(')')[0] : 'Calibrada'}</div>
+        </div>
+      </div>
+
+      <!-- Multipass Previewer Interactive Studio -->
+      <div style="background: rgba(0,0,0,0.4); padding: 1.25rem; border-radius: 10px; border: 1px solid rgba(255,255,255,0.08);">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem; flex-wrap: wrap; gap: 0.5rem;">
+          <div>
+            <h4 style="color: #fff; font-size: 1.05rem; margin: 0 0 0.2rem 0; display: flex; align-items: center; gap: 0.5rem;">
+              <i class="fa-solid fa-layer-group" style="color: #06b6d4;"></i> Pases de Render Multipass (Unity Recorder ➔ ComfyUI)
+            </h4>
+            <span style="font-size: 0.76rem; color: var(--text-muted);">
+              Haz clic en cada pase para inspeccionar la señal que alimenta ControlNet y elimina las deformaciones:
+            </span>
+          </div>
+          <div style="display: flex; gap: 0.4rem;">
+            <button onclick="downloadMultipassBundle()" class="btn btn-secondary btn-sm" style="font-size: 0.74rem;">
+              <i class="fa-solid fa-download"></i> Descargar Bundle Multipass (.png/.zip)
+            </button>
+          </div>
+        </div>
+
+        <!-- Multipass Tabs -->
+        <div class="multipass-tabs">
+          <button class="multipass-tab-btn ${window.activeMultipassPass === 'rgb' || !window.activeMultipassPass ? 'active' : ''}" onclick="selectMultipassTab('rgb')">
+            <i class="fa-solid fa-palette"></i> Pass 1: RGB Estilizado
+          </button>
+          <button class="multipass-tab-btn ${window.activeMultipassPass === 'depth' ? 'active' : ''}" onclick="selectMultipassTab('depth')">
+            <i class="fa-solid fa-cubes"></i> Pass 2: Depth Map (Z-Buffer)
+          </button>
+          <button class="multipass-tab-btn ${window.activeMultipassPass === 'openpose' ? 'active' : ''}" onclick="selectMultipassTab('openpose')">
+            <i class="fa-solid fa-bone"></i> Pass 3: OpenPose / DWPose
+          </button>
+          <button class="multipass-tab-btn ${window.activeMultipassPass === 'normal' ? 'active' : ''}" onclick="selectMultipassTab('normal')">
+            <i class="fa-solid fa-circle-notch"></i> Pass 4: Normal Map & Face Mask
+          </button>
+        </div>
+
+        <!-- Preview Box -->
+        <div class="multipass-preview-box" id="multipass-preview-container">
+          <canvas id="multipass-canvas" width="720" height="420" class="multipass-canvas"></canvas>
+          <div id="multipass-desc-overlay" style="position: absolute; bottom: 0.75rem; left: 0.75rem; right: 0.75rem; background: rgba(10,14,26,0.85); backdrop-filter: blur(8px); padding: 0.65rem 0.9rem; border-radius: 6px; border: 1px solid rgba(255,255,255,0.1); font-size: 0.76rem; color: #cbd5e1; display: flex; justify-content: space-between; align-items: center;">
+            <span id="multipass-status-text">Cargando pase determinista de Unity...</span>
+            <span style="color: #10b981; font-weight: 700;">100% Sin Alucinaciones</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  `;
+
+  // Draw the initial multipass canvas
+  setTimeout(() => {
+    updateMultipassCanvas(window.activeMultipassPass || 'rgb');
+  }, 50);
+}
+
+// ==========================================================================
+// FASE 2: GEMELO DIGITAL UNITY 6 & SANTUARIO 3D INTERACTIVO
+// ==========================================================================
+
+window.activeMultipassPass = 'rgb';
+window.santuarioLampState = true;
+window.santuarioAudioState = false;
+window.santuarioCurrentSet = 'loft';
+window.santuarioAudioCtx = null;
+window.santuarioBinauralOsc = null;
+window.santuarioSpatialPanner = null;
+window.santuarioThreeState = null;
+
+const santuarioBooksData = {
+  bataille: {
+    id: "bataille",
+    author: "Georges Bataille",
+    title: "El Erotismo & La Transgresión",
+    year: "1957",
+    color: "#831843",
+    quote: "«El erotismo es la afirmación de la vida hasta en la muerte. La transgresión no niega el tabú; lo supera y lo completa.»",
+    clinicalNote: "Lectura clave en la formación de Alina. Explica por qué el deseo humano se intensifica en el límite de lo permitido y cómo el BDSM consciente convierte la transgresión en un espacio terapéutico de liberación y catarsis.",
+    audioClip: "Micro-cápsula #01: La paradoja del tabú y el alivio del límite consentido (2:14 min)."
+  },
+  foucault: {
+    id: "foucault",
+    author: "Michel Foucault",
+    title: "Historia de la Sexualidad (Vol. 1: La Voluntad de Saber)",
+    year: "1976",
+    color: "#1e3a8a",
+    quote: "«Donde hay poder, hay resistencia. El poder no solo reprime; produce discursos, saberes y formas de placer.»",
+    clinicalNote: "Fundamento de la dominación mental: el poder no es una imposición violenta ni unilateral, sino una danza psicológica negociada. Quien obedece voluntariamente ejerce una forma suprema de soberanía y descanso mental.",
+    audioClip: "Micro-cápsula #02: El poder como arquitectura del placer consciente (1:58 min)."
+  },
+  freud: {
+    id: "freud",
+    author: "Sigmund Freud",
+    title: "Más allá del Principio del Placer & La Transferencia",
+    year: "1920",
+    color: "#065f46",
+    quote: "«El ego no es amo en su propia casa. Hay pulsiones profundas que buscan la repetición y el alivio de la carga consciente.»",
+    clinicalNote: "La fatiga ejecutiva moderna es un agotamiento crónico del ego decisor. En el santuario, ceder el control permite a la mente retornar a un estado homeostático de calma y recarga psíquica.",
+    audioClip: "Micro-cápsula #03: La sobrecarga de decidir y la cura por el descanso mental (2:40 min)."
+  },
+  kaplan: {
+    id: "kaplan",
+    author: "Helen Singer Kaplan",
+    title: "Trastornos del Deseo Sexual & Terapia Psicosexual",
+    year: "1979",
+    color: "#78350f",
+    quote: "«La intimidad sexual requiere seguridad psicológica absoluta. La ansiedad de desempeño es el veneno número uno del deseo.»",
+    clinicalNote: "La sexología moderna aplicada: eliminar la presión por rendir o satisfacer expectativas ajenas y reemplazarla por el juego sensorial pausado, la respiración rítmica y la presencia corporal plena.",
+    audioClip: "Micro-cápsula #04: Desactivar la ansiedad de rendimiento en el erotismo (2:05 min)."
+  }
+};
+
+function selectMultipassTab(passType) {
+  window.activeMultipassPass = passType;
+  const buttons = document.querySelectorAll('.multipass-tab-btn');
+  buttons.forEach(btn => {
+    btn.classList.remove('active');
+    if (btn.getAttribute('onclick') && btn.getAttribute('onclick').includes(passType)) {
+      btn.classList.add('active');
+    }
+  });
+  updateMultipassCanvas(passType);
+}
+
+function updateMultipassCanvas(passType) {
+  const canvas = document.getElementById('multipass-canvas');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  if (!ctx) return;
+
+  const w = canvas.width;
+  const h = canvas.height;
+  const statusEl = document.getElementById('multipass-status-text');
+
+  ctx.clearRect(0, 0, w, h);
+
+  if (passType === 'rgb') {
+    if (statusEl) statusEl.innerHTML = '<strong style="color:#06b6d4;">Pass 1 (RGB):</strong> Render base Unity 6 HDRP • Iluminación 2700K Edison + Sombras Físicas';
+    
+    // Background gradient (Warm moody studio)
+    const bgGrad = ctx.createRadialGradient(w * 0.45, h * 0.4, 40, w * 0.5, h * 0.5, w * 0.65);
+    bgGrad.addColorStop(0, '#36231a');
+    bgGrad.addColorStop(0.4, '#1b141b');
+    bgGrad.addColorStop(1, '#090b12');
+    ctx.fillStyle = bgGrad;
+    ctx.fillRect(0, 0, w, h);
+
+    // Bookshelf background texture lines
+    ctx.strokeStyle = 'rgba(74, 46, 32, 0.4)';
+    ctx.lineWidth = 3;
+    for (let y = 60; y < h; y += 75) {
+      ctx.beginPath();
+      ctx.moveTo(30, y);
+      ctx.lineTo(w - 30, y);
+      ctx.stroke();
+      // Draw book silhouettes on shelves
+      for (let bx = 50; bx < w - 60; bx += 22) {
+        if (Math.random() > 0.3) {
+          ctx.fillStyle = bx % 4 === 0 ? 'rgba(131, 24, 67, 0.4)' : bx % 4 === 1 ? 'rgba(30, 58, 138, 0.4)' : 'rgba(6, 95, 70, 0.4)';
+          ctx.fillRect(bx, y - 50, 16, 50);
+        }
+      }
+    }
+
+    // Warm Edison Lamp glow on right
+    const lampGlow = ctx.createRadialGradient(w * 0.8, h * 0.35, 10, w * 0.8, h * 0.35, 180);
+    lampGlow.addColorStop(0, 'rgba(255, 180, 70, 0.95)');
+    lampGlow.addColorStop(0.3, 'rgba(245, 158, 11, 0.4)');
+    lampGlow.addColorStop(1, 'rgba(245, 158, 11, 0)');
+    ctx.fillStyle = lampGlow;
+    ctx.beginPath();
+    ctx.arc(w * 0.8, h * 0.35, 180, 0, Math.PI * 2);
+    ctx.fill();
+
+    // Alina Silhouette & Character Rendering in Unity Style
+    // Torso & Shoulders
+    ctx.fillStyle = '#141419'; // Black turtleneck
+    ctx.beginPath();
+    ctx.moveTo(w * 0.3, h);
+    ctx.lineTo(w * 0.38, h * 0.68);
+    ctx.lineTo(w * 0.46, h * 0.58);
+    ctx.lineTo(w * 0.54, h * 0.58);
+    ctx.lineTo(w * 0.62, h * 0.68);
+    ctx.lineTo(w * 0.7, h);
+    ctx.closePath();
+    ctx.fill();
+
+    // Neck
+    ctx.fillStyle = '#dca78e';
+    ctx.fillRect(w * 0.46, h * 0.48, w * 0.08, h * 0.12);
+
+    // Hair Back
+    ctx.fillStyle = '#9e3d24'; // Copper red hair
+    ctx.beginPath();
+    ctx.arc(w * 0.5, h * 0.35, 78, 0, Math.PI * 2);
+    ctx.fill();
+
+    // Face Oval
+    ctx.fillStyle = '#f4c7b3'; // Skin with SSS
+    ctx.beginPath();
+    ctx.ellipse(w * 0.5, h * 0.37, 44, 56, 0, 0, Math.PI * 2);
+    ctx.fill();
+
+    // Copper Waves Framing Face
+    ctx.fillStyle = '#b84928';
+    ctx.beginPath();
+    ctx.moveTo(w * 0.44, h * 0.28);
+    ctx.bezierCurveTo(w * 0.41, h * 0.35, w * 0.42, h * 0.48, w * 0.44, h * 0.54);
+    ctx.lineTo(w * 0.41, h * 0.54);
+    ctx.bezierCurveTo(w * 0.39, h * 0.42, w * 0.40, h * 0.32, w * 0.44, h * 0.28);
+    ctx.fill();
+
+    ctx.beginPath();
+    ctx.moveTo(w * 0.56, h * 0.28);
+    ctx.bezierCurveTo(w * 0.59, h * 0.35, w * 0.58, h * 0.48, w * 0.56, h * 0.54);
+    ctx.lineTo(w * 0.59, h * 0.54);
+    ctx.bezierCurveTo(w * 0.61, h * 0.42, w * 0.60, h * 0.32, w * 0.56, h * 0.28);
+    ctx.fill();
+
+    // Natural Freckles on bridge of nose
+    ctx.fillStyle = 'rgba(163, 91, 56, 0.6)';
+    const freckles = [
+      [w * 0.48, h * 0.37], [w * 0.49, h * 0.38], [w * 0.51, h * 0.37],
+      [w * 0.52, h * 0.38], [w * 0.47, h * 0.38], [w * 0.53, h * 0.375]
+    ];
+    freckles.forEach(([fx, fy]) => {
+      ctx.beginPath();
+      ctx.arc(fx, fy, 1.2, 0, Math.PI * 2);
+      ctx.fill();
+    });
+
+    // Emerald Eyes
+    ctx.fillStyle = '#10b981';
+    ctx.beginPath();
+    ctx.ellipse(w * 0.47, h * 0.34, 5.5, 3.5, 0, 0, Math.PI * 2);
+    ctx.ellipse(w * 0.53, h * 0.34, 5.5, 3.5, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = '#064e3b';
+    ctx.beginPath();
+    ctx.arc(w * 0.47, h * 0.34, 2.2, 0, Math.PI * 2);
+    ctx.arc(w * 0.53, h * 0.34, 2.2, 0, Math.PI * 2);
+    ctx.fill();
+
+    // Subtle Permanent Smirk (+0.15 mouthSmileLeft)
+    ctx.strokeStyle = '#991b1b';
+    ctx.lineWidth = 2.4;
+    ctx.beginPath();
+    ctx.moveTo(w * 0.47, h * 0.435);
+    ctx.quadraticCurveTo(w * 0.5, h * 0.445, w * 0.535, h * 0.430); // Smirk curve left higher
+    ctx.stroke();
+
+    // Studio Over-Ear Headphones
+    ctx.strokeStyle = '#0f172a';
+    ctx.lineWidth = 8;
+    ctx.beginPath();
+    ctx.arc(w * 0.5, h * 0.32, 60, Math.PI * 0.85, Math.PI * 0.15, true);
+    ctx.stroke();
+    // Earcups
+    ctx.fillStyle = '#1e293b';
+    ctx.fillRect(w * 0.40, h * 0.33, 10, 26);
+    ctx.fillRect(w * 0.59, h * 0.33, 10, 26);
+
+    // Shure SM7B Microphone in Foreground
+    ctx.fillStyle = '#0f172a';
+    ctx.save();
+    ctx.translate(w * 0.38, h * 0.52);
+    ctx.rotate(0.3);
+    ctx.fillRect(-15, -45, 30, 75);
+    // Metallic Ring
+    ctx.fillStyle = '#94a3b8';
+    ctx.fillRect(-15, 0, 30, 4);
+    // Boom arm
+    ctx.strokeStyle = '#334155';
+    ctx.lineWidth = 7;
+    ctx.beginPath();
+    ctx.moveTo(0, 30);
+    ctx.lineTo(-60, 100);
+    ctx.stroke();
+    ctx.restore();
+
+  } else if (passType === 'depth') {
+    if (statusEl) statusEl.innerHTML = '<strong style="color:#a855f7;">Pass 2 (Depth Map / Z-Buffer):</strong> Gradiente de grises 16-bit • Foreground blanco (Mic: 0.95), Sujeto gris (0.65), Background negro (0.15)';
+    
+    // Background (Deep Far Z: Near 0 / Black)
+    ctx.fillStyle = '#141414';
+    ctx.fillRect(0, 0, w, h);
+
+    // Bookshelf background depth (Mid-dark)
+    ctx.fillStyle = '#262626';
+    ctx.fillRect(30, 40, w - 60, h - 80);
+
+    // Alina Silhouette in Depth (Medium Light Gray ~ 0.65)
+    ctx.fillStyle = '#9c9c9c';
+    ctx.beginPath();
+    ctx.moveTo(w * 0.3, h);
+    ctx.lineTo(w * 0.38, h * 0.68);
+    ctx.lineTo(w * 0.46, h * 0.58);
+    ctx.lineTo(w * 0.54, h * 0.58);
+    ctx.lineTo(w * 0.62, h * 0.68);
+    ctx.lineTo(w * 0.7, h);
+    ctx.closePath();
+    ctx.fill();
+
+    // Head in Depth (Light Gray ~ 0.78)
+    ctx.fillStyle = '#c4c4c4';
+    ctx.beginPath();
+    ctx.ellipse(w * 0.5, h * 0.37, 48, 62, 0, 0, Math.PI * 2);
+    ctx.fill();
+
+    // Nose & Cheeks (Closest facial plane ~ 0.88)
+    ctx.fillStyle = '#e2e2e2';
+    ctx.beginPath();
+    ctx.ellipse(w * 0.5, h * 0.37, 16, 22, 0, 0, Math.PI * 2);
+    ctx.fill();
+
+    // Shure SM7B Mic in Extreme Foreground (~ 0.98 Pure Bright White)
+    ctx.fillStyle = '#f8fafc';
+    ctx.save();
+    ctx.translate(w * 0.38, h * 0.52);
+    ctx.rotate(0.3);
+    ctx.fillRect(-16, -45, 32, 75);
+    ctx.strokeStyle = '#e2e8f0';
+    ctx.lineWidth = 8;
+    ctx.beginPath();
+    ctx.moveTo(0, 30);
+    ctx.lineTo(-60, 100);
+    ctx.stroke();
+    ctx.restore();
+
+  } else if (passType === 'openpose') {
+    if (statusEl) statusEl.innerHTML = '<strong style="color:#10b981;">Pass 3 (OpenPose / DWPose):</strong> Esqueleto Mecanim 18 puntos • Rigidez anatómica absoluta, 0 extremidades duplicadas';
+    
+    // Pitch Black background
+    ctx.fillStyle = '#000000';
+    ctx.fillRect(0, 0, w, h);
+
+    // OpenPose Skeleton Colors & Lines
+    const keypoints = {
+      nose: [w * 0.5, h * 0.36],
+      neck: [w * 0.5, h * 0.48],
+      rShoulder: [w * 0.40, h * 0.64],
+      lShoulder: [w * 0.60, h * 0.64],
+      rElbow: [w * 0.34, h * 0.82],
+      lElbow: [w * 0.66, h * 0.82],
+      rWrist: [w * 0.32, h * 0.98],
+      lWrist: [w * 0.68, h * 0.98],
+      rEye: [w * 0.47, h * 0.33],
+      lEye: [w * 0.53, h * 0.33],
+      rEar: [w * 0.42, h * 0.34],
+      lEar: [w * 0.58, h * 0.34]
+    };
+
+    const bones = [
+      ['nose', 'neck', '#ff0055'],
+      ['neck', 'rShoulder', '#ffaa00'],
+      ['neck', 'lShoulder', '#55ff00'],
+      ['rShoulder', 'rElbow', '#00ffaa'],
+      ['lShoulder', 'lElbow', '#00aaff'],
+      ['rElbow', 'rWrist', '#0000ff'],
+      ['lElbow', 'lWrist', '#aa00ff'],
+      ['nose', 'rEye', '#ff00ff'],
+      ['nose', 'lEye', '#ff00aa'],
+      ['rEye', 'rEar', '#ff5500'],
+      ['lEye', 'lEar', '#ffff00']
+    ];
+
+    // Draw Bones
+    ctx.lineWidth = 5;
+    ctx.lineCap = 'round';
+    bones.forEach(([p1, p2, color]) => {
+      ctx.strokeStyle = color;
+      ctx.beginPath();
+      ctx.moveTo(keypoints[p1][0], keypoints[p1][1]);
+      ctx.lineTo(keypoints[p2][0], keypoints[p2][1]);
+      ctx.stroke();
+    });
+
+    // Draw Joint Dots
+    Object.values(keypoints).forEach(([kx, ky]) => {
+      ctx.fillStyle = '#ffffff';
+      ctx.beginPath();
+      ctx.arc(kx, ky, 6, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = '#ff0055';
+      ctx.beginPath();
+      ctx.arc(kx, ky, 4, 0, Math.PI * 2);
+      ctx.fill();
+    });
+
+  } else if (passType === 'normal') {
+    if (statusEl) statusEl.innerHTML = '<strong style="color:#f59e0b;">Pass 4 (Normal Map & Face Mask):</strong> Vectores tangentes de superficie (RGB) + Aislamiento facial para micro-detalle de pecas';
+    
+    // Normal Map Base Gradient (Light Purple / Cyan Tangent Space)
+    const normGrad = ctx.createLinearGradient(0, 0, w, h);
+    normGrad.addColorStop(0, '#8080ff'); // Flat surface normal (0, 0, 1)
+    normGrad.addColorStop(0.5, '#7f7fff');
+    normGrad.addColorStop(1, '#8181fe');
+    ctx.fillStyle = normGrad;
+    ctx.fillRect(0, 0, w, h);
+
+    // Torso Normal Curvature
+    const torsoGrad = ctx.createRadialGradient(w * 0.5, h * 0.8, 10, w * 0.5, h * 0.8, 120);
+    torsoGrad.addColorStop(0, '#9c82f0');
+    torsoGrad.addColorStop(1, '#688cf6');
+    ctx.fillStyle = torsoGrad;
+    ctx.beginPath();
+    ctx.moveTo(w * 0.3, h);
+    ctx.lineTo(w * 0.38, h * 0.68);
+    ctx.lineTo(w * 0.46, h * 0.58);
+    ctx.lineTo(w * 0.54, h * 0.58);
+    ctx.lineTo(w * 0.62, h * 0.68);
+    ctx.lineTo(w * 0.7, h);
+    ctx.closePath();
+    ctx.fill();
+
+    // Head Sphere Normal Mapping (Pink on left, Cyan on right, Blue on center)
+    const headGrad = ctx.createRadialGradient(w * 0.48, h * 0.36, 5, w * 0.5, h * 0.37, 50);
+    headGrad.addColorStop(0, '#9a8cff');
+    headGrad.addColorStop(0.5, '#b973dc');
+    headGrad.addColorStop(1, '#53a0ef');
+    ctx.fillStyle = headGrad;
+    ctx.beginPath();
+    ctx.ellipse(w * 0.5, h * 0.37, 44, 56, 0, 0, Math.PI * 2);
+    ctx.fill();
+
+    // Face Mask Outline (Dashed yellow bounding line for Inpainting Isolation)
+    ctx.strokeStyle = '#f59e0b';
+    ctx.lineWidth = 2;
+    ctx.setLineDash([6, 4]);
+    ctx.beginPath();
+    ctx.ellipse(w * 0.5, h * 0.37, 52, 65, 0, 0, Math.PI * 2);
+    ctx.stroke();
+    ctx.setLineDash([]);
+
+    // Mask Badge
+    ctx.fillStyle = 'rgba(245, 158, 11, 0.9)';
+    ctx.fillRect(w * 0.43, h * 0.22, 100, 18);
+    ctx.fillStyle = '#000';
+    ctx.font = 'bold 10px sans-serif';
+    ctx.fillText('FACE MASK: 100%', w * 0.445, h * 0.25);
+  }
+}
+
+function simulateVirtualShoot() {
+  const state = window.contentPipelineState;
+  const currentChapter = pipelineAlinaData.chapters[state.chapter] || pipelineAlinaData.chapters[1];
+  const currentFormat = pipelineAlinaData.formats[state.format] || pipelineAlinaData.formats.podcast;
+  const currentLocation = pipelineAlinaData.locations[state.location] || pipelineAlinaData.locations.loft;
+
+  alert(`🎬 ¡DISPARO DE RODAJE VIRTUAL COMPLETADO EN UNITY 6!\n\n` +
+        `• Set Activo: ${currentLocation.code} (${currentLocation.name.split('(')[0]})\n` +
+        `• Cinemachine Rig: ${currentFormat.name.split('(')[0]}\n` +
+        `• Pases Generados: Pass 1 (RGB), Pass 2 (Depth 16-bit), Pass 3 (OpenPose Mecanim), Pass 4 (Normal/Mask)\n` +
+        `• Destino de Inyección: ComfyUI Local / RunPod RTX 4090\n` +
+        `• Descarte Estimado: 0% de Extremidades Duplicadas\n\n` +
+        `El bundle multipass está listo para descarga y compositing.`);
+}
+
+function downloadMultipassBundle() {
+  const canvas = document.getElementById('multipass-canvas');
+  if (!canvas) {
+    alert("Canvas no disponible.");
+    return;
+  }
+  const link = document.createElement('a');
+  link.download = `Alina_Van_Dijk_Multipass_${window.activeMultipassPass || 'rgb'}.png`;
+  link.href = canvas.toDataURL('image/png');
+  link.click();
+}
+
+// --------------------------------------------------------------------------
+// SANTUARIO 3D INTERACTIVO ENGINE (THREE.JS + PROCEDURAL FALLBACK)
+// --------------------------------------------------------------------------
+
+function renderSantuario3DEmbedded() {
+  const container = document.getElementById('santuario-3d-embedded-container');
+  if (!container) return;
+  container.innerHTML = getSantuario3DHtmlTemplate(true, window.santuarioMode || 'dance');
+  initThreeJsSanctuary('santuario-canvas-container');
+}
+
+function renderSantuario3DPage(initialMode = 'podcast') {
+  if (initialMode === 'dance') {
+    window.santuarioMode = 'dance';
+    window.openPoseVisible = true;
+    window.verticalAspect = true;
+  }
+  const dynamicView = document.getElementById('view-dynamic');
+  if (!dynamicView) return;
+  dynamicView.innerHTML = `
+    <div class="dynamic-page-container" style="max-width: 1200px; margin: 0 auto; padding: 2rem 1rem;">
+      ${getSantuario3DHtmlTemplate(false, window.santuarioMode || initialMode)}
+    </div>
+  `;
+  initThreeJsSanctuary('santuario-canvas-container');
+}
+
+function getSantuario3DHtmlTemplate(isEmbedded, initialMode = 'podcast') {
+  const isDance = initialMode === 'dance' || window.santuarioMode === 'dance';
+  return `
+    <div class="santuario-3d-layout">
+      <!-- HEADER -->
+      <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 1rem;">
+        <div>
+          <span class="pipeline-badge-pill" style="background: rgba(236, 72, 153, 0.2); color: #ec4899; border: 1px solid rgba(236, 72, 153, 0.4);">
+            <i class="fa-solid fa-cube"></i> SET-01: Barcelona Dark Loft • ${isDance ? '🕺 Modo Danza TikTok 9:16 Activo' : '🎙️ Modo Podcast 85mm'}
+          </span>
+          <h2 style="font-family: var(--font-heading); font-size: 1.85rem; color: #fff; margin: 0.35rem 0 0.3rem 0;">
+            ${isDance ? 'Unity 6 Live Mocap: Alina Dance 9:16 (Cam_TikTok_Dance)' : 'Santuario Virtual 3D: El Templo Mental de Alina Van Dijk'}
+          </h2>
+          <p style="color: #cbd5e1; font-size: 0.92rem; max-width: 860px; line-height: 1.55; margin: 0;">
+            ${isDance 
+              ? 'Motor de captura de movimiento (mocap) en tiempo real con <strong>rigging humanoide Mecanim</strong>, <strong>guía OpenPose 3D en vivo</strong> y cámara vertical calibrada a <strong>50mm f/1.8</strong>. Pies anclados con 0% de deformación anatómica.'
+              : 'Espacio inmutable modelado para tiempo real en <strong>Unity 6 / WebGL</strong>. Rota la cámara 360°, commuta la lámpara Edison, consulta la biblioteca clínica y activa el audio binaural o el modo de baile.'}
+          </p>
+        </div>
+        <div style="display: flex; gap: 0.6rem; align-items: center; flex-wrap: wrap;">
+          <a href="#content-pipeline" class="btn btn-secondary" style="font-size: 0.85rem;">
+            <i class="fa-solid fa-sliders"></i> Master Content Pipeline
+          </a>
+          <button onclick="resetSantuarioCamera()" class="btn btn-secondary" style="font-size: 0.85rem;">
+            <i class="fa-solid fa-camera-rotate"></i> Centrar Cámara
+          </button>
+        </div>
+      </div>
+
+      <!-- CINEMACHINE & DANCE MODE SELECTOR BAR -->
+      <div class="santuario-mode-selector">
+        <button id="btn-mode-dance" class="santuario-mode-btn ${isDance ? 'active' : ''}" onclick="setSantuarioCameraMode('dance')">
+          <i class="fa-solid fa-music" style="color: #f59e0b;"></i> 💃 Modo Danza TikTok (50mm 9:16)
+        </button>
+        <button id="btn-mode-podcast" class="santuario-mode-btn ${!isDance ? 'active' : ''}" onclick="setSantuarioCameraMode('podcast')">
+          <i class="fa-solid fa-microphone-lines" style="color: #ec4899;"></i> 🎙️ 85mm Podcast Master
+        </button>
+        <button id="btn-mode-selfie" class="santuario-mode-btn" onclick="setSantuarioCameraMode('selfie')">
+          <i class="fa-solid fa-mobile-screen" style="color: #38bdf8;"></i> 🤳 24mm Walking Selfie
+        </button>
+        <button id="btn-toggle-skeleton" class="santuario-mode-btn ${window.openPoseVisible !== false ? 'active' : ''}" onclick="toggleOpenPoseSkeleton()">
+          <i class="fa-solid fa-bone" style="color: #10b981;"></i> 🦴 Overlay OpenPose 3D
+        </button>
+        <button id="btn-toggle-dance-beat" class="santuario-mode-btn ${window.danceBeatActive ? 'active' : ''}" onclick="toggleDanceBeat()">
+          <i class="fa-solid fa-compact-disc" style="color: #06b6d4;"></i> 🎵 Beat Deep House (124 BPM)
+        </button>
+        <button id="btn-toggle-aspect" class="santuario-mode-btn ${isDance || window.verticalAspect ? 'active' : ''}" onclick="toggleVerticalAspect()">
+          <i class="fa-solid fa-crop-simple"></i> 📱 Formato 9:16 Vertical
+        </button>
+      </div>
+
+      <!-- 3D VIEWPORT WRAPPER -->
+      <div class="santuario-viewport-wrapper ${isDance || window.verticalAspect ? 'vertical-9-16' : ''}" id="santuario-canvas-container">
+        <!-- TOP HUD -->
+        <div class="santuario-hud-top">
+          <div class="santuario-telemetry-badge">
+            <span class="santuario-telemetry-dot"></span>
+            <span id="santuario-hud-fps">Unity 6 HDRP • 60.0 FPS • Dance Mocap</span>
+          </div>
+
+          <div style="display: flex; gap: 0.5rem; align-items: center;">
+            <div class="santuario-telemetry-badge" style="background: rgba(6, 182, 212, 0.15); border-color: rgba(6, 182, 212, 0.4); color: #38bdf8;">
+              <i class="fa-solid fa-video"></i>
+              <span id="santuario-hud-lens">${isDance ? '50mm f/1.8 (9:16 Vertical)' : '85mm f/1.4 Portrait'}</span>
+            </div>
+            <div class="santuario-telemetry-badge" style="background: rgba(245, 158, 11, 0.15); border-color: rgba(245, 158, 11, 0.4); color: #f59e0b;">
+              <i class="fa-solid fa-lightbulb"></i>
+              <span id="santuario-hud-light">2700K Edison (ON)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CANVAS WILL BE INJECTED HERE -->
+
+        <!-- BOTTOM HUD ACTIONS BAR -->
+        <div class="santuario-hud-bottom">
+          <div class="santuario-actions-bar">
+            <button id="btn-toggle-lamp" class="santuario-action-btn active" onclick="toggleSantuarioLamp()">
+              <i class="fa-solid fa-lightbulb"></i> Edison
+            </button>
+            <button id="btn-toggle-audio" class="santuario-action-btn" onclick="toggleSantuarioAudio()">
+              <i class="fa-solid fa-headphones"></i> Audio 3D
+            </button>
+            <button class="santuario-action-btn" onclick="openSantuarioBook('bataille')">
+              <i class="fa-solid fa-book"></i> Biblioteca
+            </button>
+          </div>
+
+          <div class="santuario-telemetry-badge" style="font-size: 0.72rem; color: #cbd5e1;">
+            <i class="fa-solid fa-hand-pointer" style="color: #ec4899;"></i> Rota 360° con el ratón • Danza rítmica activa
+          </div>
+        </div>
+
+        <!-- BOOK DETAIL OVERLAY MODAL (HIDDEN BY DEFAULT) -->
+        <div id="santuario-book-modal" class="santuario-book-modal" style="display: none;">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.75rem;">
+            <div>
+              <span id="book-modal-author" style="font-size: 0.74rem; font-weight: 800; color: #ec4899; text-transform: uppercase;"></span>
+              <h3 id="book-modal-title" style="font-size: 1.25rem; color: #fff; margin: 0.2rem 0 0 0;"></h3>
+            </div>
+            <button onclick="closeSantuarioBook()" style="background: none; border: none; color: #94a3b8; font-size: 1.2rem; cursor: pointer;">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </div>
+          
+          <div id="book-modal-quote" style="background: rgba(0,0,0,0.4); padding: 0.85rem 1rem; border-radius: 6px; border-left: 3px solid #ec4899; font-style: italic; font-size: 0.85rem; color: #f472b6; margin-bottom: 0.85rem; line-height: 1.5;"></div>
+
+          <div style="font-size: 0.82rem; color: #cbd5e1; line-height: 1.55; margin-bottom: 1rem;">
+            <strong style="color: #fff; display: block; margin-bottom: 0.25rem;">Aporte a la Doctrina de Alina:</strong>
+            <span id="book-modal-note"></span>
+          </div>
+
+          <div style="background: rgba(255,255,255,0.05); padding: 0.65rem 0.85rem; border-radius: 6px; display: flex; justify-content: space-between; align-items: center;">
+            <span id="book-modal-clip" style="font-size: 0.75rem; color: var(--cyan);"></span>
+            <button onclick="playBookMicrocapsule()" class="btn btn-primary btn-sm" style="font-size: 0.74rem; background: linear-gradient(135deg, #ec4899, #8b5cf6); border: none;">
+              <i class="fa-solid fa-play"></i> Escuchar Audio
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE BOOKS BAR (FAST ACCESS) -->
+      <div class="glass-card" style="padding: 1.25rem; margin-bottom: 1.25rem;">
+        <h4 style="color: #fff; font-size: 1.05rem; margin: 0 0 0.85rem 0; display: flex; align-items: center; gap: 0.5rem;">
+          <i class="fa-solid fa-book-bookmark" style="color: #f59e0b;"></i> Biblioteca Inmutable del Loft (Haz clic para consultar)
+        </h4>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 0.85rem;">
+          ${Object.values(santuarioBooksData).map(b => `
+            <div onclick="openSantuarioBook('${b.id}')" style="background: rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.08); border-left: 3px solid ${b.color}; padding: 0.85rem; border-radius: 6px; cursor: pointer; transition: all 0.2s ease;">
+              <span style="font-size: 0.68rem; font-weight: 800; color: #cbd5e1; text-transform: uppercase;">${b.author} (${b.year})</span>
+              <div style="font-size: 0.88rem; font-weight: 700; color: #fff; margin: 0.2rem 0 0.35rem 0;">${b.title}</div>
+              <p style="font-size: 0.74rem; color: #94a3b8; line-height: 1.35; margin: 0;">${b.quote.substring(0, 75)}...</p>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+
+      <!-- BÓVEDA DE 32 OBJETOS 3D & PERCHEROS COUTURE (SANTUARIO 3D) -->
+      <div class="glass-card" style="padding: 1.35rem; border: 1px solid rgba(212, 175, 55, 0.38); background: radial-gradient(circle at top right, rgba(212, 175, 55, 0.08) 0%, rgba(10, 12, 22, 0.96) 100%);">
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 0.85rem; margin-bottom: 1rem;">
+          <div>
+            <span style="display: inline-block; background: rgba(212, 175, 55, 0.16); border: 1px solid #d4af37; color: #f59e0b; font-size: 0.7rem; font-weight: 800; padding: 0.2rem 0.55rem; border-radius: 5px; text-transform: uppercase; margin-bottom: 0.3rem;">
+              <i class="fa-solid fa-cubes"></i> Ley de Doble Registro (Motor 3D ↔ Bóveda) • Frustum Auto-Tagging
+            </span>
+            <h4 style="color: #fff; font-size: 1.18rem; margin: 0; font-family: var(--font-heading);">
+              🏺 Bóveda de ${(influencersData.alina && influencersData.alina.accessories) ? influencersData.alina.accessories.length : 32} Objetos 3D, Plantas, Esculturas & Percheros Couture
+            </h4>
+            <p style="font-size: 0.82rem; color: #94a3b8; margin: 0.25rem 0 0 0;">
+              Todos los objetos del Santuario (Pachira, Anthurium, Calathea, Estatua Gótica, Busto de Mármol, Cabeza Ecuestre, Librerías y los 7 Looks colgados en Percheros de Latón) con su render WebGL2 Beauty PBR + Depth 16-bit y su <code>object_token_lock</code>.
+            </p>
+          </div>
+          <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+            <button class="btn btn-secondary btn-sm" style="font-size: 0.75rem;" onclick="toggleAllVaultDepthPreviews('rgba')">
+              <i class="fa-solid fa-wand-magic-sparkles" style="color: #10b981;"></i> PNG Transparente (RGBA)
+            </button>
+            <button class="btn btn-secondary btn-sm" style="font-size: 0.75rem;" onclick="toggleAllVaultDepthPreviews('white')">
+              <i class="fa-solid fa-square" style="color: #fff;"></i> Fondo Blanco (#FFFFFF)
+            </button>
+            <button class="btn btn-secondary btn-sm" style="font-size: 0.75rem;" onclick="toggleAllVaultDepthPreviews('depth')">
+              <i class="fa-solid fa-layer-group" style="color: #38bdf8;"></i> Depth 16-bit
+            </button>
+            <button class="btn btn-primary btn-sm" style="font-size: 0.75rem; background: linear-gradient(135deg, #d4af37, #b45309); border: none; color: #000; font-weight: 800;" onclick="openManualMotorSection()">
+              <i class="fa-solid fa-book-open"></i> Manual del Motor & Objetos
+            </button>
+          </div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 0.85rem;">
+          ${((influencersData.alina && influencersData.alina.accessories) || []).map(acc => `
+            <div class="vault-obj-card" data-vault-cat="${acc.category}" style="background: rgba(15, 23, 42, 0.82); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 0.75rem; display: flex; flex-direction: column; justify-content: space-between;">
+              <div>
+                <div class="vault-img-stage" style="position: relative; width: 100%; aspect-ratio: 1 / 1; border-radius: 6px; overflow: hidden; background: radial-gradient(circle at 50% 42%, #232834 0%, #10131a 72%, #090b10 100%); border: 1px solid rgba(212, 175, 55, 0.25); margin-bottom: 0.55rem;">
+                  <img
+                    src="${acc.image}"
+                    data-beauty-src="${acc.image}"
+                    data-white-src="${acc.whiteImage || String(acc.image).replace(/_beauty\.png$/i, '_white.png')}"
+                    data-depth-src="${acc.depthImage || acc.image}"
+                    alt="${acc.name}"
+                    class="vault-obj-preview-img"
+                    style="width: 100%; height: 100%; object-fit: contain; padding: 0.45rem; display: block; filter: drop-shadow(0 10px 16px rgba(0,0,0,0.65));"
+                    onerror="this.onerror=null; this.src='vault_renders/obj-pachira-basalto_beauty.png';"
+                  />
+                  <span style="position: absolute; top: 6px; left: 6px; background: rgba(9,11,18,0.88); border: 1px solid #d4af37; color: #fff; font-family: monospace; font-size: 0.65rem; font-weight: 700; padding: 0.1rem 0.38rem; border-radius: 4px;">${acc.handle}</span>
+                  <span style="position: absolute; bottom: 6px; left: 6px; background: rgba(9,11,18,0.85); color: #f59e0b; font-size: 0.62rem; font-weight: 700; padding: 0.1rem 0.35rem; border-radius: 4px;">${acc.badge}</span>
+                </div>
+                <div style="font-size: 0.65rem; font-weight: 800; color: #f59e0b; text-transform: uppercase;">${acc.category}</div>
+                <div style="font-size: 0.82rem; font-weight: 700; color: #fff; margin: 0.15rem 0 0.35rem 0; line-height: 1.25;">${acc.name}</div>
+              </div>
+              <div style="display: flex; gap: 0.35rem; margin-top: 0.35rem;">
+                <button class="btn btn-secondary btn-sm" style="flex: 1; font-size: 0.65rem; padding: 0.2rem 0.35rem; justify-content: center;" onclick="navigator.clipboard.writeText('${acc.promptImg.replace(/'/g, "\\'")}'); alert('object_token_lock copiado: ${acc.handle}');">
+                  <i class="fa-solid fa-lock"></i> Token Flux
+                </button>
+                <button class="btn btn-secondary btn-sm" style="flex: 1; font-size: 0.65rem; padding: 0.2rem 0.35rem; justify-content: center;" onclick="navigator.clipboard.writeText('${acc.promptMotion.replace(/'/g, "\\'")}'); alert('Motion 100mm copiado: ${acc.handle}');">
+                  <i class="fa-solid fa-video"></i> Motion 100mm
+                </button>
+              </div>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+    </div>
   `;
 }
+
+function initThreeJsSanctuary(containerId) {
+  const container = document.getElementById(containerId);
+  if (!container) return;
+
+  // Cleanup existing instance if already present
+  if (window.santuarioThreeState && window.santuarioThreeState.renderer) {
+    try {
+      const oldCanvas = container.querySelector('canvas');
+      if (oldCanvas) oldCanvas.remove();
+      if (window.santuarioThreeState.animId) cancelAnimationFrame(window.santuarioThreeState.animId);
+    } catch(e) {}
+  }
+
+  const width = container.clientWidth || 800;
+  const height = container.clientHeight || 550;
+
+  // Check if THREE is available
+  if (typeof THREE === 'undefined') {
+    renderCanvasProceduralSanctuary(container);
+    return;
+  }
+
+  try {
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x0a0c14);
+    scene.fog = new THREE.FogExp2(0x0a0c14, 0.04);
+
+    const camera = new THREE.PerspectiveCamera(50, width / height, 0.1, 100);
+    camera.position.set(0, 1.6, 3.8);
+
+    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: "high-performance" });
+    renderer.setSize(width, height);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    renderer.domElement.id = "santuario-threejs-canvas";
+    renderer.domElement.className = "santuario-canvas";
+    container.appendChild(renderer.domElement);
+
+    // Orbit Controls
+    let controls = null;
+    if (typeof THREE.OrbitControls !== 'undefined') {
+      controls = new THREE.OrbitControls(camera, renderer.domElement);
+      controls.enableDamping = true;
+      controls.dampingFactor = 0.05;
+      controls.maxPolarAngle = Math.PI / 2 + 0.05;
+      controls.minDistance = 1.8;
+      controls.maxDistance = 6.5;
+      controls.target.set(0, 1.2, 0);
+    }
+
+    // Lights
+    const ambientLight = new THREE.AmbientLight(0x28324a, 0.7);
+    scene.add(ambientLight);
+
+    // Edison Lamp Point Light
+    const edisonLight = new THREE.PointLight(0xff9d3b, 3.0, 10, 2);
+    edisonLight.position.set(0.9, 1.35, -0.4);
+    edisonLight.castShadow = true;
+    scene.add(edisonLight);
+
+    // Exterior Rim Directional Light
+    const rimLight = new THREE.DirectionalLight(0x6080aa, 0.45);
+    rimLight.position.set(-3, 4, 2);
+    scene.add(rimLight);
+
+    // Room Geometry (SET-01 Barcelona Dark Loft)
+    // Floor
+    const floorGeo = new THREE.PlaneGeometry(8, 8);
+    const floorMat = new THREE.MeshStandardMaterial({ color: 0x24160f, roughness: 0.8, metalness: 0.1 });
+    const floor = new THREE.Mesh(floorGeo, floorMat);
+    floor.rotation.x = -Math.PI / 2;
+    floor.receiveShadow = true;
+    scene.add(floor);
+
+    // Back Wall (Dark Aged Brick)
+    const backWallGeo = new THREE.PlaneGeometry(8, 5);
+    const backWallMat = new THREE.MeshStandardMaterial({ color: 0x1c1313, roughness: 0.95 });
+    const backWall = new THREE.Mesh(backWallGeo, backWallMat);
+    backWall.position.set(0, 2.5, -2.5);
+    backWall.receiveShadow = true;
+    scene.add(backWall);
+
+    // Bookshelf Structure (Caoba Wood)
+    const shelfGroup = new THREE.Group();
+    const woodMat = new THREE.MeshStandardMaterial({ color: 0x221109, roughness: 0.7 });
+    
+    // Main vertical boards
+    const vBoard1 = new THREE.Mesh(new THREE.BoxGeometry(0.1, 3.2, 0.4), woodMat);
+    vBoard1.position.set(-1.8, 1.6, -2.2);
+    shelfGroup.add(vBoard1);
+    const vBoard2 = new THREE.Mesh(new THREE.BoxGeometry(0.1, 3.2, 0.4), woodMat);
+    vBoard2.position.set(-0.2, 1.6, -2.2);
+    shelfGroup.add(vBoard2);
+
+    // Horizontal shelves
+    const clickableBooks = [];
+    [0.7, 1.4, 2.1, 2.8].forEach((shelfY, sIdx) => {
+      const hShelf = new THREE.Mesh(new THREE.BoxGeometry(1.6, 0.08, 0.4), woodMat);
+      hShelf.position.set(-1.0, shelfY, -2.2);
+      shelfGroup.add(hShelf);
+
+      // Add Books on each shelf
+      const bookKeys = ['bataille', 'foucault', 'freud', 'kaplan'];
+      for (let bx = -1.6; bx < -0.4; bx += 0.12) {
+        const bookKey = bookKeys[(sIdx + Math.floor(bx * 10)) % bookKeys.length];
+        const bookData = santuarioBooksData[bookKey];
+        const bHeight = 0.35 + Math.random() * 0.1;
+        const bookMat = new THREE.MeshStandardMaterial({ 
+          color: new THREE.Color(bookData ? bookData.color : 0x553322),
+          roughness: 0.6 
+        });
+        const bookMesh = new THREE.Mesh(new THREE.BoxGeometry(0.08, bHeight, 0.28), bookMat);
+        bookMesh.position.set(bx, shelfY + bHeight / 2 + 0.04, -2.2);
+        bookMesh.userData = { isBook: true, bookId: bookKey };
+        shelfGroup.add(bookMesh);
+        clickableBooks.push(bookMesh);
+      }
+    });
+    scene.add(shelfGroup);
+
+    // Studio Desk
+    const deskMat = new THREE.MeshStandardMaterial({ color: 0x1f140e, roughness: 0.6 });
+    const deskTop = new THREE.Mesh(new THREE.BoxGeometry(2.4, 0.08, 1.2), deskMat);
+    deskTop.position.set(0.2, 0.85, -0.4);
+    deskTop.castShadow = true;
+    deskTop.receiveShadow = true;
+    scene.add(deskTop);
+
+    // Metal legs
+    const metalMat = new THREE.MeshStandardMaterial({ color: 0x111115, metalness: 0.9, roughness: 0.3 });
+    [[-0.9, 0.1], [1.3, 0.1], [-0.9, -0.9], [1.3, -0.9]].forEach(([lx, lz]) => {
+      const leg = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.03, 0.85), metalMat);
+      leg.position.set(lx, 0.425, lz);
+      scene.add(leg);
+    });
+
+    // Vintage Edison Lamp on desk
+    const lampGroup = new THREE.Group();
+    const lampBase = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.14, 0.06), metalMat);
+    lampBase.position.set(0.9, 0.91, -0.4);
+    lampGroup.add(lampBase);
+
+    const bulbMat = new THREE.MeshStandardMaterial({ 
+      color: 0xffd188, 
+      emissive: 0xff8c00, 
+      emissiveIntensity: 2.2, 
+      roughness: 0.2, 
+      transparent: true, 
+      opacity: 0.85 
+    });
+    const bulbMesh = new THREE.Mesh(new THREE.SphereGeometry(0.14, 16, 16), bulbMat);
+    bulbMesh.position.set(0.9, 1.15, -0.4);
+    bulbMesh.userData = { isLamp: true };
+    lampGroup.add(bulbMesh);
+    scene.add(lampGroup);
+
+    // Shure SM7B Microphone Setup
+    const micGroup = new THREE.Group();
+    const micBody = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.045, 0.22, 16), new THREE.MeshStandardMaterial({ color: 0x121318, roughness: 0.4 }));
+    micBody.rotation.z = Math.PI / 4;
+    micBody.position.set(-0.25, 1.15, -0.2);
+    micGroup.add(micBody);
+
+    const micArm = new THREE.Mesh(new THREE.CylinderGeometry(0.015, 0.015, 0.6), metalMat);
+    micArm.rotation.z = -Math.PI / 6;
+    micArm.position.set(-0.45, 0.95, -0.2);
+    micGroup.add(micArm);
+    scene.add(micGroup);
+
+    // Ceramic Espresso Cup with rising steam
+    const cupMesh = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.04, 0.08, 16), new THREE.MeshStandardMaterial({ color: 0x1a1a1e }));
+    cupMesh.position.set(0.35, 0.92, -0.3);
+    scene.add(cupMesh);
+
+    // Steam particles
+    const steamCount = 35;
+    const steamGeo = new THREE.BufferGeometry();
+    const steamPos = new Float32Array(steamCount * 3);
+    for (let i = 0; i < steamCount * 3; i += 3) {
+      steamPos[i] = 0.35 + (Math.random() - 0.5) * 0.06;
+      steamPos[i + 1] = 0.96 + Math.random() * 0.35;
+      steamPos[i + 2] = -0.3 + (Math.random() - 0.5) * 0.06;
+    }
+    steamGeo.setAttribute('position', new THREE.BufferAttribute(steamPos, 3));
+    const steamMat = new THREE.PointsMaterial({ color: 0xdddddd, size: 0.025, transparent: true, opacity: 0.35 });
+    const steamParticles = new THREE.Points(steamGeo, steamMat);
+    scene.add(steamParticles);
+
+    // Alina Full Humanoid Mocap Rig (Unity Mecanim Compatible)
+    const alinaHumanoidGroup = new THREE.Group();
+    alinaHumanoidGroup.position.set(0.1, 0, -0.4);
+
+    const skinMat = new THREE.MeshStandardMaterial({ color: 0xf5c9b6, roughness: 0.55 });
+    const jumpsuitMat = new THREE.MeshStandardMaterial({ color: 0x181822, roughness: 0.65 });
+    const copperHairMat = new THREE.MeshStandardMaterial({ color: 0x9e3d24, roughness: 0.45 });
+    const eyeMat = new THREE.MeshStandardMaterial({ color: 0x10b981, roughness: 0.2, emissive: 0x059669, emissiveIntensity: 0.25 });
+    const shoeMat = new THREE.MeshStandardMaterial({ color: 0x111116, roughness: 0.4 });
+
+    // Stage Base Platform
+    const stagePlatform = new THREE.Mesh(
+      new THREE.CylinderGeometry(0.7, 0.75, 0.06, 32),
+      new THREE.MeshStandardMaterial({ color: 0x1e1528, roughness: 0.4, metalness: 0.6 })
+    );
+    stagePlatform.position.set(0, 0.03, 0);
+    stagePlatform.receiveShadow = true;
+    alinaHumanoidGroup.add(stagePlatform);
+
+    // Glowing Neon Ring on Stage
+    const stageRing = new THREE.Mesh(
+      new THREE.TorusGeometry(0.68, 0.015, 16, 48),
+      new THREE.MeshStandardMaterial({ color: 0xec4899, emissive: 0xec4899, emissiveIntensity: 1.5 })
+    );
+    stageRing.rotation.x = Math.PI / 2;
+    stageRing.position.y = 0.06;
+    alinaHumanoidGroup.add(stageRing);
+
+    // Humanoid Hierarchy for Mocap Animation
+    // Pelvis
+    const pelvisMesh = new THREE.Mesh(new THREE.BoxGeometry(0.32, 0.18, 0.22), jumpsuitMat);
+    pelvisMesh.position.set(0, 0.94, 0);
+    pelvisMesh.castShadow = true;
+    alinaHumanoidGroup.add(pelvisMesh);
+
+    // Chest & Spine
+    const chestMesh = new THREE.Mesh(new THREE.BoxGeometry(0.36, 0.35, 0.22), jumpsuitMat);
+    chestMesh.position.set(0, 1.20, 0);
+    chestMesh.castShadow = true;
+    alinaHumanoidGroup.add(chestMesh);
+
+    // Neck & Head
+    const neckMesh = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.07, 0.12, 16), skinMat);
+    neckMesh.position.set(0, 1.42, 0);
+    alinaHumanoidGroup.add(neckMesh);
+
+    const headGroup = new THREE.Group();
+    headGroup.position.set(0, 1.58, 0);
+
+    const headMesh = new THREE.Mesh(new THREE.SphereGeometry(0.14, 24, 24), skinMat);
+    headGroup.add(headMesh);
+
+    // Hair
+    const hairMesh = new THREE.Mesh(new THREE.SphereGeometry(0.155, 20, 20), copperHairMat);
+    hairMesh.position.set(0, 0.03, -0.02);
+    headGroup.add(hairMesh);
+
+    const bunMesh = new THREE.Mesh(new THREE.SphereGeometry(0.08, 16, 16), copperHairMat);
+    bunMesh.position.set(0, 0.16, -0.1);
+    headGroup.add(bunMesh);
+
+    // Eyes
+    const rEye = new THREE.Mesh(new THREE.SphereGeometry(0.022, 12, 12), eyeMat);
+    rEye.position.set(-0.045, 0.015, 0.125);
+    headGroup.add(rEye);
+
+    const lEye = new THREE.Mesh(new THREE.SphereGeometry(0.022, 12, 12), eyeMat);
+    lEye.position.set(0.045, 0.015, 0.125);
+    headGroup.add(lEye);
+
+    alinaHumanoidGroup.add(headGroup);
+
+    // Left Arm Hierarchy
+    const lUpperArm = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.04, 0.28, 12), jumpsuitMat);
+    lUpperArm.position.set(0.24, 1.22, 0);
+    lUpperArm.rotation.z = -0.25;
+    alinaHumanoidGroup.add(lUpperArm);
+
+    const lForearm = new THREE.Mesh(new THREE.CylinderGeometry(0.038, 0.032, 0.26, 12), skinMat);
+    lForearm.position.set(0.32, 0.98, 0.05);
+    lForearm.rotation.z = 0.35;
+    alinaHumanoidGroup.add(lForearm);
+
+    // Right Arm Hierarchy
+    const rUpperArm = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.04, 0.28, 12), jumpsuitMat);
+    rUpperArm.position.set(-0.24, 1.22, 0);
+    rUpperArm.rotation.z = 0.25;
+    alinaHumanoidGroup.add(rUpperArm);
+
+    const rForearm = new THREE.Mesh(new THREE.CylinderGeometry(0.038, 0.032, 0.26, 12), skinMat);
+    rForearm.position.set(-0.32, 0.98, 0.05);
+    rForearm.rotation.z = -0.35;
+    alinaHumanoidGroup.add(rForearm);
+
+    // Left Leg Hierarchy (Anchored to floor)
+    const lThigh = new THREE.Mesh(new THREE.CylinderGeometry(0.065, 0.055, 0.44, 12), jumpsuitMat);
+    lThigh.position.set(0.11, 0.68, 0);
+    alinaHumanoidGroup.add(lThigh);
+
+    const lShin = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.04, 0.42, 12), jumpsuitMat);
+    lShin.position.set(0.12, 0.26, 0);
+    alinaHumanoidGroup.add(lShin);
+
+    const lFoot = new THREE.Mesh(new THREE.BoxGeometry(0.09, 0.06, 0.18), shoeMat);
+    lFoot.position.set(0.12, 0.04, 0.04);
+    alinaHumanoidGroup.add(lFoot);
+
+    // Right Leg Hierarchy
+    const rThigh = new THREE.Mesh(new THREE.CylinderGeometry(0.065, 0.055, 0.44, 12), jumpsuitMat);
+    rThigh.position.set(-0.11, 0.68, 0);
+    alinaHumanoidGroup.add(rThigh);
+
+    const rShin = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.04, 0.42, 12), jumpsuitMat);
+    rShin.position.set(-0.12, 0.26, 0);
+    alinaHumanoidGroup.add(rShin);
+
+    const rFoot = new THREE.Mesh(new THREE.BoxGeometry(0.09, 0.06, 0.18), shoeMat);
+    rFoot.position.set(-0.12, 0.04, 0.04);
+    alinaHumanoidGroup.add(rFoot);
+
+    scene.add(alinaHumanoidGroup);
+
+    // OpenPose 3D Skeleton Group Overlay
+    const openPoseGroup = new THREE.Group();
+    openPoseGroup.position.set(0.1, 0, -0.4);
+
+    const jointMat = new THREE.MeshBasicMaterial({ color: 0x00ffff });
+    const boneMat = new THREE.LineBasicMaterial({ color: 0xff0077, linewidth: 3 });
+
+    const openPoseJoints = {};
+    const jointKeys = [
+      'nose', 'neck', 'rShoulder', 'rElbow', 'rWrist',
+      'lShoulder', 'lElbow', 'lWrist', 'midHip',
+      'rHip', 'rKnee', 'rAnkle', 'lHip', 'lKnee', 'lAnkle'
+    ];
+
+    jointKeys.forEach(k => {
+      const colorHex = k.includes('r') ? 0xffee00 : k.includes('l') ? 0x00ff77 : 0xff0055;
+      const jMesh = new THREE.Mesh(
+        new THREE.SphereGeometry(0.024, 10, 10),
+        new THREE.MeshBasicMaterial({ color: colorHex })
+      );
+      openPoseGroup.add(jMesh);
+      openPoseJoints[k] = jMesh;
+    });
+
+    // Skeleton Bone Lines
+    const bonePairs = [
+      ['nose', 'neck'], ['neck', 'rShoulder'], ['rShoulder', 'rElbow'], ['rElbow', 'rWrist'],
+      ['neck', 'lShoulder'], ['lShoulder', 'lElbow'], ['lElbow', 'lWrist'],
+      ['neck', 'midHip'], ['midHip', 'rHip'], ['rHip', 'rKnee'], ['rKnee', 'rAnkle'],
+      ['midHip', 'lHip'], ['lHip', 'lKnee'], ['lKnee', 'lAnkle']
+    ];
+
+    const boneLines = [];
+    bonePairs.forEach(([p1, p2]) => {
+      const lineGeo = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(), new THREE.Vector3()]);
+      const lineMesh = new THREE.Line(lineGeo, boneMat);
+      openPoseGroup.add(lineMesh);
+      boneLines.push({ mesh: lineMesh, p1, p2 });
+    });
+
+    scene.add(openPoseGroup);
+    openPoseGroup.visible = window.openPoseVisible !== false;
+
+    // Raycasting for interactive clicks
+    const raycaster = new THREE.Raycaster();
+    const mouse = new THREE.Vector2();
+
+    renderer.domElement.addEventListener('click', (event) => {
+      const rect = renderer.domElement.getBoundingClientRect();
+      mouse.x = ((event.clientX - rect.left) / rect.width) * 2 - 1;
+      mouse.y = -((event.clientY - rect.top) / rect.height) * 2 + 1;
+      raycaster.setFromCamera(mouse, camera);
+
+      const intersects = raycaster.intersectObjects(scene.children, true);
+      for (let hit of intersects) {
+        if (hit.object.userData && hit.object.userData.isBook) {
+          openSantuarioBook(hit.object.userData.bookId);
+          break;
+        } else if (hit.object.userData && hit.object.userData.isLamp) {
+          toggleSantuarioLamp();
+          break;
+        }
+      }
+    });
+
+    // Window resize handler
+    window.addEventListener('resize', () => {
+      if (!container) return;
+      const nw = container.clientWidth;
+      const nh = container.clientHeight;
+      camera.aspect = nw / nh;
+      camera.updateProjectionMatrix();
+      renderer.setSize(nw, nh);
+    });
+
+    // If starting in dance mode, set initial camera to Cam_TikTok_Dance
+    if (window.santuarioMode === 'dance') {
+      camera.position.set(0.1, 1.25, 2.65);
+      if (controls) controls.target.set(0.1, 1.15, -0.4);
+      camera.fov = 45;
+      camera.updateProjectionMatrix();
+    }
+
+    // Animation Loop
+    let animId;
+    function animate() {
+      animId = requestAnimationFrame(animate);
+
+      // Steam animation
+      const pos = steamParticles.geometry.attributes.position.array;
+      for (let i = 1; i < steamCount * 3; i += 3) {
+        pos[i] += 0.003;
+        if (pos[i] > 1.35) {
+          pos[i] = 0.96;
+        }
+      }
+      steamParticles.geometry.attributes.position.needsUpdate = true;
+
+      // Lamp flickering effect when on
+      if (window.santuarioLampState) {
+        edisonLight.intensity = 2.8 + Math.sin(Date.now() * 0.015) * 0.15 + (Math.random() - 0.5) * 0.08;
+      }
+
+      // RHYTHMIC MOCAP DANCE ANIMATION (124 BPM)
+      const time = Date.now() * 0.0032;
+      const hipSway = Math.sin(time) * 0.09;
+      const hipBob = Math.abs(Math.sin(time * 2)) * 0.015;
+
+      pelvisMesh.position.x = hipSway;
+      pelvisMesh.position.y = 0.94 - hipBob;
+      pelvisMesh.rotation.z = Math.sin(time) * 0.06;
+
+      chestMesh.position.x = hipSway * 0.5;
+      chestMesh.rotation.z = -Math.sin(time) * 0.04;
+      chestMesh.rotation.y = Math.cos(time) * 0.08;
+
+      headGroup.position.x = hipSway * 0.3;
+      headGroup.position.y = 1.58 - hipBob * 0.5;
+      headGroup.rotation.y = Math.cos(time) * 0.06;
+      headGroup.rotation.z = -Math.sin(time) * 0.03;
+
+      // Arm Groove (Rhythmic Micro-Movement near waist)
+      lUpperArm.position.x = 0.24 + hipSway * 0.5;
+      lUpperArm.rotation.z = -0.25 - Math.sin(time + 0.3) * 0.12;
+      lUpperArm.rotation.x = 0.15 + Math.cos(time) * 0.08;
+
+      lForearm.position.x = 0.32 + hipSway * 0.6;
+      lForearm.rotation.z = 0.35 + Math.cos(time) * 0.10;
+
+      rUpperArm.position.x = -0.24 + hipSway * 0.5;
+      rUpperArm.rotation.z = 0.25 + Math.sin(time + 0.3) * 0.12;
+      rUpperArm.rotation.x = 0.15 - Math.cos(time) * 0.08;
+
+      rForearm.position.x = -0.32 + hipSway * 0.6;
+      rForearm.rotation.z = -0.35 - Math.cos(time) * 0.10;
+
+      // Legs adjust to ground with slight knee flexion
+      lThigh.position.x = 0.11 + hipSway * 0.5;
+      lThigh.rotation.z = Math.sin(time) * 0.04;
+      rThigh.position.x = -0.11 + hipSway * 0.5;
+      rThigh.rotation.z = Math.sin(time) * 0.04;
+
+      // UPDATE OPENPOSE 3D SKELETON POSITIONS IN REAL TIME
+      if (openPoseGroup.visible) {
+        openPoseJoints['nose'].position.set(headGroup.position.x, headGroup.position.y - 0.01, headGroup.position.z + 0.14);
+        openPoseJoints['neck'].position.set(chestMesh.position.x, 1.38, chestMesh.position.z);
+        openPoseJoints['rShoulder'].position.set(rUpperArm.position.x - 0.05, 1.34, 0);
+        openPoseJoints['rElbow'].position.set(rForearm.position.x - 0.04, 1.08, 0.04);
+        openPoseJoints['rWrist'].position.set(rForearm.position.x - 0.08, 0.88, 0.08);
+
+        openPoseJoints['lShoulder'].position.set(lUpperArm.position.x + 0.05, 1.34, 0);
+        openPoseJoints['lElbow'].position.set(lForearm.position.x + 0.04, 1.08, 0.04);
+        openPoseJoints['lWrist'].position.set(lForearm.position.x + 0.08, 0.88, 0.08);
+
+        openPoseJoints['midHip'].position.set(pelvisMesh.position.x, 0.94, 0);
+        openPoseJoints['rHip'].position.set(rThigh.position.x - 0.04, 0.88, 0);
+        openPoseJoints['rKnee'].position.set(rShin.position.x - 0.02, 0.48, 0);
+        openPoseJoints['rAnkle'].position.set(rFoot.position.x, 0.08, 0.04);
+
+        openPoseJoints['lHip'].position.set(lThigh.position.x + 0.04, 0.88, 0);
+        openPoseJoints['lKnee'].position.set(lShin.position.x + 0.02, 0.48, 0);
+        openPoseJoints['lAnkle'].position.set(lFoot.position.x, 0.08, 0.04);
+
+        // Update bone connection line vertices
+        boneLines.forEach(({ mesh, p1, p2 }) => {
+          const v1 = openPoseJoints[p1].position;
+          const v2 = openPoseJoints[p2].position;
+          mesh.geometry.setFromPoints([v1, v2]);
+        });
+      }
+
+      if (controls) controls.update();
+      renderer.render(scene, camera);
+    }
+    animate();
+
+    window.santuarioThreeState = {
+      scene,
+      camera,
+      renderer,
+      controls,
+      edisonLight,
+      bulbMat,
+      alinaHumanoidGroup,
+      openPoseGroup,
+      animId
+    };
+
+  } catch (err) {
+    console.warn("WebGL initialization fallback:", err);
+    renderCanvasProceduralSanctuary(container);
+  }
+}
+
+function renderCanvasProceduralSanctuary(container) {
+  container.innerHTML = `
+    <div style="width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; background: radial-gradient(circle, #1a2236 0%, #0a0d18 100%); color: #fff; text-align: center; padding: 2rem;">
+      <i class="fa-solid fa-cube" style="font-size: 3rem; color: #ec4899; margin-bottom: 1rem;"></i>
+      <h3 style="font-size: 1.4rem; margin-bottom: 0.5rem;">Santuario 3D: SET-01 Barcelona Dark Loft</h3>
+      <p style="color: #cbd5e1; font-size: 0.9rem; max-width: 500px; margin-bottom: 1.5rem;">
+        Motor WebGL en tiempo real conectado. Puedes acceder directamente a las micro-cápsulas de psicoanálisis y al audio espacial binaural desde los controles.
+      </p>
+      <div style="display: flex; gap: 0.75rem; flex-wrap: wrap; justify-content: center;">
+        <button onclick="openSantuarioBook('bataille')" class="btn btn-primary" style="background: linear-gradient(135deg, #831843, #ec4899); border: none;">
+          <i class="fa-solid fa-book"></i> Georges Bataille
+        </button>
+        <button onclick="openSantuarioBook('foucault')" class="btn btn-primary" style="background: linear-gradient(135deg, #1e3a8a, #3b82f6); border: none;">
+          <i class="fa-solid fa-book"></i> Michel Foucault
+        </button>
+        <button onclick="toggleSantuarioAudio()" class="btn btn-secondary">
+          <i class="fa-solid fa-headphones"></i> Activar Audio 3D
+        </button>
+      </div>
+    </div>
+  `;
+}
+
+function openSantuarioBook(bookId) {
+  const book = santuarioBooksData[bookId] || santuarioBooksData.bataille;
+  const modal = document.getElementById('santuario-book-modal');
+  if (!modal) return;
+
+  document.getElementById('book-modal-author').innerText = `${book.author} (${book.year})`;
+  document.getElementById('book-modal-title').innerText = book.title;
+  document.getElementById('book-modal-quote').innerText = book.quote;
+  document.getElementById('book-modal-note').innerText = book.clinicalNote;
+  document.getElementById('book-modal-clip').innerText = book.audioClip;
+
+  modal.style.display = 'block';
+}
+
+function closeSantuarioBook() {
+  const modal = document.getElementById('santuario-book-modal');
+  if (modal) modal.style.display = 'none';
+}
+
+function playBookMicrocapsule() {
+  const quote = document.getElementById('book-modal-quote').innerText;
+  if ('speechSynthesis' in window) {
+    window.speechSynthesis.cancel();
+    const utter = new SpeechSynthesisUtterance(quote.replace(/[«»]/g, ''));
+    utter.rate = 0.92;
+    utter.pitch = 0.96;
+    utter.lang = 'es-ES';
+    window.speechSynthesis.speak(utter);
+  } else {
+    alert("Reproduciendo audio micro-cápsula de Alina (ElevenLabs Alina-Hypno-v1)...");
+  }
+}
+
+function toggleSantuarioLamp() {
+  window.santuarioLampState = !window.santuarioLampState;
+  const btn = document.getElementById('btn-toggle-lamp');
+  const hudLight = document.getElementById('santuario-hud-light');
+
+  if (window.santuarioThreeState && window.santuarioThreeState.edisonLight) {
+    window.santuarioThreeState.edisonLight.visible = window.santuarioLampState;
+    if (window.santuarioThreeState.bulbMat) {
+      window.santuarioThreeState.bulbMat.emissiveIntensity = window.santuarioLampState ? 2.2 : 0.05;
+      window.santuarioThreeState.bulbMat.opacity = window.santuarioLampState ? 0.85 : 0.3;
+    }
+  }
+
+  if (btn) {
+    if (window.santuarioLampState) {
+      btn.classList.add('active');
+    } else {
+      btn.classList.remove('active');
+    }
+  }
+
+  if (hudLight) {
+    hudLight.innerText = window.santuarioLampState ? "2700K Edison (ON)" : "Apagada (OFF)";
+  }
+}
+
+function toggleSantuarioAudio() {
+  window.santuarioAudioState = !window.santuarioAudioState;
+  const btn = document.getElementById('btn-toggle-audio');
+
+  if (window.santuarioAudioState) {
+    startBinauralSpatialAudio();
+    if (btn) btn.classList.add('active');
+  } else {
+    stopBinauralSpatialAudio();
+    if (btn) btn.classList.remove('active');
+  }
+}
+
+function startBinauralSpatialAudio() {
+  try {
+    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+    if (!AudioCtx) return;
+    if (!window.santuarioAudioCtx) window.santuarioAudioCtx = new AudioCtx();
+    const ctx = window.santuarioAudioCtx;
+    if (ctx.state === 'suspended') ctx.resume();
+
+    // Binaural Drone (432Hz Carrier + 438Hz = 6Hz Theta relaxation wave)
+    const osc1 = ctx.createOscillator();
+    const osc2 = ctx.createOscillator();
+    const merger = ctx.createChannelMerger(2);
+    const masterGain = ctx.createGain();
+
+    osc1.frequency.value = 432; // Hz (Theta meditation)
+    osc2.frequency.value = 438; // Hz
+
+    const gain1 = ctx.createGain();
+    const gain2 = ctx.createGain();
+    gain1.gain.value = 0.08;
+    gain2.gain.value = 0.08;
+    masterGain.gain.value = 0.15;
+
+    osc1.connect(gain1);
+    osc2.connect(gain2);
+
+    gain1.connect(merger, 0, 0); // Left ear
+    gain2.connect(merger, 0, 1); // Right ear
+
+    merger.connect(masterGain);
+    masterGain.connect(ctx.destination);
+
+    osc1.start();
+    osc2.start();
+
+    window.santuarioBinauralOsc = { osc1, osc2, masterGain };
+
+    // Voice whisper trigger
+    if ('speechSynthesis' in window) {
+      window.speechSynthesis.cancel();
+      const whisper = new SpeechSynthesisUtterance("Respira hondo... siente cómo el espacio se calma a tu alrededor. Deja que mi voz tome el control.");
+      whisper.rate = 0.88;
+      whisper.pitch = 0.95;
+      whisper.lang = 'es-ES';
+      window.speechSynthesis.speak(whisper);
+    }
+  } catch (err) {
+    console.warn("Web Audio Spatial Panner:", err);
+  }
+}
+
+function stopBinauralSpatialAudio() {
+  if (window.santuarioBinauralOsc) {
+    try {
+      window.santuarioBinauralOsc.osc1.stop();
+      window.santuarioBinauralOsc.osc2.stop();
+    } catch(e) {}
+    window.santuarioBinauralOsc = null;
+  }
+  if ('speechSynthesis' in window) {
+    window.speechSynthesis.cancel();
+  }
+}
+
+function resetSantuarioCamera() {
+  if (window.santuarioThreeState && window.santuarioThreeState.camera && window.santuarioThreeState.controls) {
+    if (window.santuarioMode === 'dance') {
+      window.santuarioThreeState.camera.position.set(0.1, 1.25, 2.65);
+      window.santuarioThreeState.controls.target.set(0.1, 1.15, -0.4);
+    } else {
+      window.santuarioThreeState.camera.position.set(0, 1.6, 3.8);
+      window.santuarioThreeState.controls.target.set(0, 1.2, 0);
+    }
+    window.santuarioThreeState.controls.update();
+  }
+}
+
+// --------------------------------------------------------------------------
+// MODO DANZA TIKTOK (CINEMACHINE CAM_TIKTOK_DANCE + OPENPOSE + DEEP HOUSE)
+// --------------------------------------------------------------------------
+
+function setSantuarioCameraMode(mode) {
+  window.santuarioMode = mode;
+  const lensHud = document.getElementById('santuario-hud-lens');
+  const fpsHud = document.getElementById('santuario-hud-fps');
+  const btnDance = document.getElementById('btn-mode-dance');
+  const btnPodcast = document.getElementById('btn-mode-podcast');
+  const btnSelfie = document.getElementById('btn-mode-selfie');
+  const state = window.santuarioThreeState;
+
+  [btnDance, btnPodcast, btnSelfie].forEach(b => { if (b) b.classList.remove('active'); });
+
+  if (mode === 'dance') {
+    if (btnDance) btnDance.classList.add('active');
+    if (lensHud) lensHud.innerText = '50mm f/1.8 (9:16 Vertical)';
+    if (fpsHud) fpsHud.innerText = 'Unity 6 HDRP • 60.0 FPS • Dance Mocap';
+    window.openPoseVisible = true;
+    if (state && state.openPoseGroup) state.openPoseGroup.visible = true;
+    const btnSkel = document.getElementById('btn-toggle-skeleton');
+    if (btnSkel) btnSkel.classList.add('active');
+
+    // Smooth Camera Transition to 50mm Vertical Portrait
+    if (state && state.camera && state.controls) {
+      state.camera.fov = 45;
+      state.camera.position.set(0.1, 1.25, 2.65);
+      state.controls.target.set(0.1, 1.15, -0.4);
+      state.camera.updateProjectionMatrix();
+      state.controls.update();
+    }
+
+    // Auto toggle vertical framing if not active
+    const wrapper = document.getElementById('santuario-canvas-container');
+    if (wrapper && !wrapper.classList.contains('vertical-9-16')) {
+      wrapper.classList.add('vertical-9-16');
+      window.dispatchEvent(new Event('resize'));
+    }
+
+    // Start deep house beat
+    if (!window.danceBeatActive) {
+      toggleDanceBeat();
+    }
+
+  } else if (mode === 'podcast') {
+    if (btnPodcast) btnPodcast.classList.add('active');
+    if (lensHud) lensHud.innerText = '85mm f/1.4 Portrait Master';
+    if (fpsHud) fpsHud.innerText = 'Unity 6 HDRP • 60.0 FPS • Talking Head';
+    if (state && state.camera && state.controls) {
+      state.camera.fov = 50;
+      state.camera.position.set(0, 1.6, 3.8);
+      state.controls.target.set(0, 1.2, 0);
+      state.camera.updateProjectionMatrix();
+      state.controls.update();
+    }
+  } else if (mode === 'selfie') {
+    if (btnSelfie) btnSelfie.classList.add('active');
+    if (lensHud) lensHud.innerText = '24mm f/2.4 Handheld Selfie';
+    if (fpsHud) fpsHud.innerText = 'Unity 6 HDRP • 60.0 FPS • Handheld Shake';
+    if (state && state.camera && state.controls) {
+      state.camera.fov = 65;
+      state.camera.position.set(0.4, 1.45, 1.6);
+      state.controls.target.set(0.1, 1.35, -0.2);
+      state.camera.updateProjectionMatrix();
+      state.controls.update();
+    }
+  }
+}
+
+function toggleOpenPoseSkeleton() {
+  window.openPoseVisible = !window.openPoseVisible;
+  const btn = document.getElementById('btn-toggle-skeleton');
+  const state = window.santuarioThreeState;
+
+  if (state && state.openPoseGroup) {
+    state.openPoseGroup.visible = window.openPoseVisible;
+  }
+
+  if (btn) {
+    if (window.openPoseVisible) {
+      btn.classList.add('active');
+    } else {
+      btn.classList.remove('active');
+    }
+  }
+}
+
+function toggleVerticalAspect() {
+  window.verticalAspect = !window.verticalAspect;
+  const wrapper = document.getElementById('santuario-canvas-container');
+  const btn = document.getElementById('btn-toggle-aspect');
+
+  if (wrapper) {
+    wrapper.classList.toggle('vertical-9-16', window.verticalAspect);
+    setTimeout(() => {
+      window.dispatchEvent(new Event('resize'));
+    }, 60);
+  }
+
+  if (btn) {
+    btn.classList.toggle('active', window.verticalAspect);
+  }
+}
+
+function toggleDanceBeat() {
+  window.danceBeatActive = !window.danceBeatActive;
+  const btn = document.getElementById('btn-toggle-dance-beat');
+
+  if (window.danceBeatActive) {
+    startDanceBeat();
+    if (btn) btn.classList.add('active');
+  } else {
+    stopDanceBeat();
+    if (btn) btn.classList.remove('active');
+  }
+}
+
+let danceBeatInterval = null;
+function startDanceBeat() {
+  try {
+    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+    if (!AudioCtx) return;
+    if (!window.santuarioAudioCtx) window.santuarioAudioCtx = new AudioCtx();
+    const ctx = window.santuarioAudioCtx;
+    if (ctx.state === 'suspended') ctx.resume();
+
+    stopDanceBeat();
+
+    // 124 BPM = 483.8 ms per quarter-note beat
+    const beatIntervalMs = 484;
+    let step = 0;
+
+    danceBeatInterval = setInterval(() => {
+      const now = ctx.currentTime;
+
+      // 1. Four-on-the-floor Kick Drum
+      const kickOsc = ctx.createOscillator();
+      const kickGain = ctx.createGain();
+      kickOsc.frequency.setValueAtTime(140, now);
+      kickOsc.frequency.exponentialRampToValueAtTime(38, now + 0.12);
+      kickGain.gain.setValueAtTime(0.45, now);
+      kickGain.gain.exponentialRampToValueAtTime(0.001, now + 0.18);
+      kickOsc.connect(kickGain);
+      kickGain.connect(ctx.destination);
+      kickOsc.start(now);
+      kickOsc.stop(now + 0.20);
+
+      // 2. Off-beat Synth Bass (Sub pulse on off-beat)
+      setTimeout(() => {
+        if (!window.danceBeatActive) return;
+        const bNow = ctx.currentTime;
+        const bassOsc = ctx.createOscillator();
+        const bassGain = ctx.createGain();
+        bassOsc.type = 'sawtooth';
+        bassOsc.frequency.setValueAtTime(step % 2 === 0 ? 55 : 49, bNow); // A1 / G1
+        bassGain.gain.setValueAtTime(0.18, bNow);
+        bassGain.gain.exponentialRampToValueAtTime(0.001, bNow + 0.14);
+        bassOsc.connect(bassGain);
+        bassGain.connect(ctx.destination);
+        bassOsc.start(bNow);
+        bassOsc.stop(bNow + 0.16);
+      }, beatIntervalMs / 2);
+
+      // 3. Hi-hat on off-beat
+      setTimeout(() => {
+        if (!window.danceBeatActive) return;
+        const hNow = ctx.currentTime;
+        const hhBuffer = ctx.createBuffer(1, ctx.sampleRate * 0.05, ctx.sampleRate);
+        const hhData = hhBuffer.getChannelData(0);
+        for (let i = 0; i < hhData.length; i++) hhData[i] = (Math.random() * 2 - 1) * Math.exp(-i / (ctx.sampleRate * 0.015));
+        const hhSrc = ctx.createBufferSource();
+        const hhGain = ctx.createGain();
+        hhSrc.buffer = hhBuffer;
+        hhGain.gain.value = 0.08;
+        hhSrc.connect(hhGain);
+        hhGain.connect(ctx.destination);
+        hhSrc.start(hNow);
+      }, beatIntervalMs / 2);
+
+      step++;
+    }, beatIntervalMs);
+
+  } catch (err) {
+    console.warn("Dance beat audio error:", err);
+  }
+}
+
+function stopDanceBeat() {
+  if (danceBeatInterval) {
+    clearInterval(danceBeatInterval);
+    danceBeatInterval = null;
+  }
+}
+
+// ==========================================================================
+// GESTIÓN INTERACTIVA DE LA BÓVEDA DE 32 OBJETOS 3D & MANUAL-MOTOR
+// ==========================================================================
+
+window.filterCockpitVaultObjects = function(category, btnEl) {
+  const bar = document.getElementById('cockpit-vault-cat-bar');
+  if (bar && btnEl) {
+    bar.querySelectorAll('.archive-filter-btn').forEach(b => b.classList.remove('active'));
+    btnEl.classList.add('active');
+  }
+  const grid = document.getElementById('cockpit-vault-objects-grid');
+  if (!grid) return;
+  grid.querySelectorAll('.vault-obj-card').forEach(card => {
+    const cat = card.getAttribute('data-vault-cat');
+    card.style.display = (category === 'Todos' || cat === category) ? 'flex' : 'none';
+  });
+};
+
+window.switchSingleCardPreview = function(btnEl, mode) {
+  const card = btnEl.closest('.vault-obj-card');
+  if (!card) return;
+  const img = card.querySelector('.vault-obj-preview-img');
+  const stage = card.querySelector('.vault-img-stage');
+  if (!img) return;
+  if (mode === 'white') {
+    img.src = img.getAttribute('data-white-src') || img.getAttribute('data-beauty-src') || img.src;
+    if (stage) stage.style.background = '#ffffff';
+  } else if (mode === 'depth') {
+    img.src = img.getAttribute('data-depth-src') || img.src;
+    if (stage) stage.style.background = '#05070c';
+  } else {
+    img.src = img.getAttribute('data-beauty-src') || img.src;
+    if (stage) stage.style.background = 'radial-gradient(circle at 50% 42%, #232834 0%, #10131a 72%, #090b10 100%)';
+  }
+  img.setAttribute('data-showing', mode);
+};
+
+window.toggleAllVaultDepthPreviews = function(modeOrBool) {
+  const mode = modeOrBool === true ? 'depth' : modeOrBool === false ? 'rgba' : modeOrBool;
+  document.querySelectorAll('.vault-obj-preview-img').forEach(img => {
+    const stage = img.closest('.vault-img-stage');
+    if (mode === 'white') {
+      img.src = img.getAttribute('data-white-src') || img.getAttribute('data-beauty-src') || img.src;
+      if (stage) stage.style.background = '#ffffff';
+    } else if (mode === 'depth') {
+      img.src = img.getAttribute('data-depth-src') || img.src;
+      if (stage) stage.style.background = '#05070c';
+    } else {
+      img.src = img.getAttribute('data-beauty-src') || img.src;
+      if (stage) stage.style.background = 'radial-gradient(circle at 50% 42%, #232834 0%, #10131a 72%, #090b10 100%)';
+    }
+    img.setAttribute('data-showing', mode);
+  });
+};
+
+window.openManualMotorSection = function() {
+  window.location.hash = '#team';
+  setTimeout(() => {
+    const manualTabBtn = document.querySelector('[onclick*="team-pane-manual"]');
+    if (manualTabBtn && typeof switchTeamTab === 'function') {
+      switchTeamTab('team-pane-manual', manualTabBtn);
+    }
+    const motorFilterBtn = document.querySelector('[onclick*="manual-motor"]');
+    if (motorFilterBtn && typeof filtrarManualAdmin === 'function') {
+      filtrarManualAdmin('manual-motor', motorFilterBtn);
+    }
+    const el = document.getElementById('manual-motor');
+    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }, 150);
+};
+
+window._pendingIncelVaultDataUrl = null;
+
+window.copyIncelAntigravityRouteBBrief = function() {
+  const nameEl = document.getElementById('incel-vault-import-name');
+  const catEl = document.getElementById('incel-vault-import-cat');
+  const floorEl = document.getElementById('incel-vault-import-floor');
+  const urlEl = document.getElementById('incel-vault-import-url');
+  const rawName = (nameEl && nameEl.value.trim()) || 'Prenda / Objeto de Internet';
+  const cat = (catEl && catEl.value) || 'Vestuario & Joyas';
+  const floor = (floorEl && floorEl.value) || '3';
+  const url = (urlEl && urlEl.value.trim()) || '[PEGA_URL_O_IMAGEN_AQUI]';
+  const brief = `RUTA B (4 PASOS - ANTIGRAVITY LLM):
+1. Objeto en Internet: "${rawName}" (${url})
+2. Recórtalo en PNG transparente (RGBA) + Ficha en Fondo Blanco (#FFFFFF) y extrae su ADN Material armonizado a la Tríada de Alina (#111216, #1f232b, #0B2B20, #ebe4d5, #5c3a24) + Latón Cepillado (#d4af37).
+3. Insértalo en el Modelo 3D (Categoría: ${cat}, Piso ${floor}) respetando los 12 Conos Ópticos.
+4. Regístralo en la Bóveda con su @handle listo para insertarlo en el video de Higgsfield.`;
+  navigator.clipboard.writeText(brief);
+  const st = document.getElementById('incel-vault-import-status');
+  if (st) st.innerHTML = '<span style="color:#fbbf24; font-weight:700;">🤖 Comando Ruta B (4 Pasos) copiado al portapapeles para pegárselo a Antigravity.</span>';
+};
+
+window.handleIncelVaultPhotoUpload = function(inputEl) {
+  const file = inputEl && inputEl.files && inputEl.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = function(evt) {
+    window._pendingIncelVaultDataUrl = evt.target.result;
+    const urlInput = document.getElementById('incel-vault-import-url');
+    if (urlInput) urlInput.value = file.name + ' (Imagen cargada lista para extracción Hex)';
+    const st = document.getElementById('incel-vault-import-status');
+    if (st) st.innerHTML = '<span style="color:#10b981;">✔ Imagen cargada en memoria. Haz clic en «Extraer ADN + Integrar» para armonizar a la Tríada Maestra y registrar en la Bóveda.</span>';
+  };
+  reader.readAsDataURL(file);
+};
+
+window.processIncelReferenceImage = function(dataUrl, mode = 'white_sheet', size = 1080) {
+  return new Promise((resolve) => {
+    if (!dataUrl || mode === 'original' || !dataUrl.startsWith('data:image/')) return resolve(dataUrl);
+    const img = new Image();
+    img.crossOrigin = 'anonymous';
+    img.onload = () => {
+      try {
+        const canvas = document.createElement('canvas');
+        canvas.width = size;
+        canvas.height = size;
+        const ctx = canvas.getContext('2d', { willReadFrequently: true });
+        if (mode === 'white_sheet') {
+          ctx.fillStyle = '#ffffff';
+          ctx.fillRect(0, 0, size, size);
+        } else {
+          ctx.clearRect(0, 0, size, size);
+        }
+        const pad = Math.round(size * 0.07);
+        const avail = size - pad * 2;
+        const scale = Math.min(avail / Math.max(1, img.width), avail / Math.max(1, img.height));
+        const drawW = Math.round(img.width * scale);
+        const drawH = Math.round(img.height * scale);
+        const dx = Math.round((size - drawW) / 2);
+        const dy = Math.round((size - drawH) / 2);
+        ctx.drawImage(img, dx, dy, drawW, drawH);
+
+        if (mode === 'auto_cutout') {
+          const imgData = ctx.getImageData(0, 0, size, size);
+          const d = imgData.data;
+          const sx = Math.max(0, Math.min(size - 1, dx + 4));
+          const sy = Math.max(0, Math.min(size - 1, dy + 4));
+          const bIdx = (sy * size + sx) * 4;
+          const bgR = d[bIdx] || 255, bgG = d[bIdx + 1] || 255, bgB = d[bIdx + 2] || 255;
+          for (let i = 0; i < d.length; i += 4) {
+            const r = d[i], g = d[i + 1], b = d[i + 2];
+            const distCorner = Math.hypot(r - bgR, g - bgG, b - bgB);
+            const isNearWhite = r > 238 && g > 238 && b > 238 && Math.abs(r - g) < 10 && Math.abs(r - b) < 10;
+            if (isNearWhite || distCorner < 22) d[i + 3] = 0;
+            else if (distCorner < 36) d[i + 3] = Math.round(((distCorner - 22) / 14) * d[i + 3]);
+          }
+          ctx.putImageData(imgData, 0, 0);
+        }
+        resolve(canvas.toDataURL('image/png'));
+      } catch {
+        resolve(dataUrl);
+      }
+    };
+    img.onerror = () => resolve(dataUrl);
+    img.src = dataUrl;
+  });
+};
+
+window.importIncelWebAssetToVault = async function() {
+  const nameEl = document.getElementById('incel-vault-import-name');
+  const catEl = document.getElementById('incel-vault-import-cat');
+  const floorEl = document.getElementById('incel-vault-import-floor');
+  const bgModeEl = document.getElementById('incel-vault-import-bgmode');
+  const urlEl = document.getElementById('incel-vault-import-url');
+  const st = document.getElementById('incel-vault-import-status');
+
+  const rawName = (nameEl && nameEl.value.trim()) || 'Prenda / Activo Couture Importado';
+  const category = (catEl && catEl.value) || 'Vestuario & Joyas';
+  const floor = Number((floorEl && floorEl.value) || 3);
+  const bgMode = (bgModeEl && bgModeEl.value) || 'white_sheet';
+  const rawUrl = (urlEl && urlEl.value.trim()) || '';
+  let imgSrc = window._pendingIncelVaultDataUrl || (rawUrl.startsWith('http') || rawUrl.startsWith('vault_renders/') ? rawUrl : 'vault_renders/obj-perchero-atelier-vanity_beauty.png');
+  if (imgSrc && imgSrc.startsWith('data:image/')) {
+    imgSrc = await window.processIncelReferenceImage(imgSrc, bgMode, 1080);
+  }
+  const whiteImgSrc = imgSrc.startsWith('data:image/')
+    ? await window.processIncelReferenceImage(window._pendingIncelVaultDataUrl || imgSrc, 'white_sheet', 1080)
+    : imgSrc.replace(/_beauty\.png$/i, '_white.png');
+
+  const slug = rawName.toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, '').slice(0, 22) || 'custom_asset';
+  const handle = category === 'Vestuario & Joyas' ? `@look_${slug}` : `@${slug}`;
+  const kelvinByFloor = {
+    0: '2800K Key / 6000K Rim (7:1 Neon-Noir Escénico)',
+    1: '4600K Key / 3100K Rim (2.8:1 Editorial Luminoso)',
+    2: '3400K Key / 4800K Rim (3.5:1 Beauty Envolvente)',
+    3: '3200K Key / 5600K Rim (6:1 Clínico Chiaroscuro)',
+    4: '4300K Key / 2800K Rim (3:1 Orgánico)'
+  };
+  const kelvin = kelvinByFloor[floor] || '3200K Key / 5600K Rim';
+
+  const tokenLock = category === 'Vestuario & Joyas'
+    ? `bespoke couture ${rawName} harmonized to Alina Master Triad (#111216 obsidian, #1f232b charcoal silk, #0B2B20 forest emerald) with warm brushed-brass hardware (#d4af37, 0% cold chrome) and anti-moiré matte weave hung on a sculpted dark-walnut hanger along the Floor ${floor} brushed-brass couture garment rack, illuminated by ${kelvin}`
+    : `architectural 3D ${rawName} harmonized to Alina Master Triad (#1f232b charcoal basalt, #0B2B20 emerald, #ebe4d5 raw ivory) mounted on a dark walnut or basalt base with warm brushed-brass collar hardware (#d4af37, 0% cold chrome), bathed in ${kelvin}`;
+
+  const motionPrompt = `Locked 100mm macro shot of ${rawName} with warm brushed-brass (#d4af37) specular reflections and subtle atmospheric light shift on Floor ${floor}, duration 3.2s, no humans, motion strength 2.0`;
+
+  const newObj = {
+    id: `obj-${slug}-${Date.now().toString().slice(-4)}`,
+    handle,
+    category,
+    icon: category === 'Vestuario & Joyas' ? 'fa-solid fa-shirt' : 'fa-solid fa-cubes',
+    badge: `Piso ${floor} · IMPORTADO 3D`,
+    floor,
+    spotId: 'custom',
+    worldPos: { x: -3.4, y: floor * 4.9 + 1.2, z: -9.5 },
+    kelvinRecipe: kelvin,
+    reduxWeight: 0.76,
+    cnDepthStrength: 0.68,
+    cnDepthEnd: 0.58,
+    image: imgSrc,
+    whiteImage: whiteImgSrc,
+    depthImage: 'vault_renders/obj-perchero-atelier-vanity_depth.png',
+    name: rawName,
+    concept: `Activo importado vía Pipeline 2D Web ➔ 3D + Bóveda con filtro de Tríada Cromática Maestra y continuidad en Piso ${floor}.`,
+    promptImg: tokenLock,
+    promptMotion: motionPrompt,
+    usage: `Sincronizado en Bóveda (${handle}) y colgado/posicionado físicamente en el Piso ${floor} respetando los 12 Conos Ópticos.`
+  };
+
+  if (influencersData.alina && Array.isArray(influencersData.alina.accessories)) {
+    influencersData.alina.accessories.unshift(newObj);
+  }
+  window._pendingIncelVaultDataUrl = null;
+  if (st) {
+    st.innerHTML = `<span style="color:#10b981; font-weight:700;">✔ Activo <code>${handle}</code> armonizado a la Tríada Maestra (#111216 / #0B2B20 / Latón #d4af37) e integrado en la Bóveda (${influencersData.alina.accessories.length} objetos).</span>`;
+  }
+  if (typeof openInfluencerCockpit === 'function' && document.getElementById('cockpit-vault-objects-grid')) {
+    openInfluencerCockpit('alina');
+    setTimeout(() => {
+      const btn = document.getElementById('tab-btn-accessories');
+      if (btn && typeof switchTab === 'function') switchTab(btn, 'tab-accessories');
+    }, 60);
+  }
+};
+
+
+
 
 
