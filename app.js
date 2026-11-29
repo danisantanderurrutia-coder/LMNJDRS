@@ -6099,8 +6099,37 @@ function renderInfluencerCockpit(id) {
               <source src="${data.featuredTrack.wavUrl}" type="audio/wav">
             </audio>
 
-            <div style="display: flex; gap: 0.4rem; align-items: center; justify-content: flex-end; margin-top: 0.3rem;">
-              <span style="font-size: 0.72rem; color: var(--text-dim);"><i class="fa-solid fa-compact-disc"></i> Producción en Suite Externa (/Documents/Produccion_Musical/)</span>
+            <div style="display: flex; gap: 0.4rem; align-items: center; justify-content: space-between; margin-top: 0.3rem; flex-wrap: wrap;">
+              <span style="font-size: 0.72rem; color: var(--text-dim);"><i class="fa-solid fa-compact-disc"></i> Suite: 02_soundforge_studio</span>
+              <a href="http://localhost:8085" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" style="font-size: 0.72rem; padding: 0.25rem 0.55rem;">
+                <i class="fa-solid fa-sliders"></i> Abrir SoundForge (:8085)
+              </a>
+            </div>
+          </div>
+        ` : ''}
+
+        <!-- Puente Funcional Suite Los Manejadores (Alina & Freja) -->
+        ${(data.id === 'alina' || data.id === 'freja') ? `
+          <div class="cockpit-voice-box" style="margin-top: 0.75rem; border-color: rgba(0, 245, 212, 0.35); background: linear-gradient(135deg, rgba(0,245,212,0.06) 0%, rgba(157,78,221,0.08) 100%);">
+            <div class="voice-header" style="margin-bottom: 0.5rem;">
+              <div class="voice-title" style="font-size: 0.82rem; color: var(--cyan);">
+                <i class="fa-solid fa-cubes"></i>
+                <span>Puente Suite Los Manejadores</span>
+              </div>
+              <span class="voice-badge" style="font-size: 0.65rem; padding: 0.15rem 0.4rem;">Localhost</span>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 0.45rem;">
+              <a href="http://localhost:8085" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" style="width: 100%; justify-content: center; font-size: 0.78rem; padding: 0.45rem 0.75rem;">
+                <i class="fa-solid fa-wave-square"></i> SoundForge Studio (Puerto 8085)
+              </a>
+              ${data.id === 'alina' ? `
+                <button class="btn btn-secondary btn-sm" style="width: 100%; justify-content: center; font-size: 0.76rem; padding: 0.42rem 0.75rem;" onclick="showTeamView('content-pipeline')">
+                  <i class="fa-solid fa-cube"></i> Alina OS &amp; Pipeline 3D (03_alina_os)
+                </button>
+              ` : ''}
+              <button class="btn btn-secondary btn-sm" style="width: 100%; justify-content: center; font-size: 0.76rem; padding: 0.42rem 0.75rem;" onclick="alert('Módulo 04_seguridad_digital (Sentinel Footprint)\\nRuta: ~/Documents/Los_Manejadores_Suite/04_seguridad_digital\\nCLI: .venv/bin/sentinel --help')">
+                <i class="fa-solid fa-shield-halved"></i> Seguridad Digital B2B (Sentinel)
+              </button>
             </div>
           </div>
         ` : ''}
