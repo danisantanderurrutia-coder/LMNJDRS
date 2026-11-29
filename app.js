@@ -6127,7 +6127,7 @@ function renderInfluencerCockpit(id) {
                   <i class="fa-solid fa-cube"></i> Alina OS &amp; Pipeline 3D (03_alina_os)
                 </button>
               ` : ''}
-              <button class="btn btn-secondary btn-sm" style="width: 100%; justify-content: center; font-size: 0.76rem; padding: 0.42rem 0.75rem;" onclick="alert('Módulo 04_seguridad_digital (Sentinel Footprint)\\nRuta: ~/Documents/Los_Manejadores_Suite/04_seguridad_digital\\nCLI: .venv/bin/sentinel --help')">
+              <button class="btn btn-secondary btn-sm" style="width: 100%; justify-content: center; font-size: 0.76rem; padding: 0.42rem 0.75rem;" onclick="alert('Módulo 02_seguridad_sentinel (Sentinel Footprint)\\nRuta: ~/Documents/Jarvis_Suite/02_seguridad_sentinel\\nCLI: .venv/bin/sentinel --help')">
                 <i class="fa-solid fa-shield-halved"></i> Seguridad Digital B2B (Sentinel)
               </button>
             </div>
